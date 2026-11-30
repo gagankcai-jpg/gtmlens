@@ -449,3 +449,9 @@ Hypothesis #7 (roundup research misses rounds): 1 confirmation (Bland, found 202
   - OpenAI's pricing table is client-rendered JSON; Terra/Luna rows sit only in the embedded data.
   - Anthropic's main table now lists Fable 5.2 as the top model.
 - **Due next:** Salesforce FQ3 Dec 2; Gemini price change Dec 1; November column Dec 1 (fails unless permissions are fixed); HubSpot's Q3 10-Q is the check for the Warmly close.
+
+## 2026-11-30 — Sierra Series F; importer dedupe
+- Sierra: $1.75B Series F at $30B, Nov 23 2026 (sierra.ai/blog/series-f-30b; TechCrunch). Event #802. Pre/post-money and new total raised not stated. ~75x on company-stated $400M+ ARR.
+- The Nov 28 "review latest" missed it: generic searches did not name tracked vendors. A review must search the top tracked vendors by name (Sierra, Decagon, Clay, Gong, Apollo, HubSpot, Salesforce).
+- WordPress post_status 'any' excludes trash, so trashed auto-ingest drafts were re-imported (Rune #770 -> #803). Fixed in inc/cron-jobs.php.
+- When a valuation changes, re-check rows that name a winner on multiples, and total_raised (a round can exceed the stale total).

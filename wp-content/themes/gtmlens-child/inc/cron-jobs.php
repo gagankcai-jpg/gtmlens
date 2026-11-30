@@ -119,7 +119,7 @@ function gtmlens_rss_ingest(): array {
 			$url_hash = hash( 'sha256', $link );
 			$existing = get_posts( [
 				'post_type'      => 'funding_event',
-				'post_status'    => 'any',
+				'post_status'    => [ 'publish', 'draft', 'pending', 'private', 'future', 'trash' ], // 'any' skips trash, so rejected items came back
 				'meta_key'       => '_rss_url_hash',
 				'meta_value'     => $url_hash,
 				'posts_per_page' => 1,
