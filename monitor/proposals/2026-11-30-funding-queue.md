@@ -14,5 +14,5 @@
    Left as dated history: posts 355, 365, 351, 470, 642, 787.
 2. inc/cron-jobs.php dedupe now includes trash. Live = repo (sha f4ffe3e6).
 
-## OPEN
-- Post 658 prediction 1 ("Sierra does not publish an ARR figure before June 30, 2027") has resolved incorrect: $400M+ stated by Sierra on Oct 30, 2026 ($200M on Aug 31, before publication). Not annotated yet.
+## APPLIED: prediction graded
+- Post 658 prediction 1 marked "[Resolved Oct 30, 2026: incorrect.]", noting that Sierra's $200M ARR (Aug 31) predated publication (Oct 19). Count it as a miss in the Q1 2027 edition.
