@@ -455,3 +455,6 @@ Hypothesis #7 (roundup research misses rounds): 1 confirmation (Bland, found 202
 - The Nov 28 "review latest" missed it: generic searches did not name tracked vendors. A review must search the top tracked vendors by name (Sierra, Decagon, Clay, Gong, Apollo, HubSpot, Salesforce).
 - WordPress post_status 'any' excludes trash, so trashed auto-ingest drafts were re-imported (Rune #770 -> #803). Fixed in inc/cron-jobs.php.
 - When a valuation changes, re-check rows that name a winner on multiples, and total_raised (a round can exceed the stale total).
+
+## 2026-12-01 — Monthly funding refresh (propose-only)
+- Salesforce–Cresta, definitive agreement Nov 2 2026 (Salesforce newsroom), pending, terms undisclosed (~$2.7B is The Information's report). The Nov 23 sweep missed it: Cresta was one of 21 names in combined queries. Acquirer-named M&A searches surfaced it at once; run both kinds. Details: monitor/proposals/2026-12-01.md.
