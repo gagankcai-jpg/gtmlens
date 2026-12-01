@@ -458,3 +458,9 @@ Hypothesis #7 (roundup research misses rounds): 1 confirmation (Bland, found 202
 
 ## 2026-12-01 — Monthly funding refresh (propose-only)
 - Salesforce–Cresta, definitive agreement Nov 2 2026 (Salesforce newsroom), pending, terms undisclosed (~$2.7B is The Information's report). The Nov 23 sweep missed it: Cresta was one of 21 names in combined queries. Acquirer-named M&A searches surfaced it at once; run both kinds. Details: monitor/proposals/2026-12-01.md.
+
+## 2026-12-01 — Cresta, Gemini, November column (user-approved)
+- Salesforce–Cresta recorded as pending (event #815); Gemini Carbon/Argon $4/$20; November column published as post #820, cover #819.
+- The column routine stalled on WebFetch prompts inside a subagent; its SKILL.md now allows WebSearch + curl only.
+- Before publishing a draft, read the FILE, not just its checks: a malformed tool call had appended command text to the draft, and word-count, link and fact checks all passed over it.
+- Watchlist: Salesforce FQ3 (Dec 2); Five9–Level AI close (8-K Nov 24, unread); Anthropic IPO (424B4); Decagon $5–6B reports; Gemini 3.8 Flash doubles Jan 1; Nooks non-equity $500M (tracker type undecided).
