@@ -1,7 +1,8 @@
+import os
 import requests
 from requests.auth import HTTPBasicAuth
 
-AUTH = HTTPBasicAuth('gaganklchawla@gmail.com', 'I8Sx GrmZ Ootb zw1u 3lXL 3xy8')
+AUTH = HTTPBasicAuth(os.environ['WP_APP_USER'], os.environ['WP_APP_PW'])
 URL = 'https://gtmlens.com/wp-json/wp/v2/comparison/186'
 
 new_verdict = (

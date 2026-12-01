@@ -16,8 +16,8 @@ from requests.auth import HTTPBasicAuth
 ROOT = Path("/Users/gaganchawla/Documents/GitHub/GTM Insights")
 SITE = "https://gtmlens.com"
 API = f"{SITE}/wp-json/wp/v2"
-USER = "gaganklchawla@gmail.com"
-PW = os.environ.get("WP_APP_PW") or "I8Sx GrmZ Ootb zw1u 3lXL 3xy8"
+USER = os.environ["WP_APP_USER"]
+PW = os.environ["WP_APP_PW"]
 AUTH = HTTPBasicAuth(USER, PW)
 
 
