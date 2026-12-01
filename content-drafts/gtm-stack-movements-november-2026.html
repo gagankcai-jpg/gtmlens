@@ -20,13 +20,3 @@
 
 <h2>The scoreboard</h2>
 <p>At the end of November, Q4 2026 on our <a href="/funding-tracker/">funding tracker</a> stood at <strong>four venture rounds worth $1,920M</strong>: Siena ($17M), Rox ($100M), Dreamteam ($53M) and Sierra ($1,750M). Sierra alone is 91% of the total; without it, the quarter is $170M. On the acquisition side, <strong>one deal has closed</strong> (Listen Labs) and <strong>two are pending</strong> (Braze and Cresta), which do not yet count as completed. Nooks's financing and Five9's agreement for Level AI are not on the tracker. Quarter figures stay provisional until our per-vendor sweep. Salesforce reports its third quarter on December 2, and that opens the December edition.</p>
-</content>
-</invoke>
-<invoke name="Bash">
-<parameter name="command">cd "/Users/gaganchawla/Documents/GitHub/GTM Insights"; f=content-drafts/gtm-stack-movements-november-2026.html; sed 's/<[^>]*>//g' $f | wc -w; for u in $(grep -o 'href="/[^"]*"' $f | sed 's/href="//;s/"//' | sort -u); do printf "%s %s\n" "$(curl -s -o /dev/null -w '%{http_code}' https://gtmlens.com$u)" $u; done; python3 tools/make_cover.py content-drafts/cover-november-2026.png 2026 11
-python3 - <<'EOF'
-import subprocess,re,html
-for u,pats in [('https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-listen-labs/',['completed its acquisition[^.]*']),('https://unite.ai/anthropic-releases-salesforce-in-claude-plugin-with-37-sales-skills',['August[^.]{0,80}']),('https://openai.com/index/introducing-chatgpt-for-sales/',['over 30 new[^.]*','Salesloft','Gong','Common Room']),('https://www.anthropic.com/news/claude-fable-and-mythos-5-2',['\\$8[^.]{0,80}','Nov[^.]{0,20}2026'])]:
-    r=subprocess.run(['curl','-sL','--max-time','30','-A','Mozilla/5.0 (Macintosh) Chrome/140',u],capture_output=True).stdout.decode('utf-8','ignore'); t=re.sub(r'\s+',' ',html.unescape(re.sub('<[^>]+>',' ',re.sub(r'<script.*?</script>','',r,flags=re.S))))
-    print(u[-45:],len(t),[ (re.findall(p,t) or ['-'])[0][:130] for p in pats])
-EOF
