@@ -89,7 +89,7 @@ $spark_max = $spark ? max( array_column( $spark, 'count' ) ) : 1;
 // Quarterly summary stats (top 8 by recency)
 $summary = [];
 foreach ( $buckets as $q => $list ) {
-	$amts = array_filter( array_column( $list, 'amount_m' ) );
+	$amts = array_filter( array_column( array_filter( $list, function ( $e ) { return empty( $e['pending'] ); } ), 'amount_m' ) );
 	$summary[ $q ] = [
 		'count'   => count( $list ),
 		'total_m' => array_sum( $amts ),
@@ -109,7 +109,7 @@ if ( ! function_exists( 'gtmlens_fmt_usd_m' ) ) {
 	<p class="glhp-hero__eyebrow"><?php esc_html_e( 'Funding Tracker', 'gtmlens-child' ); ?></p>
 	<h1 class="glhp-hero__h1"><?php esc_html_e( 'GTM Funding Tracker', 'gtmlens-child' ); ?></h1>
 	<p class="glhp-hero__sub" style="max-width:760px;">
-		Rolling list of funding rounds, M&amp;A, and IPOs across the AI-native GTM stack. Independent. No paywall. Sourced from press releases, SEC filings, and Crunchbase. <span style="opacity:.85">Methodology: rolling 7/30/90-day and YTD windows are bounded by event (announcement) date; capital totals count venture rounds only &#8212; M&amp;A and IPOs are tracked as events; valuations are post-money where disclosed; the quarter pace metric compares the current quarter&#8217;s daily capital run-rate against the prior full quarter.</span>
+		Rolling list of funding rounds, M&amp;A, and IPOs across the AI-native GTM stack. Independent. No paywall. Sourced from press releases, SEC filings, and Crunchbase. <span style="opacity:.85">Methodology: rolling 7/30/90-day and YTD windows are bounded by event (announcement) date; rolling capital totals count venture rounds only; the quarterly bars also include closed M&amp;A; signed deals that have not closed are marked Pending and left out of every total; valuations are post-money where disclosed; the quarter pace metric compares the current quarter&#8217;s daily capital run-rate against the prior full quarter.</span>
 	</p>
 	<?php if ( $last_mod ) : ?>
 		<p style="margin-top:14px;font-size:.85rem;color:var(--gl-text-muted);">
@@ -136,13 +136,15 @@ foreach ( $events_gtm as $glev ) {
   $glm = (int) substr( $gld, 5, 2 );
   $glq = (int) ceil( $glm / 3 );
   $gllbl = sprintf( 'Q%d %d', $glq, $gly );
-  if ( ! isset( $gl_qbk[ $gllbl ] ) ) $gl_qbk[ $gllbl ] = array( 'rounds'=>0, 'ma'=>0, 'ipo'=>0, 'total_m'=>0, 'rounds_m'=>0, 'count'=>0 );
+  if ( ! isset( $gl_qbk[ $gllbl ] ) ) $gl_qbk[ $gllbl ] = array( 'rounds'=>0, 'ma'=>0, 'ipo'=>0, 'total_m'=>0, 'rounds_m'=>0, 'pending_m'=>0, 'pending'=>0, 'count'=>0 );
   $glt = isset( $glev['event_type'] ) ? strtolower( (string) $glev['event_type'] ) : '';
   if ( strpos( $glt, 'acqu' ) !== false || $glt === 'ma' || $glt === 'merger' ) $gl_qbk[ $gllbl ]['ma']++;
   elseif ( $glt === 'ipo' || $glt === 'public' || strpos( $glt, 'ipo' ) !== false ) $gl_qbk[ $gllbl ]['ipo']++;
   else { $gl_qbk[ $gllbl ]['rounds']++; $gl_qbk[ $gllbl ]['rounds_m'] += (float) ( isset( $glev['amount_m'] ) ? $glev['amount_m'] : 0 ); }
   $gl_qbk[ $gllbl ]['count']++;
-  $gl_qbk[ $gllbl ]['total_m'] += (float) ( isset( $glev['amount_m'] ) ? $glev['amount_m'] : 0 );
+  // Signed-but-not-closed deals are counted as events but kept out of the dollar total.
+  if ( ! empty( $glev['pending'] ) ) { $gl_qbk[ $gllbl ]['pending']++; $gl_qbk[ $gllbl ]['pending_m'] += (float) $glev['amount_m']; }
+  else $gl_qbk[ $gllbl ]['total_m'] += (float) ( isset( $glev['amount_m'] ) ? $glev['amount_m'] : 0 );
 }
 $gl_fmt_qm = function( $m ) { if ( $m >= 1000 ) return '$' . number_format( $m / 1000, 1 ) . 'B'; if ( $m >= 1 ) return '$' . number_format( $m ) . 'M'; return ''; };
 $gl_now_y = (int) date( 'Y' );
@@ -164,6 +166,7 @@ foreach ( $spark as $b ) :
   if ( $gl_bkt['ma'] > 0 ) $gl_title .= ', ' . $gl_bkt['ma'] . ' M&A';
   if ( $gl_bkt['ipo'] > 0 ) $gl_title .= ', ' . $gl_bkt['ipo'] . ' IPO';
   $gl_title .= ')';
+  if ( ! empty( $gl_bkt['pending'] ) ) $gl_title .= '; ' . $gl_bkt['pending'] . ' pending' . ( $gl_bkt['pending_m'] > 0 ? ', ' . call_user_func( $gl_fmt_qm, $gl_bkt['pending_m'] ) . ' not in the total' : '' );
 ?>
 <a class="gl-spark-col<?php echo $gl_is_current ? ' gl-spark-col--now' : ''; ?>" href="#gl-funding-feed-anchor" title="<?php echo esc_attr( $gl_title ); ?>">
   <div class="gl-spark-amt"><?php echo esc_html( call_user_func( $gl_fmt_qm, $gl_bkt['total_m'] ) ); ?></div>
@@ -174,6 +177,7 @@ foreach ( $spark as $b ) :
   </div>
   <div class="gl-spark-qlbl"><?php echo esc_html( $gl_lbl_short ); ?> <span class="gl-spark-yr">'<?php echo esc_html( $gl_yr_short ); ?></span></div>
   <div class="gl-spark-count"><?php echo (int) $gl_bkt['count']; ?> events</div>
+  <?php if ( ! empty( $gl_bkt['pending_m'] ) ) : ?><div class="gl-spark-count gl-spark-pending">+<?php echo esc_html( call_user_func( $gl_fmt_qm, $gl_bkt['pending_m'] ) ); ?> pending</div><?php endif; ?>
 </a>
 <?php endforeach; ?>
 </div>
@@ -397,17 +401,18 @@ if ( $gl_stage_total_m > 0 ) : ?>
 			<option value="amount_desc">Largest amount</option>
 			<option value="val_desc">Largest valuation</option>
 		</select>
-		<span class="gl-filter-count" x-text="'Showing ' + sortedFiltered.length + ' of ' + events.length"></span>
+		<span class="gl-filter-count" aria-live="polite" x-text="'Showing ' + Math.min(limit, sortedFiltered.length) + ' of ' + sortedFiltered.length"></span>
 	</div>
 
 	<div id="gl-funding-feed-anchor"></div>
 <div class="gl-funding-feed">
-		<template x-for="(e, i) in sortedFiltered" :key="i">
+		<template x-for="(e, i) in sortedFiltered.slice(0, limit)" :key="i">
 			<article class="gl-funding-card" :class="'gl-event-' + e.event_type">
 				<div class="gl-card-header">
 					<a class="gl-card-title" :href="e.url" :target="e.source_kind === 'external' ? '_blank' : '_self'" :rel="e.source_kind === 'external' ? 'noopener' : ''">
 						<span x-text="e.company"></span>
 						<template x-if="e.event_type === 'ma'"><span class="gl-event-badge gl-badge-ma">M&amp;A</span></template>
+						<template x-if="e.pending"><span class="gl-event-badge gl-badge-pending">Pending</span></template>
 						<template x-if="e.event_type === 'ipo'"><span class="gl-event-badge gl-badge-ipo">IPO</span></template>
 						<template x-if="e.event_type === 'shutdown'"><span class="gl-event-badge gl-badge-shutdown">Shutdown</span></template>
 						<template x-if="e.event_type === 'bootstrapped'"><span class="gl-event-badge gl-badge-bootstrapped">Bootstrapped</span></template>
@@ -421,7 +426,7 @@ if ( $gl_stage_total_m > 0 ) : ?>
 				</div>
 				<div class="gl-card-numbers">
 					<span x-show="e.amount_m > 0">
-						<strong x-text="fmtUsd(e.amount_m)"></strong> raised
+						<strong x-text="fmtUsd(e.amount_m)"></strong> <span x-text="e.event_type === 'ma' ? 'deal value' : 'raised'"></span>
 					</span>
 					<template x-if="e.amount_m === 0 && e.amount_disp">
 						<span :title="e.amount_disp" class="gl-num-soft" x-text="truncate(e.amount_disp, 24)"></span>
@@ -443,6 +448,7 @@ if ( $gl_stage_total_m > 0 ) : ?>
 			</article>
 		</template>
 		<p x-show="sortedFiltered.length === 0" style="text-align:center;padding:60px;color:var(--gl-text-muted);">No events match these filters.</p>
+		<p class="gl-feed-more" x-show="sortedFiltered.length > limit"><button type="button" class="gl-btn-primary" @click="limit += 20" x-text="'Show ' + Math.min(20, sortedFiltered.length - limit) + ' more'"></button></p>
 	</div>
 </section>
 
@@ -470,7 +476,7 @@ window.GTMLENS_FUNDING_DATA = <?php echo wp_json_encode( $events ); ?>;
 function gtmlensFundingV2() {
 	return {
 		events: window.GTMLENS_FUNDING_DATA || [],
-		q: '', cat: '', stage: '', quarter: '', sort: 'date_desc',
+		q: '', cat: '', stage: '', quarter: '', sort: 'date_desc', limit: 20,
 		init() {
 			// Read filter state from URL
 			const params = new URLSearchParams(location.search);
@@ -481,7 +487,7 @@ function gtmlensFundingV2() {
 			this.sort    = params.get('sort')    || 'date_desc';
 			// Watch all filters and persist to URL (replaceState — no history clutter)
 			['q','cat','stage','quarter','sort'].forEach(k => {
-				this.$watch(k, () => this.syncUrl());
+				this.$watch(k, () => { this.limit = 20; this.syncUrl(); });
 			});
 		},
 		syncUrl() {

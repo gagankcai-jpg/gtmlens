@@ -225,6 +225,7 @@ if ( $pulse_events ) :
 						<span class="gl-pulse-item__meta">
 							<?php if ( 'ma' === $etype ) : ?>
 								<span class="gl-pulse-item__badge">M&amp;A</span>
+								<?php if ( ! empty( $ev['pending'] ) ) : ?><span class="gl-pulse-item__badge gl-badge-pending"><?php esc_html_e( 'Pending', 'gtmlens-child' ); ?></span><?php endif; ?>
 							<?php elseif ( 'ipo' === $etype ) : ?>
 								<span class="gl-pulse-item__badge">IPO</span>
 							<?php elseif ( $stg ) : ?>
@@ -353,7 +354,7 @@ endif;
 	<div class="gl-fullbleed__inner glhp-stack-cta__inner">
 		<p class="glhp-stack-cta__eyebrow"><?php esc_html_e( 'INTERACTIVE TOOL', 'gtmlens-child' ); ?></p>
 		<h2 class="glhp-stack-cta__h2">
-			<?php esc_html_e( 'Build your GTM stack in 5 minutes.', 'gtmlens-child' ); ?>
+			<?php esc_html_e( 'Build your GTM stack in 90 seconds.', 'gtmlens-child' ); ?>
 		</h2>
 		<p class="glhp-stack-cta__sub">
 			<?php esc_html_e( 'Tell us your stage, ICP, and budget. We return a personalized stack with vendors, monthly cost, and migration path.', 'gtmlens-child' ); ?>

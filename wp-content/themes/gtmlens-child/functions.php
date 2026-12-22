@@ -1821,6 +1821,8 @@ function gtmlens_get_funding_events( array $args = [] ): array {
 			'date'        => $event_date,
 			'event_type'  => $event_type,
 			'note'        => (string) get_field( 'analyst_note', $eid ),
+			// Convention: the note of a signed-but-not-closed deal starts with "PENDING".
+			'pending'     => 0 === strpos( (string) get_field( 'analyst_note', $eid ), 'PENDING' ),
 			'url'         => $linked ? get_permalink( $linked ) : $source_url,
 			'source'      => $source_url,
 			'source_kind' => $linked ? 'vendor' : 'external',
@@ -2527,3 +2529,43 @@ add_filter( 'rank_math/sitemap/exclude_taxonomy', function ( $exclude, $taxonomy
  * survived save_post, permalink flush, and object-cache purge, and served
  * week-old sitemaps to GSC). ~134 URLs — regenerating per request is cheap. */
 add_filter( 'rank_math/sitemap/enable_caching', '__return_false' );
+
+
+/* === P20: Site search — header box, and vendor-first results === */
+add_filter( 'wp_nav_menu_items', 'gtmlens_nav_search', 10, 2 );
+function gtmlens_nav_search( $items, $args ) {
+	$loc = isset( $args->theme_location ) ? $args->theme_location : '';
+	if ( ! in_array( $loc, [ 'primary', 'mobile' ], true ) ) return $items;
+	$id = 'gl-nav-search-' . $loc . '-' . wp_unique_id();
+	return $items . '<li class="menu-item gl-nav-search"><form role="search" method="get" action="' . esc_url( home_url( '/' ) ) . '">'
+		. '<label class="screen-reader-text" for="' . esc_attr( $id ) . '">' . esc_html__( 'Search GTMLens', 'gtmlens-child' ) . '</label>'
+		. '<input type="search" id="' . esc_attr( $id ) . '" name="s" placeholder="' . esc_attr__( 'Search', 'gtmlens-child' ) . '" value="' . esc_attr( get_search_query( false ) ) . '" required>'
+		. '</form></li>';
+}
+
+add_action( 'pre_get_posts', 'gtmlens_search_scope' );
+function gtmlens_search_scope( $query ) {
+	if ( is_admin() || ! $query->is_main_query() || ! $query->is_search() ) return;
+	// Funding events have thin pages of their own; the tracker is where to search them.
+	$query->set( 'post_type', [ 'vendor', 'comparison', 'stack', 'post', 'page' ] );
+	$query->set( 'posts_per_page', 24 );
+}
+
+add_filter( 'posts_orderby', 'gtmlens_search_order', 10, 2 );
+function gtmlens_search_order( $orderby, $query ) {
+	if ( is_admin() || ! $query->is_main_query() || ! $query->is_search() ) return $orderby;
+	global $wpdb;
+	$like = '%' . $wpdb->esc_like( (string) $query->get( 's' ) ) . '%';
+	// Title matches first, then vendors, comparisons, articles, stacks and pages.
+	return $wpdb->prepare( "({$wpdb->posts}.post_title LIKE %s) DESC, FIELD({$wpdb->posts}.post_type,'vendor','comparison','post','stack','page'), {$wpdb->posts}.post_date DESC", $like );
+}
+/* === /P20 === */
+
+
+/* === P21: One banner per article — the title banner; the cover stays for cards and social === */
+add_filter( 'kadence_post_layout', 'gtmlens_hide_article_cover' );
+function gtmlens_hide_article_cover( $layout ) {
+	if ( is_singular( 'post' ) && is_array( $layout ) ) $layout['feature'] = 'hide';
+	return $layout;
+}
+/* === /P21 === */
