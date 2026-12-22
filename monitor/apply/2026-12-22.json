@@ -1,0 +1,592 @@
+{
+ "edits": [
+  [
+   "vendor",
+   68,
+   "funding_stage",
+   null,
+   "Public"
+  ],
+  [
+   "vendor",
+   68,
+   "last_round_size",
+   null,
+   "$93.5B IPO (plus $26.0B private placement)"
+  ],
+  [
+   "vendor",
+   68,
+   "last_round_size_usd_m",
+   null,
+   93500
+  ],
+  [
+   "vendor",
+   68,
+   "last_round_date",
+   null,
+   "20261118"
+  ],
+  [
+   "vendor",
+   68,
+   "last_round_source_url",
+   null,
+   "https://www.anthropic.com/news/ipo-close"
+  ],
+  [
+   "vendor",
+   68,
+   "last_valuation",
+   null,
+   "~$1.11T at the $83.00 IPO price (GTMLens calculation, shares outstanding)"
+  ],
+  [
+   "vendor",
+   68,
+   "last_valuation_usd_m",
+   null,
+   1109000
+  ],
+  [
+   "vendor",
+   68,
+   "total_raised",
+   null,
+   "$132B before the IPO"
+  ],
+  [
+   "vendor",
+   68,
+   "last_updated",
+   null,
+   "20261222"
+  ],
+  [
+   "vendor",
+   68,
+   "entry_price",
+   "(Sonnet 5.5)",
+   "(Sonnet 5.6)"
+  ],
+  [
+   "vendor",
+   68,
+   "entry_price",
+   "(Opus 5.5)",
+   "(Opus 5.6)"
+  ],
+  [
+   "vendor",
+   68,
+   "entry_price",
+   "Nov 2026",
+   "Dec 2026"
+  ],
+  [
+   "vendor",
+   68,
+   "swot_strengths",
+   "The 200K-token context window",
+   "The 1M-token context window"
+  ],
+  [
+   "vendor",
+   68,
+   "swot_strengths",
+   "The company's $61.5B valuation (estimated) and $12B+ in total funding (estimated) provide multi-year infrastructure investment that smaller model providers cannot sustain.",
+   "The November 2026 IPO raised about $91.6B for the company, plus about $26.0B in a private placement, funding infrastructure that smaller model providers cannot match."
+  ],
+  [
+   "vendor",
+   68,
+   "swot_threats",
+   "OpenAI's GPT-5 series and Google's Gemini 2.0 Pro family",
+   "OpenAI's GPT-6 series and Google's Gemini 4 family"
+  ],
+  [
+   "vendor",
+   68,
+   "swot_threats",
+   "model quality (Llama 3.1, Mixtral) continues",
+   "model quality continues"
+  ],
+  [
+   "vendor",
+   68,
+   "swot_opportunities",
+   "Model improvements (Claude 4, Claude 5 roadmap) also",
+   "Model improvements also"
+  ],
+  [
+   "vendor",
+   68,
+   "worst_fit",
+   "open-source models (Llama 3, Mistral) or GPT-4o Mini offer",
+   "self-hosted open-source models can offer"
+  ],
+  [
+   "vendor",
+   68,
+   "worst_fit",
+   "RE:<li>Teams that need real-time web browsing[^<]*</li>",
+   ""
+  ],
+  [
+   "vendor",
+   68,
+   "analyst_take",
+   "APPEND",
+   "<p><strong>Update (Dec 2026):</strong> Anthropic is now a public company. It priced its IPO at $83.00 a share on November 18, began trading on Nasdaq as ANT on November 19, and closed the offering on November 20: about $93.5B gross, of which about $91.6B went to the company, plus a private placement of about $26.0B. In December it replaced Opus 5.5 and Sonnet 5.5 with Opus 5.6 and Sonnet 5.6 at the same list prices. For buyers, the useful change is disclosure: revenue concentration, margins and pricing pressure at the model layer will now be reported every quarter.</p>"
+  ],
+  [
+   "vendor",
+   361,
+   "entry_price",
+   "$8/$40 (GPT-6.2 Astra) — API list prices, Nov 2026",
+   "$8/$40 (GPT-6.3 Astra, short-context rate) — API list prices, Dec 2026"
+  ],
+  [
+   "vendor",
+   361,
+   "last_updated",
+   null,
+   "20261222"
+  ],
+  [
+   "vendor",
+   360,
+   "entry_price",
+   "Gemini 4 Carbon and Gemini 4 Argon $4/$20",
+   "Gemini 4 Carbon $4/$20"
+  ],
+  [
+   "vendor",
+   360,
+   "entry_price",
+   "Gemini 4 Hydrogen $1.50/$7.50",
+   "Gemini Helium $1.50/$7.50 (succeeds Gemini 4 Hydrogen, same price)"
+  ],
+  [
+   "vendor",
+   360,
+   "analyst_take",
+   "Pricing documentation has moved to aistudio.google.com.",
+   "Pricing documentation has moved to aistudio.google.com. On December 15 Google deprecated Argon, and on December 18 it released Gemini Helium, which succeeds Hydrogen at the same price."
+  ],
+  [
+   "vendor",
+   360,
+   "last_updated",
+   null,
+   "20261222"
+  ],
+  [
+   "vendor",
+   88,
+   "analyst_take",
+   "Fiscal Q3 results are due December 2.",
+   "Fiscal Q3 (reported December 2): revenue of $11.6B, up 13% including $470M from Informatica, with full-year guidance raised to $46.25–$46.40B. The release gives no Agentforce ARR figure."
+  ],
+  [
+   "vendor",
+   88,
+   "last_valuation",
+   null,
+   "~$124B market cap (Dec 21, 2026)"
+  ],
+  [
+   "vendor",
+   88,
+   "last_valuation_usd_m",
+   null,
+   123650
+  ],
+  [
+   "vendor",
+   88,
+   "last_updated",
+   null,
+   "20261222"
+  ],
+  [
+   "vendor",
+   74,
+   "analyst_take",
+   "Karen Burgess becomes CFO on November 30, and Kate Bueker retires in February 2027.",
+   "Karen Burgess joined on November 30 and becomes CFO on February 11, 2027, when Kate Bueker retires."
+  ],
+  [
+   "vendor",
+   74,
+   "analyst_take",
+   "APPEND",
+   "\n\nUpdate (Dec 2026): On December 8 Tofu, an AI marketing startup that HubSpot Ventures backed in 2025, said it had signed a definitive agreement for its team to join HubSpot. Terms, closing date and the future of the product were not disclosed."
+  ],
+  [
+   "vendor",
+   74,
+   "last_valuation",
+   null,
+   "~$7.9B market cap (Dec 21, 2026)"
+  ],
+  [
+   "vendor",
+   74,
+   "last_valuation_usd_m",
+   null,
+   7850
+  ],
+  [
+   "vendor",
+   74,
+   "last_updated",
+   null,
+   "20261222"
+  ],
+  [
+   "vendor",
+   89,
+   "analyst_take",
+   "and the market capitalisation sits near $1.2B.",
+   "and the market capitalisation, near $1.2B in August, was about $0.7B on December 21."
+  ],
+  [
+   "vendor",
+   89,
+   "analyst_take",
+   "APPEND",
+   "\n\nUpdate (Dec 2026): On December 10 ZoomInfo acquired Lavender, the AI email-coaching company, on undisclosed terms. Its models move into GTM One and GTM.AI. If you use Lavender on its own, ask ZoomInfo what happens to your plan before you renew."
+  ],
+  [
+   "vendor",
+   89,
+   "last_valuation",
+   null,
+   "~$0.7B market cap (Dec 21, 2026; down from $20B+ 2021 peak)"
+  ],
+  [
+   "vendor",
+   89,
+   "last_valuation_usd_m",
+   null,
+   680
+  ],
+  [
+   "vendor",
+   89,
+   "last_updated",
+   null,
+   "20261222"
+  ],
+  [
+   "vendor",
+   63,
+   "entry_price",
+   "Free tier · Launch",
+   "Free tier · Flex $50/mo (monthly only, 500 data credits + 3,000 actions) · Launch"
+  ],
+  [
+   "vendor",
+   63,
+   "entry_price",
+   "Oct 2026",
+   "Dec 2026"
+  ],
+  [
+   "vendor",
+   63,
+   "last_updated",
+   null,
+   "20261222"
+  ],
+  [
+   "vendor",
+   181,
+   "analyst_take",
+   "a business reported at ~€40M ARR (CFNews, October 2025)",
+   "a business that says it has reached $65M ARR (December 2026, company-stated)"
+  ],
+  [
+   "vendor",
+   181,
+   "analyst_take",
+   "At $39–$99/seat/month,",
+   "At $55–$87/seat/month on annual billing,"
+  ],
+  [
+   "vendor",
+   181,
+   "analyst_take",
+   "in the $39–$99/seat budget range",
+   "in the $55–$87/seat budget range"
+  ],
+  [
+   "vendor",
+   181,
+   "analyst_take",
+   "APPEND",
+   "\n\nUpdate (Dec 2026): On December 10 lemlist announced a $90M secondary transaction led by Noteus Partners, which takes a minority stake. Every dollar went to existing holders, including $10M to current and former employees; no new money went into the company. lemlist says it has raised no primary capital since 2018, has $65M ARR growing about 50% a year, and runs a 30% EBITDA margin (all company-stated). The ~$15M raised previously shown here had no source and has been removed."
+  ],
+  [
+   "vendor",
+   181,
+   "total_raised",
+   null,
+   "None since 2018 (bootstrapped; company-stated)"
+  ],
+  [
+   "vendor",
+   181,
+   "total_raised_usd_m",
+   null,
+   null
+  ],
+  [
+   "vendor",
+   181,
+   "last_round_size_usd_m",
+   null,
+   null
+  ],
+  [
+   "vendor",
+   181,
+   "last_updated",
+   null,
+   "20261222"
+  ],
+  [
+   "vendor",
+   157,
+   "entry_price",
+   "$25/mo (Basic)",
+   "$28/mo (Basic, annual; $39 monthly)"
+  ],
+  [
+   "vendor",
+   157,
+   "last_updated",
+   null,
+   "20261222"
+  ],
+  [
+   "vendor",
+   76,
+   "entry_price",
+   "Hypergrowth $97/mo",
+   "Hypergrowth $107/mo"
+  ],
+  [
+   "vendor",
+   76,
+   "entry_price",
+   "verified instantly.ai Aug 2026",
+   "verified instantly.ai Dec 2026"
+  ],
+  [
+   "vendor",
+   76,
+   "last_updated",
+   null,
+   "20261222"
+  ],
+  [
+   "comparison",
+   464,
+   "content",
+   "PREPEND",
+   "<p><em><strong>Updated Dec 22, 2026:</strong> The names moved but the prices did not. Opus 5.6 and Sonnet 5.6 replaced Opus 5.5 and Sonnet 5.5 at the same list prices, and GPT-6.3 Astra (December 11) lists at the same $8/$40 as GPT-6.2 Astra. Where the analysis below names the older versions, the comparison still holds. Anthropic also completed its IPO on November 20.</em></p>\n"
+  ],
+  [
+   "comparison",
+   464,
+   "content",
+   "<td>GPT-6.2 Astra — $8 / $40</td>",
+   "<td>GPT-6.3 Astra — $8 / $40 (Dec 11, 2026)</td>"
+  ],
+  [
+   "comparison",
+   464,
+   "content",
+   "<td>Opus 5.5 — $4 / $20 (Sep 22, 2026)</td>",
+   "<td>Opus 5.6 — $4 / $20 (Dec 21, 2026)</td>"
+  ],
+  [
+   "comparison",
+   464,
+   "content",
+   "<td>Sonnet 5.5 — $2 / $10 (Sep 28, 2026)</td>",
+   "<td>Sonnet 5.6 — $2 / $10 (Dec 2026)</td>"
+  ],
+  [
+   "comparison",
+   464,
+   "content",
+   "<td>$65B Series H (May 28, 2026)</td>",
+   "<td>IPO, ~$93.5B gross (priced Nov 18, 2026)</td>"
+  ],
+  [
+   "comparison",
+   464,
+   "content",
+   "<td>$965B</td>",
+   "<td>~$1.11T at the $83 IPO price</td>"
+  ],
+  [
+   "comparison",
+   464,
+   "content",
+   "<td>~$132B; confidential IPO S-1 filed Jun 1, 2026</td>",
+   "<td>~$132B before the IPO; IPO closed Nov 20, 2026</td>"
+  ],
+  [
+   "comparison",
+   464,
+   "verdict",
+   "GPT-6.2 Astra",
+   "GPT-6.3 Astra"
+  ],
+  [
+   "comparison",
+   464,
+   "verdict",
+   "of Opus 5.5 and Sonnet 5.5",
+   "of Opus 5.6 and Sonnet 5.6"
+  ],
+  [
+   "comparison",
+   464,
+   "decision_rule_a",
+   "Opus 5.5 or Sonnet 5.5",
+   "Opus 5.6 or Sonnet 5.6"
+  ],
+  [
+   "comparison",
+   464,
+   "decision_rule_b",
+   "of Opus 5.5 and Sonnet 5.5",
+   "of Opus 5.6 and Sonnet 5.6"
+  ],
+  [
+   "comparison",
+   464,
+   "last_updated",
+   null,
+   "20261222"
+  ],
+  [
+   "comparison",
+   185,
+   "excerpt",
+   "at roughly $15M ARR",
+   "at $65M ARR on its own December 2026 figure"
+  ],
+  [
+   "posts",
+   662,
+   "content",
+   "frontier prices updated Nov 23, 2026",
+   "frontier prices updated Nov 23, 2026; in December, Opus 5.6, Sonnet 5.6 and GPT-6.3 Astra replaced their predecessors at the same prices"
+  ],
+  [
+   "posts",
+   820,
+   "content",
+   "agreeing to buy Level AI for about $325M in cash.",
+   "agreeing to buy Level AI for about $325M in cash; it completed the deal on November 24 <em>(updated Dec 22, 2026)</em>."
+  ],
+  [
+   "posts",
+   820,
+   "content",
+   " agreement for Level AI are not on the tracker",
+   " purchase of Level AI are not on the tracker"
+  ],
+  [
+   "stack",
+   84,
+   "content",
+   "Starter tier ($149/mo)",
+   "Launch tier ($167/mo billed annually, $185 monthly)"
+  ],
+  [
+   "stack",
+   84,
+   "content",
+   "($15/seat/mo)",
+   "($20/seat/mo, or $7 billed annually)"
+  ],
+  [
+   "stack",
+   84,
+   "content",
+   "($1,500/mo)",
+   "(~$6,000/mo, estimated)"
+  ],
+  [
+   "stack",
+   84,
+   "content",
+   "($59/mo)",
+   "($55/mo billed annually)"
+  ],
+  [
+   "stack",
+   82,
+   "content",
+   "would add $149/month",
+   "would add at least $50/month (its Flex plan)"
+  ],
+  [
+   "stack",
+   82,
+   "content",
+   "($37/mo)",
+   "($47/mo)"
+  ],
+  [
+   "stack",
+   82,
+   "content",
+   "($34/mo)",
+   "($35/mo billed annually)"
+  ]
+ ],
+ "events": [
+  {
+   "title": "Claude (Anthropic) — round — 2026-05-28",
+   "slug": "claude-anthropic-round-2026-05-28",
+   "status": "publish",
+   "acf": {
+    "company_name": "Claude (Anthropic)",
+    "vendor": 68,
+    "category": 12,
+    "event_type": "round",
+    "stage": "Series D+",
+    "amount_usd_m": 65000,
+    "valuation_usd_m": 965000,
+    "event_date": "2026-05-28",
+    "source_url": "https://techcrunch.com/2026/05/28/anthropic-raises-65-billion-nears-1t-valuation-ahead-of-ipo/",
+    "analyst_note": "$65B Series H at a $965B post-money valuation, Anthropic's last private round before its November 2026 IPO."
+   }
+  },
+  {
+   "title": "Lavender — ma — 2026-12-10",
+   "slug": "lavender-ma-2026-12-10",
+   "status": "publish",
+   "acf": {
+    "company_name": "Lavender",
+    "category": 13,
+    "event_type": "ma",
+    "stage": "Acquired",
+    "amount_usd_m": null,
+    "valuation_usd_m": null,
+    "event_date": "2026-12-10",
+    "source_url": "https://www.zoominfo.com/newsroom/press-releases/zoominfo-acquires-lavender",
+    "analyst_note": "ZoomInfo acquired Lavender, the AI email-coaching company, on undisclosed terms. Its models move into GTM One and GTM.AI. Via ZoomInfo newsroom."
+   }
+  }
+ ]
+}

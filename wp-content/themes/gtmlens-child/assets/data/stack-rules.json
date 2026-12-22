@@ -1,10 +1,10 @@
-// Pricing as of August 2026 (Claude note updated November 2026) — verify before publishing
+// Pricing as of August 2026 (Claude and Clay notes updated December 2026) — verify before publishing
 {
   "vendors": {
     "clay": {
       "name": "Clay",
       "category": "data-enrichment",
-      "entryPrice": 54,
+      "entryPrice": 50,
       "tier": "$$",
       "fitTags": [
         "seed",
@@ -16,7 +16,7 @@
         "smb",
         "mid-market"
       ],
-      "pricingNote": "Launch from $54/mo on annual billing (180K actions/yr); $167/mo on monthly billing. Metered in Actions + data credits since the Mar 2026 repackaging",
+      "pricingNote": "Flex $50/mo (monthly only); Launch $167/mo on annual billing, $185 monthly. Metered in Actions + data credits since the Mar 2026 repackaging",
       "url": "/vendors/clay/"
     },
     "apollo": {
@@ -477,7 +477,7 @@
         "series-c",
         "enterprise"
       ],
-      "pricingNote": "API list, Nov 2026: Haiku 5.5 $0.10/$0.50 (prompts up to 100k tokens; $0.50/$2.50 above), Sonnet 5.5 $2/$10, Opus 5.5 $4/$20, Fable 5.2 $8/$40 per M input/output tokens; usage-based",
+      "pricingNote": "API list, Dec 2026: Haiku 5.5 $0.10/$0.50 (prompts up to 100k tokens; $0.50/$2.50 above), Sonnet 5.6 $2/$10, Opus 5.6 $4/$20, Fable 5.2 $8/$40 per M input/output tokens; usage-based",
       "url": "/vendors/claude-anthropic/"
     }
   },

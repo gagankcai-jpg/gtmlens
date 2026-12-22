@@ -120,7 +120,7 @@ while ( have_posts() ) :
 	$gl_has    = ( $gl_tr_m || $gl_val_m || $gl_lr_m || $gl_stage || $gl_fnd || $gl_hq );
 	if ( $gl_has ) : ?>
 	<div class="gl-vendor-stats">
-		<?php if ( $gl_tr_m ) : ?><div class="gl-vstat"><span class="gl-vstat__label">Total raised</span><span class="gl-vstat__val"><?php echo esc_html( $gl_fmt( $gl_tr_m ) ); ?></span></div><?php endif; ?>
+		<?php if ( $gl_tr_m ) : ?><div class="gl-vstat"><span class="gl-vstat__label"><?php echo $gl_lr_m > $gl_tr_m ? 'Raised before last round' : 'Total raised'; ?></span><span class="gl-vstat__val"><?php echo esc_html( $gl_fmt( $gl_tr_m ) ); ?></span></div><?php endif; ?>
 		<?php if ( $gl_val_m ) : ?><div class="gl-vstat gl-vstat--accent"><span class="gl-vstat__label">Last valuation</span><span class="gl-vstat__val"><?php echo esc_html( $gl_fmt( $gl_val_m ) ); ?></span></div><?php endif; ?>
 		<?php if ( $gl_lr_m || $gl_lr_dt ) : ?>
 			<div class="gl-vstat"><span class="gl-vstat__label">Last round</span><span class="gl-vstat__val"><?php

@@ -67,6 +67,7 @@ function gtmlens_classify_vendor( $vendor_id ) {
 		if ( $round_d && preg_match( '/^(\d{4})-(\d{2})/', $round_d, $rd ) ) {
 			$months = ( ( (int) date( 'Y' ) - (int) $rd[1] ) * 12 ) + ( (int) date( 'n' ) - (int) $rd[2] );
 		}
+		if ( 'Acquired' !== $stage && $months <= 12 ) return 'leader'; // newly listed
 		return $months <= 36 ? 'established' : 'incumbent';
 	}
 	$s = gtmlens_scale_score( $vendor_id );
@@ -105,6 +106,7 @@ function gtmlens_dot_px_from_velocity( $score ) {
 function gtmlens_fmt_raised( $m ) {
 	$m = (int) $m;
 	if ( $m <= 0 ) return '';
+	if ( $m >= 1000000 ) return '$' . number_format( $m / 1000000, 2 ) . 'T';
 	if ( $m >= 1000 ) return '$' . number_format( $m / 1000, 1 ) . 'B';
 	return '$' . number_format( $m ) . 'M';
 }
@@ -116,7 +118,7 @@ function gtmlens_scale_chip( $vendor_id ) {
 	// Gemini's "valuation" is Alphabet's market cap (parent), not a comparable
 	// startup raise — label it as such instead of an outlier $2.4T figure.
 	if ( 'gemini-google' === get_post_field( 'post_name', $vendor_id ) ) return 'Public · Alphabet';
-	if ( in_array( $stage, [ 'Public', 'IPO' ], true ) ) return 'Public';
+	if ( in_array( $stage, [ 'Public', 'IPO' ], true ) ) return $val > 0 ? 'Public · ' . gtmlens_fmt_raised( $val ) : 'Public';
 	if ( 'Acquired' === $stage ) return 'Acquired';
 	if ( $val >= 1000 ) return gtmlens_fmt_raised( $val ) . ' valuation';
 	if ( $raised > 0 )  return gtmlens_fmt_raised( $raised ) . ' raised';
@@ -285,8 +287,9 @@ function gtmlens_market_map_render() {
 		}
 	}
 
+	// scale_score is banded, so ties are broken by valuation, then capital raised.
 	$ranked_scale = $dots;
-	usort( $ranked_scale, function ( $a, $b ) { return $b['scale_score'] - $a['scale_score']; } );
+	usort( $ranked_scale, function ( $a, $b ) { return [ $b['scale_score'], $b['val_m'], $b['raised_m'] ] <=> [ $a['scale_score'], $a['val_m'], $a['raised_m'] ]; } );
 	$top12_ids = array_flip( array_map( function ( $d ) { return $d['id']; }, array_slice( $ranked_scale, 0, 12 ) ) );
 	foreach ( $dots as &$d ) {
 		$d['show_amount']  = isset( $top12_ids[ $d['id'] ] );
@@ -313,7 +316,10 @@ function gtmlens_market_map_render() {
 	// Leaderboards exclude Foundation Models: their parent-scale valuations and
 	// mega-rounds (Claude/GPT/Gemini) otherwise swamp the GTM-tool rankings.
 	$gl_is_gtm = function ( $d ) { return 'foundation-models' !== $d['cat']; };
-	$top_scale = array_slice( array_values( array_filter( $ranked_scale, $gl_is_gtm ) ), 0, 5 );
+	// The leaderboard ranks on valuation or market cap itself, not the banded score.
+	$top_scale = array_values( array_filter( $dots, $gl_is_gtm ) );
+	usort( $top_scale, function ( $a, $b ) { return [ $b['val_m'], $b['raised_m'] ] <=> [ $a['val_m'], $a['raised_m'] ]; } );
+	$top_scale = array_slice( $top_scale, 0, 5 );
 	$top_momentum = $dots;
 	usort( $top_momentum, function ( $a, $b ) { return $b['momentum_score'] - $a['momentum_score']; } );
 	$top_momentum = array_slice( array_values( array_filter( $top_momentum, function ( $d ) use ( $gl_is_gtm ) { return $d['momentum_score'] > 35 && $gl_is_gtm( $d ); } ) ), 0, 5 );

@@ -18,15 +18,6 @@ $stack_total       = isset( $stack_counts->publish ) ? (int) $stack_counts->publ
 $insight_counts    = wp_count_posts( 'post' );
 $insight_total     = isset( $insight_counts->publish ) ? (int) $insight_counts->publish : 0;
 
-// ── Market map post ─────────────────────────────────────────────────────────
-$market_map_posts = get_posts( [
-	'post_type'      => 'post',
-	'name'           => 'ai-gtm-market-map-q2-2026',
-	'posts_per_page' => 1,
-	'post_status'    => 'publish',
-] );
-$market_map = $market_map_posts ? $market_map_posts[0] : null;
-
 // ── Featured report post ─────────────────────────────────────────────────────
 // Monthly Stack Movements columns (category 81) never take the flagship slot.
 $flagship_posts = get_posts( [
@@ -39,16 +30,8 @@ $flagship_posts = get_posts( [
 ] );
 $flagship = $flagship_posts ? $flagship_posts[0] : null;
 
-// ── Market map SVG URL ───────────────────────────────────────────────────────
-$map_img_url = '';
-if ( $market_map ) {
-	$map_img_id  = get_post_thumbnail_id( $market_map->ID );
-	$map_img_url = $map_img_id
-		? wp_get_attachment_image_url( $map_img_id, 'full' )
-		: home_url( '/wp-content/uploads/2026/04/ai-gtm-market-map-q2-2026.svg' );
-} else {
-	$map_img_url = home_url( '/wp-content/uploads/2026/04/ai-gtm-market-map-q2-2026.svg' );
-}
+// ── Featured report image: always the flagship's own cover ───────────────────
+$map_img_url = $flagship ? (string) get_the_post_thumbnail_url( $flagship->ID, 'large' ) : '';
 
 // ── Latest 3 insights ───────────────────────────────────────────────────────
 $latest_insights = get_posts( [
@@ -346,17 +329,19 @@ endif;
 			</a>
 		</div>
 
-		<!-- RIGHT: market map SVG thumbnail -->
+		<!-- RIGHT: flagship report cover -->
+		<?php if ( $map_img_url ) : ?>
 		<div class="glhp-report__visual">
-			<a href="<?php echo esc_url( $market_map ? get_permalink( $market_map->ID ) : home_url( '/ai-gtm-market-map-q2-2026/' ) ); ?>" class="glhp-report__map-link" aria-label="<?php esc_attr_e( 'View AI GTM Market Map', 'gtmlens-child' ); ?>">
+			<a href="<?php echo esc_url( get_permalink( $flagship->ID ) ); ?>" class="glhp-report__map-link" aria-label="<?php echo esc_attr( get_the_title( $flagship->ID ) ); ?>">
 				<img
 					src="<?php echo esc_url( $map_img_url ); ?>"
-					alt="<?php esc_attr_e( 'AI GTM Market Map', 'gtmlens-child' ); ?>"
+					alt=""
 					class="glhp-report__map-img"
-					loading="eager"
+					loading="lazy"
 				>
 			</a>
 		</div>
+		<?php endif; ?>
 
 	</div>
 </section>

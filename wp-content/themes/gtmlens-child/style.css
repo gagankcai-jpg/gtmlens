@@ -3036,7 +3036,7 @@ a:hover {
 .gl-insight-hero.gradient-emerald{ background: linear-gradient(135deg, #064e3b 0%, #047857 60%, #34d399 100%); }
 .gl-insight-hero.gradient-slate  { background: linear-gradient(135deg, #1e293b 0%, #475569 60%, #94a3b8 100%); }
 .gl-insight-hero .gl-ih-eyebrow { display: inline-block; font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; background: rgba(255,255,255,.20); padding: .3rem .65rem; border-radius: 9999px; margin-bottom: .85rem; }
-.gl-insight-hero .gl-ih-title { font-size: 2.1rem; line-height: 1.18; font-weight: 800; margin: 0 0 .65rem; max-width: 800px; }
+.gl-insight-hero .gl-ih-title { color: #fff; font-size: 2.1rem; line-height: 1.18; font-weight: 800; margin: 0 0 .65rem; max-width: 800px; }
 .gl-insight-hero .gl-ih-meta { font-size: .85rem; opacity: .9; }
 @media (max-width: 720px) { .gl-insight-hero { padding: 2rem 1.25rem 1.5rem; } .gl-insight-hero .gl-ih-title { font-size: 1.5rem; } }
 /* === /P11e funding === */
@@ -3170,7 +3170,7 @@ a:hover {
 .gl-mm-legend-card__ex img { width: 14px; height: 14px; border-radius: 3px; object-fit: contain; background: #f6f7fb; }
 
 /* P12 hero pulse strip */
-.gl-pulse-strip { margin: 1.25rem 0; }
+.gl-pulse-strip { margin: 1.25rem auto; }
 .gl-pulse-strip__head { display: flex; align-items: center; gap: .5rem; margin-bottom: .6rem; }
 .gl-pulse-strip__dot {
   width: 8px; height: 8px; border-radius: 50%; background: #047857;
@@ -3510,6 +3510,23 @@ a:hover {
 /* Tighten Y-axis labels for continuous scale */
 .gl-mm3 .gl-mm2__y-label em { font-style: normal; font-weight: 700; font-size: .65rem; color: #5b6b85; }
 
+/* Dots keep their set size; axis labels stay inside the card */
+.gl-mm2-dot__chip { flex: 0 0 auto; }
+.gl-mm3 .gl-mm2__plot-wrap { grid-template-columns: 136px 1fr; }
+.gl-mm3 .gl-mm2__y-title { left: 10px; top: 50%; bottom: auto; transform: translateY(-50%) rotate(180deg); writing-mode: vertical-rl; }
+@media (max-width: 600px) {
+  .gl-mm3 .gl-mm2__plot-wrap { grid-template-columns: 70px 1fr; padding: 14px 10px 52px 4px; }
+  .gl-mm3 .gl-mm2__y-label { right: 6px; max-width: 64px; white-space: normal; letter-spacing: 0; }
+  .gl-mm3 .gl-mm2__y-label em { font-size: .5rem; letter-spacing: 0; }
+  .gl-mm3 .gl-mm2__y-title { display: none; }
+  .gl-mm3 .gl-mm2__x-label { font-size: .5rem; letter-spacing: 0; }
+  .gl-mm3 .gl-mm2__x-label[style*="32%"], .gl-mm3 .gl-mm2__x-label[style*="58%"] { display: none; }
+  .gl-mm3 .gl-mm2-dot__chip { width: calc(var(--dz) * .62) !important; height: calc(var(--dz) * .62) !important; }
+  .gl-mm3 .gl-mm2-dot__chip img { width: 60%; height: 60%; }
+  .gl-mm3 .gl-mm2-dot__initial { font-size: .6rem; }
+  .gl-mm3 .gl-mm2-dot__label { font-size: .5rem; padding: 0 3px; }
+}
+
 /* X-axis numeric labels along the bottom (replaces verbal buckets) */
 .gl-mm3 .gl-mm2__x-label { font-size: .65rem; font-weight: 700; color: #5b6b85; }
 
@@ -3790,13 +3807,11 @@ a.gl-spark-col:hover .gl-spark-amt { color: #1d4ed8; }
 
 /* ≤1024px: market map dot label collisions — shrink labels + tighter dot spacing */
 @media (max-width: 1024px) {
-  .gl-mm2-dot { width: 24px !important; height: 24px !important; }
   .gl-mm2-dot__amount { font-size: 9px !important; bottom: -16px !important; }
   .gl-mm4-plot { min-height: 480px !important; }
   .gl-mm-legend, .gl-mm-filter { font-size: 11px; }
 }
 @media (max-width: 720px) {
-  .gl-mm2-dot { width: 18px !important; height: 18px !important; }
   .gl-mm2-dot__amount { display: none !important; }
   .gl-mm4-plot { min-height: 380px !important; padding: 8px !important; }
   .gl-mm4-quadrant-label { font-size: 9px !important; }
