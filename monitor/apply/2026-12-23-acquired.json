@@ -1,0 +1,115 @@
+{
+ "new_events": [
+  {
+   "title": "Warmly — round — 2025-02-04",
+   "acf": {
+    "company_name": "Warmly",
+    "vendor": 100,
+    "category": 82,
+    "event_type": "round",
+    "stage": "Series A",
+    "amount_usd_m": 6,
+    "valuation_usd_m": null,
+    "event_date": "20250204",
+    "source_url": "https://www.warmly.ai/p/blog/warmly-closes-17-million-in-series-a",
+    "analyst_note": "$6M Series A+ led by RTP Global, bringing Warmly's Series A to $17M in total. Its last private round before HubSpot bought it in 2026."
+   }
+  },
+  {
+   "title": "Warmly — round — 2023-10-19",
+   "acf": {
+    "company_name": "Warmly",
+    "vendor": 100,
+    "category": 82,
+    "event_type": "round",
+    "stage": "Series A",
+    "amount_usd_m": 11,
+    "valuation_usd_m": null,
+    "event_date": "20231019",
+    "source_url": "https://techcrunch.com/2023/10/19/warmly-pivots-from-zoom-tool-to-directing-warm-leads-to-sales/",
+    "analyst_note": "$11M Series A led by Felicis, with NFX, Zoom Ventures, F-Prime Capital and Maven Ventures."
+   }
+  },
+  {
+   "title": "Highspot — round — 2022-01-13",
+   "acf": {
+    "company_name": "Highspot",
+    "vendor": 332,
+    "category": 277,
+    "event_type": "round",
+    "stage": "Series D+",
+    "amount_usd_m": 248,
+    "valuation_usd_m": 3500,
+    "event_date": "20220113",
+    "source_url": "https://www.highspot.com/blog/highspot-closes-248-million-series-f-round-to-accelerate-growth-and-product-innovation",
+    "analyst_note": "$248M Series F at a $3.5B post-money valuation; $648M raised in total (company-stated). Its last private round before the 2026 merger with Seismic."
+   }
+  }
+ ],
+ "link": {
+  "299": 184,
+  "317": 104
+ },
+ "vendors": {
+  "100": {
+   "last_round_date": "20260630",
+   "last_round_size_usd_m": null,
+   "last_round_source_url": "https://www.warmly.ai/p/blog/warmly-is-joining-hubspot",
+   "total_raised": "~$22M (per HubSpot)",
+   "total_raised_usd_m": 22,
+   "last_updated": "20261223"
+  },
+  "332": {
+   "last_round_date": "20260818",
+   "last_round_size": "",
+   "last_round_size_usd_m": null,
+   "last_round_source_url": "https://www.highspot.com/blog/seismic-completes-highspot-merger/",
+   "last_updated": "20261223"
+  },
+  "184": {
+   "last_round_date": "20201112",
+   "last_round_source_url": "https://www.pipedrive.com/en/newsroom/sales-crm-pipedrive-announces-majority-investment-from-vista-equity-partners",
+   "last_updated": "20261223"
+  },
+  "181": {
+   "last_round_date": "",
+   "last_updated": "20261223"
+  },
+  "156": {
+   "last_round_date": "",
+   "last_updated": "20261223"
+  },
+  "154": {
+   "last_round_date": "",
+   "last_updated": "20261223"
+  },
+  "103": {
+   "last_round_date": "",
+   "last_updated": "20261223"
+  },
+  "98": {
+   "last_round_date": "",
+   "last_updated": "20261223"
+  },
+  "83": {
+   "last_round_date": "",
+   "last_updated": "20261223"
+  },
+  "76": {
+   "last_round_date": "",
+   "last_updated": "20261223"
+  },
+  "67": {
+   "last_round_date": "",
+   "last_updated": "20261223"
+  }
+ },
+ "replace": [
+  [
+   "100",
+   "swot_strengths",
+   "The $23M funding base",
+   "The roughly $22M raised"
+  ]
+ ]
+}
