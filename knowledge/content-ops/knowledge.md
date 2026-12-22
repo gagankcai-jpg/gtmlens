@@ -480,3 +480,10 @@ Hypothesis #7 (roundup research misses rounds): 1 confirmation (Bland, found 202
 - **Default Series A:** dated May 27, 2026 from Default's own post (page date). $9.4M is Dealroom only; size stays undisclosed until a second independent source.
 - **Lyzr $100M:** still unconfirmed Dec 22, 2026. The af.net "secures" item is from July 8, not December; Lyzr's newsroom shows a $500M Series B valuation but no closing notice.
 - `last_round_size` written as "Undisclosed (…)" leaves a stray bracket in the tracker; write plain "Undisclosed".
+
+- **Views batch 2 (live Dec 22, 2026):** ZoomInfo, HubSpot, lemlist; 12 profiles now have a view. Before writing a view, read the vendor's own pricing page and any acquired product's home page: a same-day data review had missed ZoomInfo's new prices, lemlist's unlimited-user Email plan and Lavender's Dec 31 shutdown.
+- `entry_price` prints after "from", so start it with the amount, not a plan name. Comparison and stack pages read it from the profile; comparison notes and article text do not.
+- Comparison table rows (`winner_by_dimension`) are not in REST: rebuild them from the public page and post all rows to `/gtmlens/v1/acf-repeater`.
+- `stack-rules.json` starts with a `//` line, so strip it before validating.
+- HubSpot–Warmly: acquired per HubSpot's own page; no closing date published. PENDING now covers Braze and Cresta only.
+- Run full-site sweeps one at a time: three at once made 12 pages fail to load.
