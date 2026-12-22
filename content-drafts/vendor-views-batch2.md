@@ -1,6 +1,6 @@
 # Vendor views, batch 2 draft: ZoomInfo, HubSpot, lemlist
 
-**Status: draft for Gagan's edits, Dec 22, 2026. Nothing here is on the site.**
+**Status: approved by Gagan as drafted, Dec 22, 2026. Published the same day.
 
 Same format as batch 1. Only "Our view", "Verdict" and "Last reviewed" would be published. These are desk judgements: no product was tested and no customer was interviewed. All three existing takes were checked again today, and two contain facts that are now wrong (see "Profile fixes").
 

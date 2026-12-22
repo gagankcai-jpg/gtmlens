@@ -1,0 +1,271 @@
+{
+ "vendors": {
+  "89": {
+   "name": "ZoomInfo",
+   "set": {
+    "view_text": "ZoomInfo is still the one to beat for direct phone numbers at large companies, and that is the main reason to pay for it. This month it published prices, from $3,000 a year for Starter and $10,000 for Pro, so smaller teams can now try it without a large contract. Customers are spending less with it over time: net revenue retention was 88% in the third quarter. That gives you room to negotiate.",
+    "view_verdict": "Buy",
+    "view_verdict_note": "For large field sales teams that call into big companies and can measure their connect rates. <strong>Pilot</strong> on Starter if you are a smaller team that needs phone numbers. <strong>Existing customers:</strong> compare your renewal with the new packages before you sign.",
+    "view_reviewed": "20261222",
+    "last_updated": "20261222",
+    "entry_price": "Starter from $3,000/yr; Pro from $10,000/yr; Enterprise custom (published)"
+   },
+   "cut": [
+    [
+     "analyst_take",
+     "Verdict: ",
+     "Update (Oct 2026):"
+    ]
+   ],
+   "replace": [
+    [
+     "analyst_take",
+     "Its models move into GTM One and GTM.AI. If you use Lavender on its own, ask ZoomInfo what happens to your plan before you renew.",
+     "Lavender's email coach shuts down on December 31, 2026, and its models move into GTM One and GTM.AI. If you use it, save anything you need before then and ask ZoomInfo about unused prepaid time. ZoomInfo also published prices this month: Starter from $3,000 a year, Pro from $10,000 and Enterprise by quote. The price comparisons in our original analysis were written before that."
+    ],
+    [
+     "swot_weaknesses",
+     "Contract minimums and aggressive renewal negotiations have",
+     "High contract minimums, before entry prices were published in December 2026, and aggressive renewal negotiations have"
+    ],
+    [
+     "worst_fit",
+     "- Startups and SMBs with under 50 reps — ZoomInfo's minimum contract sizes and per-seat pricing create a cost structure that Apollo's self-serve model undercuts by 60–80%",
+     "- Small teams that mainly need email prospecting — ZoomInfo's Starter plan begins at $3,000 a year, while Apollo has a free plan and paid plans from $49 per user a month"
+    ]
+   ]
+  },
+  "74": {
+   "name": "HubSpot",
+   "set": {
+    "view_text": "HubSpot is still the safest default for a young company that wants sales, marketing and customer records in one place. It is also in the middle of a reset: co-founder Brian Halligan returned as CEO on November 12, 2026, a month after it changed how customers pay for AI. The core product is a safe choice, but its AI prices may move again.",
+    "view_verdict": "Buy",
+    "view_verdict_note": "For seed to Series B companies with mostly inbound leads and no operations team. <strong>Wait</strong> on large prepaid AI credit commitments until the new pricing settles. <strong>Skip</strong> if you need complex territories or quoting, or if outbound runs mainly in other tools.",
+    "view_reviewed": "20261222",
+    "last_updated": "20261222"
+   },
+   "cut": [],
+   "replace": []
+  },
+  "181": {
+   "name": "lemlist",
+   "set": {
+    "view_text": "lemlist puts email, LinkedIn and calls in one tool that a small team can run without specialists. The Email plan now covers unlimited users for one price, from $55 a month on annual billing, which makes it cheap to try. If you mainly send cold email in high volume, compare inbox placement with Smartlead and Instantly first.",
+    "view_verdict": "Pilot",
+    "view_verdict_note": "For small and mid-size teams that want several channels in one tool, using the 14-day free trial. <strong>Skip</strong> if high-volume cold email is all you need.",
+    "view_reviewed": "20261222",
+    "last_updated": "20261222",
+    "entry_price": "Email from $55/mo (annual; $69 monthly), unlimited users, 50,000 emails/mo; Multichannel $87/user/mo (annual; $109 monthly); Enterprise custom"
+   },
+   "cut": [
+    [
+     "analyst_take",
+     "Verdict: ",
+     "Update (Oct 2026):"
+    ]
+   ],
+   "replace": [
+    [
+     "analyst_take",
+     "At $55–$87/seat/month on annual billing, Lemlist is",
+     "At $55 a month for Email (unlimited users) or $87 per user a month for Multichannel, both on annual billing, Lemlist is"
+    ],
+    [
+     "analyst_take",
+     "The ~$15M raised previously shown here had no source and has been removed.",
+     "The ~$15M raised previously shown here had no source and has been removed. We also corrected the pricing: the Email plan covers unlimited users for one price, and only Multichannel is charged per user."
+    ],
+    [
+     "swot_weaknesses",
+     "The pricing model — per seat rather than per mailbox — becomes expensive",
+     "The Multichannel plan is priced per user, which becomes expensive"
+    ],
+    [
+     "swot_strengths",
+     "in the $39–$99/seat tier",
+     "in this price range"
+    ],
+    [
+     "worst_fit",
+     "- Enterprise buyers who need SSO, advanced admin controls, role-based permissions, and a formal security review process\n",
+     ""
+    ]
+   ]
+  },
+  "100": {
+   "name": "Warmly",
+   "set": {
+    "last_updated": "20261222"
+   },
+   "cut": [],
+   "replace": [
+    [
+     "analyst_take",
+     "As of October 29 we have found no primary confirmation that the deal has closed, and Warmly",
+     "HubSpot now says it has acquired Warmly but has not published a closing date (checked December 22). Warmly"
+    ]
+   ]
+  }
+ },
+ "comparisons": {
+  "185": {
+   "acf": [
+    [
+     "decision_rule_b",
+     "- You need unlimited sender accounts to protect domain reputation at scale, and Lemlist's per-seat model creates pricing friction before you hit the volume where it pays off.",
+     "- You need more volume for the money: Smartlead's Pro plan includes 90,000 sends a month at $78 on annual billing, against 50,000 in Lemlist's entry Email plan at $55."
+    ]
+   ],
+   "rows": [
+    {
+     "dimension": "Pricing transparency",
+     "winner": "Smartlead",
+     "note": "Both publish their prices. Smartlead's tiers run from $39/month (Base, 2,000 contacts; $32 on annual) with unlimited email accounts. Lemlist's Email plan is $55/month on annual billing ($69 monthly) with unlimited users and 50,000 emails; Multichannel is $87 per user a month ($109 monthly). Emails and phone numbers cost extra credits on Lemlist. Smartlead stays ahead because its tiers list contacts and sends side by side."
+    },
+    {
+     "dimension": "ICP fit for SMB",
+     "winner": "Lemlist",
+     "note": "Lemlist is purpose-built for the 5–50 person company where the founder or a single AE is running relationship-first outbound with personalized images, custom landing pages, and LinkedIn touchpoints in the same sequence. The visual campaign builder and Lemverse community produce high-quality sequence templates that SMB operators can implement without a dedicated GTM engineer."
+    },
+    {
+     "dimension": "ICP fit for enterprise",
+     "winner": "Smartlead",
+     "note": "Smartlead's unlimited sender account model and centralized inbox management scale cleanly to enterprise SDR teams running 20+ domains in rotation. Lemlist's design-led workflow and per-user Multichannel pricing create operational complexity at scale — managing 50 personalized image variants across a 10-rep team is not a workflow Lemlist optimizes for."
+    },
+    {
+     "dimension": "Data quality / product depth",
+     "winner": "Lemlist",
+     "note": "Lemlist's product depth in personalization — dynamic image variables, video thumbnail personalization, and custom landing page builders per prospect — is unmatched in the cold email category. Smartlead's product depth is concentrated in deliverability infrastructure: email warm-up, domain rotation, and inbox health scoring rather than message quality features."
+    },
+    {
+     "dimension": "Integration breadth",
+     "winner": "Smartlead",
+     "note": "Smartlead integrates natively with Clay, Apollo, HubSpot, and Salesforce with webhook-based triggers that fire on reply, bounce, or sequence completion events. Lemlist has comparable CRM integrations but its API surface is narrower for Clay-native workflows — a meaningful gap as Clay becomes the de facto enrichment layer for modern GTM stacks."
+    },
+    {
+     "dimension": "AI-native features",
+     "winner": "Lemlist",
+     "note": "Lemlist's AI email writer uses prospect LinkedIn and company data to generate personalized openers and icebreakers natively within the sequence builder. Smartlead's AI features are primarily focused on deliverability optimization and subject line testing rather than message generation — a different definition of AI investment that reflects each product's core philosophy."
+    },
+    {
+     "dimension": "Time to value",
+     "winner": "Smartlead",
+     "note": "Smartlead users consistently report sending first campaigns within 24–48 hours of signup — domain connection, warm-up initiation, and sequence launch are all self-serve with minimal configuration friction. Lemlist's onboarding requires more time to configure personalization variables, image templates, and multi-channel steps before a sequence is production-ready."
+    },
+    {
+     "dimension": "Total cost of ownership",
+     "winner": "Tie",
+     "note": "It depends on volume. For a team sending 20,000 emails a month, Lemlist's Email plan costs $55/month and covers up to 50,000 emails with unlimited users, while Smartlead's Pro plan costs $78/month and covers up to 90,000 (both on annual billing). Lemlist is cheaper at that volume; Smartlead costs less per email if you use its full allowance. Adding LinkedIn and calls on Lemlist means the Multichannel plan at $87 per user a month."
+    }
+   ]
+  },
+  "107": {
+   "acf": [
+    [
+     "decision_rule_b",
+     "HubSpot agreed to acquire Warmly (terms undisclosed; close not yet confirmed).",
+     "HubSpot acquired Warmly (terms undisclosed; no closing date published)."
+    ]
+   ]
+  },
+  "109": {
+   "acf": [],
+   "rows": [
+    {
+     "dimension": "Pricing transparency",
+     "winner": "Apollo",
+     "note": "Apollo publishes a free tier, Basic at $49/seat/month billed annually, and higher tiers you can read without a sales call. ZoomInfo began publishing prices in December 2026: Starter from $3,000 a year and Pro from $10,000, with Enterprise still by quote. Those are starting prices, so ask what credits your team would need."
+    },
+    {
+     "dimension": "Pricing-model stability",
+     "winner": "Apollo",
+     "note": "ZoomInfo announced on Aug 5, 2026 that it is moving from seat-based licensing to hybrid consumption pricing, starting late Q3 with migrations running through 2027. Get price-equivalence commitments for your current usage profile in writing before agreeing to migrate."
+    },
+    {
+     "dimension": "Agent access (MCP and CLI)",
+     "winner": "Tie",
+     "note": "Parity as of 2026, and the old Apollo advantage here is gone. Apollo shipped an MCP server in Feb 2026 free on every plan plus a ChatGPT app in late April; ZoomInfo shipped a CLI (Jul 9) and GTM.AI GA (Jul 17) across Claude, ChatGPT, Copilot, Agentforce and Breeze."
+    },
+    {
+     "dimension": "Free-tier usefulness",
+     "winner": "Apollo",
+     "note": "Apollo still wins by default since ZoomInfo has no free tier, but calibrate: Apollo's free plan is now 900 credits per seat per year granted monthly, not the five-figure monthly email credits older comparisons quote. Use it to evaluate, not to operate."
+    },
+    {
+     "dimension": "Enterprise data depth",
+     "winner": "ZoomInfo",
+     "note": "Unchanged by this year's launches. Verified mobile direct dials for VP+ contacts at large enterprises, org-chart mapping and the intent suite remain materially deeper than Apollo's. Community benchmarks put the accuracy gap wide at that tier; treat specific percentages as estimates, not audited figures."
+    },
+    {
+     "dimension": "SMB and mid-market fit",
+     "winner": "Apollo",
+     "note": "For prospecting into companies under roughly 500 employees, Apollo's coverage is sufficient for most outbound motions, an SDR is productive without a data team, and it slots cleanly into a Clay-orchestrated waterfall as one source among several."
+    },
+    {
+     "dimension": "Procurement and compliance",
+     "winner": "ZoomInfo",
+     "note": "SOC 2 Type II, DPAs, data-residency options and a mature vendor-risk package clear enterprise procurement with less friction. Apollo is improving here but is not at parity for regulated or large-enterprise buyers."
+    },
+    {
+     "dimension": "Vendor risk",
+     "winner": "Tie",
+     "note": "Uncomfortable on both sides. ZoomInfo is profitable but flat — Q2 2026 revenue $310.4M, up 1.2% YoY, market cap about $1.2B in late Aug 2026 and down roughly 63% in a year. Apollo is private on a $1.6B valuation set in Aug 2023 with no round since. Keep change-of-control clauses tight either way."
+    }
+   ]
+  }
+ },
+ "content": [
+  [
+   662,
+   "posts",
+   "HubSpot agreed to buy Warmly in the signal layer (June 30; close not yet confirmed)",
+   "HubSpot bought Warmly in the signal layer (announced June 30)"
+  ],
+  [
+   662,
+   "posts",
+   "lemlist now publishes $55 per user per month on annual billing for email and $87 for multichannel",
+   "lemlist now publishes $55 a month on annual billing for email, with unlimited users, and $87 per user for multichannel"
+  ],
+  [
+   654,
+   "posts",
+   "HubSpot agreed to buy Warmly in the signal layer (June 30; close not yet confirmed)",
+   "HubSpot bought Warmly in the signal layer (announced June 30)"
+  ],
+  [
+   642,
+   "posts",
+   "(agreement announced June 30; close not yet confirmed)",
+   "(announced June 30; since acquired)"
+  ],
+  [
+   489,
+   "posts",
+   "(updated Oct 29, 2026: June 30 was the announcement of an agreement; we have found no confirmation the deal has closed)",
+   "(updated Dec 22, 2026: June 30 was the announcement; HubSpot now says it has acquired Warmly, without giving a closing date)"
+  ],
+  [
+   537,
+   "posts",
+   "(updated Oct 29, 2026: June 30 was the announcement of an agreement; we have found no confirmation the deal has closed)",
+   "(updated Dec 22, 2026: June 30 was the announcement; HubSpot now says it has acquired Warmly, without giving a closing date)"
+  ],
+  [
+   207,
+   "pages",
+   "named-account programs and budget over $50K/year",
+   "named-account programs and a budget to match"
+  ],
+  [
+   84,
+   "stack",
+   "($55/mo billed annually) competes with Smartlead and adds LinkedIn step sequencing natively",
+   "(Email plan from $55/mo billed annually) competes with Smartlead; its Multichannel plan ($87 per user/mo) adds LinkedIn steps natively"
+  ]
+ ],
+ "events": {
+  "482": "HubSpot acquired Warmly (announced Jun 30); terms undisclosed. HubSpot now describes the deal as done; no closing date published. Person-level visitor intent plus Inbound/TAM agents fold into HubSpot CRM.",
+  "832": "ZoomInfo acquired Lavender, the AI email-coaching company, on undisclosed terms. Lavender's email coach shuts down Dec 31, 2026; its models move into GTM One and GTM.AI. Via ZoomInfo newsroom and lavender.ai."
+ }
+}
