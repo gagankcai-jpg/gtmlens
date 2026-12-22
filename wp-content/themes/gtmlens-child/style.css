@@ -4092,3 +4092,32 @@ a.gl-spark-col:hover .gl-spark-amt { color: #1d4ed8; }
 .glhp-report__eyebrow { color: #93c5fd; }
 .gl-meta-sep, .gl-num-sep { color: var(--gl-text-muted); }
 .gl-spark-pending { white-space: nowrap; }
+
+
+/* === P22: Market map — names placed by script, list view on phones === */
+.gl-mm3 .gl-mm2-dot .gl-mm2-dot__label { position: absolute; top: calc(100% + 2px); left: 50%; transform: translateX(-50%); margin: 0; max-width: none; overflow: visible; visibility: hidden; }
+.gl-mm3 .gl-mm2-dot.is-labelled .gl-mm2-dot__label,
+.gl-mm3 .gl-mm2-dot:hover .gl-mm2-dot__label,
+.gl-mm3 .gl-mm2-dot:focus-visible .gl-mm2-dot__label { visibility: visible; }
+.gl-mm2-dot__tip-cat { background: #0d1f3c; }
+.gl-mm-list { display: none; }
+@media (max-width: 600px) {
+  .gl-hide-phone,
+  .gl-mm3 .gl-mm2__sub, .gl-mm3 .gl-mm2__legend, .gl-mm3 .gl-mm2__type-row, .gl-mm3 .gl-mm2__plot-wrap,
+  .gl-mm3 .gl-mm-legend-strip, .gl-mm3 .gl-mm2__foot-method, .gl-mm3 .gl-mm-rail__list:nth-child(3) { display: none !important; }
+  .gl-mm-list { display: block; margin: 0 0 20px; }
+  .gl-mm-list__intro { margin: 0 0 14px; font-size: .88rem; line-height: 1.55; color: var(--gl-text-muted); }
+  .gl-mm-list__intro strong { color: #0d1f3c; }
+  .gl-mm-list__cat { background: #fff; border: 1px solid var(--gl-border); border-radius: 8px; margin: 0 0 8px; }
+  .gl-mm-list__cat summary { display: flex; justify-content: space-between; align-items: center; min-height: 46px; padding: 0 14px; font-weight: 700; color: #0d1f3c; cursor: pointer; list-style: none; }
+  .gl-mm-list__cat summary::-webkit-details-marker { display: none; }
+  .gl-mm-list__cat summary:after { content: "+"; margin-left: 12px; font-size: 1.2rem; font-weight: 600; color: var(--gl-text-muted); }
+  .gl-mm-list__cat[open] summary:after { content: "\2212"; }
+  .gl-mm-list__n { margin-left: auto; font-size: .82rem; font-weight: 600; color: var(--gl-text-muted); }
+  .gl-mm-list__cat ul { list-style: none; margin: 0; padding: 0; }
+  .gl-mm-list__cat li { margin: 0; border-top: 1px solid var(--gl-border); }
+  .gl-mm-list__cat li a { display: block; padding: 10px 14px; text-decoration: none; }
+  .gl-mm-list__name { display: block; font-weight: 600; color: #0d1f3c; }
+  .gl-mm-list__meta { display: block; font-size: .8rem; color: var(--gl-text-muted); }
+  .gl-mm-list__all { display: block; padding: 11px 14px; border-top: 1px solid var(--gl-border); font-size: .85rem; font-weight: 600; }
+}

@@ -253,7 +253,6 @@ function gtmlens_market_map_render() {
 		$step = 3.4;
 		foreach ( $idxs as $k => $i ) {
 			if ( $k === 0 ) continue;
-			$dots[ $i ]['suppress_amount'] = true; // spiraled siblings: drop $ label to avoid collision
 			$angle = ( $k * 137.5 ) * M_PI / 180;
 			$r = $step * sqrt( $k );
 			$dots[ $i ]['x'] = max( 3, min( 97, $dots[ $i ]['x'] + $r * cos( $angle ) ) );
@@ -261,41 +260,15 @@ function gtmlens_market_map_render() {
 		}
 	}
 
-	// Name-label collision pass (greedy by scale): in dense clusters only the
-	// dominant vendor keeps a visible name; suppressed names stay in the hover
-	// tooltip and reappear on :hover/:focus via .gl-mm2-dot--nolabel CSS.
-	$gl_label_rects = [];
-	$gl_lbl_order = array_keys( $dots );
-	usort( $gl_lbl_order, function ( $a, $b ) use ( $dots ) { return $dots[ $b ]['scale_score'] - $dots[ $a ]['scale_score']; } );
-	foreach ( $gl_lbl_order as $gl_i ) {
-		$gl_name = $dots[ $gl_i ]['short'] ?? $dots[ $gl_i ]['name'];
-		$gl_w    = max( 6.0, mb_strlen( $gl_name ) * 0.72 ); // label width, % of plot
-		$gl_rect = [
-			$dots[ $gl_i ]['x'] - $gl_w / 2,
-			$dots[ $gl_i ]['y'] + 1.2,
-			$dots[ $gl_i ]['x'] + $gl_w / 2,
-			$dots[ $gl_i ]['y'] + 3.8,
-		];
-		$gl_hit = false;
-		foreach ( $gl_label_rects as $gl_r ) {
-			if ( $gl_rect[0] < $gl_r[2] && $gl_rect[2] > $gl_r[0] && $gl_rect[1] < $gl_r[3] && $gl_rect[3] > $gl_r[1] ) { $gl_hit = true; break; }
-		}
-		if ( $gl_hit ) {
-			$dots[ $gl_i ]['suppress_label'] = true;
-		} else {
-			$gl_label_rects[] = $gl_rect;
-		}
-	}
-
 	// scale_score is banded, so ties are broken by valuation, then capital raised.
 	$ranked_scale = $dots;
 	usort( $ranked_scale, function ( $a, $b ) { return [ $b['scale_score'], $b['val_m'], $b['raised_m'] ] <=> [ $a['scale_score'], $a['val_m'], $a['raised_m'] ]; } );
-	$top12_ids = array_flip( array_map( function ( $d ) { return $d['id']; }, array_slice( $ranked_scale, 0, 12 ) ) );
-	foreach ( $dots as &$d ) {
-		$d['show_amount']  = isset( $top12_ids[ $d['id'] ] );
-		$d['amount_label'] = $d['scale_chip'];
+	foreach ( $ranked_scale as $gl_rank => $gl_d ) {
+		foreach ( $dots as &$d ) {
+			if ( $d['id'] === $gl_d['id'] ) { $d['rank'] = $gl_rank; break; }
+		}
+		unset( $d );
 	}
-	unset( $d );
 
 	$present = [];
 	$type_counts = [ 'leader' => 0, 'challenger' => 0, 'established' => 0, 'emerging' => 0, 'incumbent' => 0, 'niche' => 0 ];
@@ -359,7 +332,6 @@ function gtmlens_market_map_render() {
 			<button class="gl-mm2-leg is-active" data-cat="all" type="button">All categories <span class="gl-mm2-leg__n"><?php echo (int) count( $dots ); ?></span></button>
 			<?php foreach ( $present as $slug => $n ) : ?>
 				<button class="gl-mm2-leg" data-cat="<?php echo esc_attr( $slug ); ?>" type="button">
-					<span class="gl-mm2-leg__sw" style="background:<?php echo esc_attr( $cat_color[ $slug ] ?? '#6B7C99' ); ?>;"></span>
 					<?php echo esc_html( $cat_label[ $slug ] ?? $slug ); ?>
 					<span class="gl-mm2-leg__n"><?php echo (int) $n; ?></span>
 				</button>
@@ -376,6 +348,28 @@ function gtmlens_market_map_render() {
 					<?php echo esc_html( $type_label[ $t ] ); ?>
 					<span class="gl-mm2-type-leg__n"><?php echo (int) $type_counts[ $t ]; ?></span>
 				</button>
+			<?php endforeach; ?>
+		</div>
+
+		<div class="gl-mm-list">
+			<p class="gl-mm-list__intro"><?php echo (int) count( $dots ); ?> vendors by category, largest first. <strong>Leader</strong>: large, with recent funding. <strong>Challenger</strong>: smaller, with recent funding. <strong>Established</strong> or <strong>Incumbent</strong>: large, little recent activity. <strong>Emerging</strong>: small, some activity. <strong>Niche</strong>: small and quiet.</p>
+			<?php
+			$gl_first = true;
+			foreach ( $present as $slug => $n ) :
+				$gl_term_link = get_term_link( $slug, 'vendor_category' );
+				?>
+				<details class="gl-mm-list__cat"<?php if ( $gl_first ) echo ' open'; $gl_first = false; ?>>
+					<summary><span><?php echo esc_html( $cat_label[ $slug ] ?? $slug ); ?></span> <span class="gl-mm-list__n"><?php echo (int) $n; ?></span></summary>
+					<ul>
+						<?php foreach ( $ranked_scale as $d ) : if ( $d['cat'] !== $slug ) continue; ?>
+							<li><a href="<?php echo esc_url( $d['url'] ); ?>">
+								<span class="gl-mm-list__name"><?php echo esc_html( $d['name'] ); ?></span>
+								<span class="gl-mm-list__meta"><?php echo esc_html( $type_label[ $d['type'] ] ?? $d['type'] ); ?> · <?php echo esc_html( $d['scale_chip'] ); ?></span>
+							</a></li>
+						<?php endforeach; ?>
+					</ul>
+					<?php if ( ! is_wp_error( $gl_term_link ) ) : ?><a class="gl-mm-list__all" href="<?php echo esc_url( $gl_term_link ); ?>"><?php echo esc_html( sprintf( 'All %s vendors →', $cat_label[ $slug ] ?? $slug ) ); ?></a><?php endif; ?>
+				</details>
 			<?php endforeach; ?>
 		</div>
 
@@ -410,7 +404,7 @@ function gtmlens_market_map_render() {
 					<?php foreach ( $dots as $d ) :
 						$initial = mb_substr( $d['name'], 0, 1 );
 						?>
-						<a class="gl-mm2-dot<?php if ( ! empty( $d['show_amount'] ) ) echo ' has-amount'; if ( ! empty( $d['suppress_label'] ) ) echo ' gl-mm2-dot--nolabel'; ?>"
+						<a class="gl-mm2-dot" data-rank="<?php echo (int) $d['rank']; ?>"
 						   href="<?php echo esc_url( $d['url'] ); ?>"
 						   data-cat="<?php echo esc_attr( $d['cat'] ); ?>"
 						   data-type="<?php echo esc_attr( $d['type'] ); ?>"
@@ -426,12 +420,9 @@ function gtmlens_market_map_render() {
 								<?php endif; ?>
 							</span>
 							<span class="gl-mm2-dot__label"><?php echo esc_html( $d['short'] ?? $d['name'] ); ?></span>
-							<?php if ( ! empty( $d['show_amount'] ) && empty( $d['suppress_amount'] ) && 'foundation-models' !== $d['cat'] ) : ?>
-								<span class="gl-mm2-dot__amount"><?php echo esc_html( $d['amount_label'] ); ?></span>
-							<?php endif; ?>
 							<div class="gl-mm2-dot__tip">
 								<div class="gl-mm2-dot__tip-head">
-									<span class="gl-mm2-dot__tip-cat" style="background:<?php echo esc_attr( $d['color'] ); ?>;"><?php echo esc_html( $cat_label[ $d['cat'] ] ?? $d['cat'] ); ?></span>
+									<span class="gl-mm2-dot__tip-cat"><?php echo esc_html( $cat_label[ $d['cat'] ] ?? $d['cat'] ); ?></span>
 									<strong><?php echo esc_html( $d['name'] ); ?></strong>
 									<span class="gl-mm2-dot__tip-type"><?php echo esc_html( $type_label[ $d['type'] ] ?? $d['type'] ); ?></span>
 								</div>
@@ -543,6 +534,46 @@ function gtmlens_market_map_render() {
 				apply();
 			});
 		});
+
+		// Show a name only where it touches no other dot, name or corner label.
+		// Hidden names appear on hover and focus.
+		var plot = root.querySelector('.gl-mm2__plot');
+		function hits(r, list) {
+			return list.some(function (o) { return r.l < o.r && r.r > o.l && r.t < o.b && r.b > o.t; });
+		}
+		function box(el, pad) {
+			var q = el.getBoundingClientRect();
+			return { l: q.left - pad, r: q.right + pad, t: q.top - pad, b: q.bottom + pad };
+		}
+		function placeLabels() {
+			if (!plot || !plot.offsetParent) return;
+			var list = Array.prototype.slice.call(dots);
+			list.forEach(function (d) { d.classList.remove('is-labelled'); d.querySelector('.gl-mm2-dot__label').style.cssText = ''; });
+			var area  = box(plot, 0);
+			var chips = list.map(function (d) { return box(d.querySelector('.gl-mm2-dot__chip'), 2); });
+			var taken = Array.prototype.map.call(plot.querySelectorAll('.gl-mm2__qcorner'), function (e) { return box(e, 2); });
+			list.map(function (d, i) { return { d: d, i: i, k: +d.getAttribute('data-rank') }; })
+				.sort(function (a, b) { return a.k - b.k; })
+				.forEach(function (o) {
+					var lab = o.d.querySelector('.gl-mm2-dot__label'), q = lab.getBoundingClientRect();
+					var c = chips[o.i], host = o.d.getBoundingClientRect(), w = q.width, h = q.height;
+					var cx = (c.l + c.r) / 2, cy = (c.t + c.b) / 2;
+					var spots = [[cx - w / 2, c.b + 1], [cx - w / 2, c.t - h - 1], [c.r + 1, cy - h / 2], [c.l - w - 1, cy - h / 2]];
+					for (var n = 0; n < spots.length; n++) {
+						var r = { l: spots[n][0], t: spots[n][1], r: spots[n][0] + w, b: spots[n][1] + h };
+						if (r.l < area.l || r.r > area.r || r.t < area.t || r.b > area.b) continue;
+						if (hits(r, chips) || hits(r, taken)) continue;
+						lab.style.cssText = 'left:' + (r.l - host.left) + 'px;top:' + (r.t - host.top) + 'px;transform:none';
+						o.d.classList.add('is-labelled');
+						taken.push({ l: r.l - 1, r: r.r + 1, t: r.t - 1, b: r.b + 1 });
+						break;
+					}
+				});
+		}
+		var timer;
+		window.addEventListener('resize', function () { clearTimeout(timer); timer = setTimeout(placeLabels, 150); });
+		placeLabels();
+		if (document.fonts && document.fonts.ready) document.fonts.ready.then(placeLabels);
 	})();
 	</script>
 	<?php

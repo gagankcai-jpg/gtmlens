@@ -487,7 +487,7 @@ endif;
      6. VENDOR CATEGORIES — 5-column grid, hover navy fill
      ══════════════════════════════════════════════════════════════════════════ -->
 <?php if ( $ordered_cats ) : ?>
-<section class="glhp-boxed" aria-label="<?php esc_attr_e( 'Vendor categories', 'gtmlens-child' ); ?>">
+<section class="glhp-boxed gl-hide-phone" aria-label="<?php esc_attr_e( 'Vendor categories', 'gtmlens-child' ); ?>">
 	<div class="glhp-section-header">
 		<h2 class="glhp-section-header__title"><?php esc_html_e( 'Vendor Categories', 'gtmlens-child' ); ?></h2>
 		<a class="glhp-section-header__link" href="<?php echo esc_url( home_url( '/vendors/' ) ); ?>">
