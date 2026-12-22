@@ -1,6 +1,6 @@
 # Acquired vendors: false tracker entries (checked Dec 23, 2026)
 
-**Status: approved Dec 23, 2026 (four vendors and the Bootstrapped rows). The tracker rule was not approved.
+**Status: approved Dec 23, 2026 (four vendors and the Bootstrapped rows). The tracker rule was approved and added later the same day.
 
 **Checked:** 60 profiles, 69 deal records and all 102 tracker rows. Five profiles are marked Acquired.
 
