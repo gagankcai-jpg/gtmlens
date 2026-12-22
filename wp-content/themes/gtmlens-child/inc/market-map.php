@@ -164,7 +164,7 @@ function gtmlens_market_map_render() {
 		'established' => 'Top of the scale axis (public, acquired, or unicorn) but momentum has slowed.',
 		'emerging' => 'Mid-scale with steady activity — building, not breaking through yet.',
 		'incumbent' => 'Public/acquired with no recent activity — the legacy footprint.',
-		'niche' => 'Low scale, no recent round — operating but momentum stalled.',
+		'niche' => 'Low scale, no recent funding round on record.',
 		'bootstrapped' => 'Grown without venture funding, so funding momentum does not measure them.',
 	];
 	$domains = [
