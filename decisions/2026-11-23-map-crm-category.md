@@ -14,7 +14,7 @@ Every other category on the map writes into a CRM. When venture money goes into 
 ## Trade-offs accepted
 - The map is no longer "nine categories", so earlier editions and their predictions aren't strictly comparable for this layer.
 - More research load each quarter.
-- A theme change (a tenth column in inc/market-map.php and the graphic) that a human must apply.
+- ~~A theme change (a tenth column in inc/market-map.php).~~ Corrected 2026-12-22: the interactive map already has a CRM category, so only the written map changes.
 - Rox currently sits under AI SDR on the tracker and may need to sit in both categories.
 
 ## Supersedes

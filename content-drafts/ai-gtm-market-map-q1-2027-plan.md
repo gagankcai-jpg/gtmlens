@@ -44,7 +44,7 @@ Working notes for the next edition of the map (nine categories in Q4 2026; ten f
   - Any new AI-native CRM rounds in Dec–Feb.
 - **Knock-on edits:**
   - The intro and the buyer's summary must say "ten categories".
-  - The map graphic and inc/market-map.php need a tenth column. That is a theme change, so a human applies it.
+  - No theme change is needed: the interactive map already has a CRM category (checked 2026-12-22). A new static graphic is optional. See `design-plan-q1-2027.md`, items 7–10.
   - Predictions for Q2 2027 should include at least one for this category.
 
 ## Carry-forward from the Oct 29 – Nov 6 reviews (must be reflected)
@@ -52,7 +52,7 @@ Working notes for the next edition of the map (nine categories in Q4 2026; ten f
 **Category 1 (Data):**
 - Apollo: CEO Matt Curl (Feb 3 2026), Pocus acquisition (Mar 19).
 - Clay: $100M ARR (Dec 2025), "on track for $200M"; Launch $167 annual.
-- ZoomInfo: Q3 results (Nov 4) still to be read and graded.
+- ZoomInfo: Q3 graded (NRR 88%, prediction correct). Acquired Lavender Dec 10. Market cap about $0.7B (Dec 21).
 
 **Category 2 (Outbound):** lemlist ~€40M ARR (CFNews) and the Claap acquisition (Oct 2025).
 
@@ -71,6 +71,36 @@ Working notes for the next edition of the map (nine categories in Q4 2026; ten f
 
 **Category 9 (Orchestration):** Lyzr $14.5M (Mar 9) and a $100M Series B "on track" (unconfirmed); n8n total $240M.
 
-**Funding scoreboard:** quarter totals are provisional (rules.md rule 20). Run a per-vendor sweep before publishing. Current tracker: Q1 2026 3 rounds / ~$300M; Q2 8 / $1,375M; Q3 6 / ~$286M.
+**Funding scoreboard:** quarter totals are provisional (rules.md rule 20). Run a per-vendor sweep before publishing. Current tracker (2026-12-22): Q1 2026 3 rounds / ~$300M; Q2 8 / $1,375M; Q3 6 / ~$286M; Q4 4 / $1,920M, of which Sierra is $1,750M.
 
 **M&A:** use close dates (rule 19). Q3 2026 = 10 acquisitions.
+
+## Update 2026-12-22
+
+### Timing (proposed)
+Publish in the last week of January 2027. That leaves time for a December column (Jan 1), the Braze shareholder vote (Jan 12) and the per-vendor sweep.
+
+### Predictions to grade
+| Prediction (Q4 edition) | Status | What to do |
+|---|---|---|
+| 1. Unify acquired, or raises at a materially higher valuation, by Q1 2027 | Open; nothing found Dec 1–22 | A January edition cannot call this a miss. Mark "open until Mar 31" |
+| 2. ZoomInfo NRR at or below 89% for Q3 | Correct (88%) | Done |
+| 3. No vendor in the map publishes a per-agent price list by Q1 2027 | Open; **not checked** | Check pricing pages, starting with HubSpot, Salesforce and Dreamteam, whose credit packs may test the wording. Open until Mar 31 |
+| 4. Clari + Salesloft has not shipped one platform replacing Groove and Salesloft by its December twelve-month mark | **Due now** (Dec 3 passed) | Read their release notes and grade before drafting |
+
+Also carry over from the Q4 customer-agents map: prediction 1 (Sierra ARR) was incorrect.
+
+### New since the last update
+- **Category 1 (Data):** Clay Flex $50/mo (Dec 8).
+- **Category 2 (Outbound):** lemlist $90M secondary, Noteus Partners, no new money to the company; $65M ARR (company-stated). ZoomInfo–Lavender.
+- **Category 4 (Call AI):** Five9 completed its purchase of Level AI on Nov 24 ($325M).
+- **Category 8 (Models):** Anthropic IPO (closed Nov 20); Opus 5.6, Sonnet 5.6, GPT-6.3 Astra, Gemini Helium; Gemini 4 Argon deprecated. Gemini 3.8 Flash doubles on Jan 1.
+- **Category 10 (CRM):** Salesforce FQ3 and the pending Braze and Cresta deals; HubSpot–Tofu (signed, not closed); Halligan back at HubSpot.
+- **Pending on drafting day:** Braze, Cresta, HubSpot–Warmly, HubSpot–Tofu.
+- **Leads only:** Decagon at about $6B; OpenAI's unfinished round.
+
+### Before drafting
+1. Per-vendor sweep, one search per vendor by name, plus searches by acquirer.
+2. Re-fetch every model price that day.
+3. Write a Rox profile, or drop Rox from Tracked in Category 10. It has none today.
+4. Re-verify the Series A, B, C and Enterprise stacks if the report links to them.
