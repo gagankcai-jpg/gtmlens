@@ -45,3 +45,10 @@ Leads, do not publish: Decagon ~$6B talks; $5B Series E; OpenAI "$11B closed".
 - Latest Comparisons is not sorted by update date. Pending deals are not marked in the deals strip.
 - Vendor takes stack dated updates; the current view is hard to find.
 - Map needs label collision handling and a list view on phones; tenth category for Q1 2027.
+
+## APPLIED 2026-12-22 (user-approved)
+- 79 text and field edits across 16 records (payload: monitor/apply/2026-12-22.json). Events #831 (Anthropic $65B, May 28; previously derived from the vendor row) and #832 (Lavender, Dec 10). Anthropic IPO shows as an 'ipo' row derived from vendor 68; excluded from GTM totals.
+- Six design fixes live (style.css, front-page.php, single-vendor.php, inc/market-map.php); live = repo.
+- Extra corrections found while applying: HubSpot CFO handover date (Feb 11, 2027, not Nov 30); lemlist's unsourced ~$15M raised removed; quiz Clay entry $54 -> Flex $50 ($54 was only the actions component of Launch); Typeform $28 annual; Instantly Hypergrowth $107; stale Clay, Instantly, Attio, HubSpot, lemlist and Artisan prices in the seed and pre-seed stacks.
+- Not applied: HubSpot net-new-ARR and Europe pricing-test claims (transcript could not be opened); Default Series A date (single source).
+- Still open: map label collisions; section C improvements; Series A/B/C and Enterprise stacks not re-verified.

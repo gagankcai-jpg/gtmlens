@@ -464,3 +464,9 @@ Hypothesis #7 (roundup research misses rounds): 1 confirmation (Bland, found 202
 - The column routine stalled on WebFetch prompts inside a subagent; its SKILL.md now allows WebSearch + curl only.
 - Before publishing a draft, read the FILE, not just its checks: a malformed tool call had appended command text to the draft, and word-count, link and fact checks all passed over it.
 - Watchlist: Salesforce FQ3 (Dec 2); Five9–Level AI close (8-K Nov 24, unread); Anthropic IPO (424B4); Decagon $5–6B reports; Gemini 3.8 Flash doubles Jan 1; Nooks non-equity $500M (tracker type undecided).
+
+## 2026-12-22 — Site review and fixes
+- Changing a vendor's funding_stage to Public turns its profile-derived tracker row into an IPO. Record the last private round as its own event first.
+- Top scale ranks on valuation or market cap; scale_score is banded and ties everything at $5B+.
+- Clay's plan dropdowns show component prices ($54 actions + $113 credits = $167 Launch). Quote the plan total.
+- Payload method: commit a JSON of old/new pairs, load it in the browser by commit hash, dry-run for exactly one match each, then apply.
