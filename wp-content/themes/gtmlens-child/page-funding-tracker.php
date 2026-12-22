@@ -448,7 +448,7 @@ if ( $gl_stage_total_m > 0 ) : ?>
 			</article>
 		</template>
 		<p x-show="sortedFiltered.length === 0" style="text-align:center;padding:60px;color:var(--gl-text-muted);">No events match these filters.</p>
-		<p class="gl-feed-more" x-show="sortedFiltered.length > limit"><button type="button" class="gl-btn-primary" @click="limit += 20" x-text="'Show ' + Math.min(20, sortedFiltered.length - limit) + ' more'"></button></p>
+		<p class="gl-feed-more" x-show="sortedFiltered.length > limit"><button type="button" class="gl-btn-primary" @click="limit += page" x-text="'Show ' + Math.min(page, sortedFiltered.length - limit) + ' more'"></button></p>
 	</div>
 </section>
 
@@ -476,8 +476,9 @@ window.GTMLENS_FUNDING_DATA = <?php echo wp_json_encode( $events ); ?>;
 function gtmlensFundingV2() {
 	return {
 		events: window.GTMLENS_FUNDING_DATA || [],
-		q: '', cat: '', stage: '', quarter: '', sort: 'date_desc', limit: 20,
+		q: '', cat: '', stage: '', quarter: '', sort: 'date_desc', page: 20, limit: 20,
 		init() {
+			if (window.matchMedia('(max-width: 600px)').matches) this.page = this.limit = 10;
 			// Read filter state from URL
 			const params = new URLSearchParams(location.search);
 			this.q       = params.get('q')       || '';
@@ -487,7 +488,7 @@ function gtmlensFundingV2() {
 			this.sort    = params.get('sort')    || 'date_desc';
 			// Watch all filters and persist to URL (replaceState — no history clutter)
 			['q','cat','stage','quarter','sort'].forEach(k => {
-				this.$watch(k, () => { this.limit = 20; this.syncUrl(); });
+				this.$watch(k, () => { this.limit = this.page; this.syncUrl(); });
 			});
 		},
 		syncUrl() {

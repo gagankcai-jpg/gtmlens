@@ -4080,3 +4080,15 @@ a.gl-spark-col:hover .gl-spark-amt { color: #1d4ed8; }
 .gl-badge-pending { background: #fef3c7 !important; color: #92400e !important; }
 .gl-feed-more { text-align: center; margin: 20px 0 4px; }
 .gl-feed-more button { border: 0; cursor: pointer; }
+/* Keep the menu on one row beside the search box */
+@media (min-width: 1025px) and (max-width: 1290px) {
+  .header-navigation #primary-menu { flex-wrap: nowrap; }
+  .header-navigation #primary-menu > li > a { font-size: .84rem; padding-left: .45em; padding-right: .45em; white-space: nowrap; }
+  #primary-menu .gl-nav-search { margin-left: 4px; }
+  #primary-menu .gl-nav-search input[type="search"] { width: 84px; font-size: .8rem; padding: 5px 8px; }
+}
+/* Contrast: map initials, flagship eyebrow, tracker separators */
+.gl-mm2-dot__initial { color: #0d1f3c !important; }
+.glhp-report__eyebrow { color: #93c5fd; }
+.gl-meta-sep, .gl-num-sep { color: var(--gl-text-muted); }
+.gl-spark-pending { white-space: nowrap; }
