@@ -354,14 +354,17 @@ function gtmlens_market_map_render() {
 		<div class="gl-mm-list">
 			<p class="gl-mm-list__intro"><?php echo (int) count( $dots ); ?> vendors by category, largest first. <strong>Leader</strong>: large, with recent funding. <strong>Challenger</strong>: smaller, with recent funding. <strong>Established</strong> or <strong>Incumbent</strong>: large, little recent activity. <strong>Emerging</strong>: small, some activity. <strong>Niche</strong>: small and quiet.</p>
 			<?php
-			$gl_first = true;
+			// Sort on the figure each row shows: valuation from $1B up, otherwise capital raised.
+			$gl_size = function ( $d ) { return $d['val_m'] >= 1000 ? $d['val_m'] : $d['raised_m']; };
+			$gl_by_size = $dots;
+			usort( $gl_by_size, function ( $a, $b ) use ( $gl_size ) { return $gl_size( $b ) <=> $gl_size( $a ); } );
 			foreach ( $present as $slug => $n ) :
 				$gl_term_link = get_term_link( $slug, 'vendor_category' );
 				?>
-				<details class="gl-mm-list__cat"<?php if ( $gl_first ) echo ' open'; $gl_first = false; ?>>
+				<details class="gl-mm-list__cat">
 					<summary><span><?php echo esc_html( $cat_label[ $slug ] ?? $slug ); ?></span> <span class="gl-mm-list__n"><?php echo (int) $n; ?></span></summary>
 					<ul>
-						<?php foreach ( $ranked_scale as $d ) : if ( $d['cat'] !== $slug ) continue; ?>
+						<?php foreach ( $gl_by_size as $d ) : if ( $d['cat'] !== $slug ) continue; ?>
 							<li><a href="<?php echo esc_url( $d['url'] ); ?>">
 								<span class="gl-mm-list__name"><?php echo esc_html( $d['name'] ); ?></span>
 								<span class="gl-mm-list__meta"><?php echo esc_html( $type_label[ $d['type'] ] ?? $d['type'] ); ?> · <?php echo esc_html( $d['scale_chip'] ); ?></span>
