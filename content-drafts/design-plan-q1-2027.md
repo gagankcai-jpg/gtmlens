@@ -1,6 +1,6 @@
 # Design plan, Q1 2027 (draft, 2026-12-22)
 
-Companion to `ai-gtm-market-map-q1-2027-plan.md`. **Phase 1 went live 2026-12-22.** Decisions A and B: the recommended options (see decisions/2026-12-22-design-plan-q1-2027.md). Phases 2 and 3 are not built.
+Companion to `ai-gtm-market-map-q1-2027-plan.md`. **Phase 1 went live 2026-12-22.** Decisions A and B: the recommended options (see decisions/2026-12-22-design-plan-q1-2027.md). **Phase 2 items 7–9 went live 2026-12-22**: phones get the list; names are placed by script with no overlaps; category colours were dropped as a key (rings show vendor type). Item 10 belongs in the Q1 report. Phase 3 is not built.
 
 ## Goal
 A reader on a phone can find a vendor, see our current view of it, and trust what is pending or dated, without scrolling through history.

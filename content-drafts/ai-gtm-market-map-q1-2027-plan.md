@@ -86,7 +86,7 @@ Publish in the last week of January 2027. That leaves time for a December column
 | 1. Unify acquired, or raises at a materially higher valuation, by Q1 2027 | Open; nothing found Dec 1–22 | A January edition cannot call this a miss. Mark "open until Mar 31" |
 | 2. ZoomInfo NRR at or below 89% for Q3 | Correct (88%) | Done |
 | 3. No vendor in the map publishes a per-agent price list by Q1 2027 | Open; **not checked** | Check pricing pages, starting with HubSpot, Salesforce and Dreamteam, whose credit packs may test the wording. Open until Mar 31 |
-| 4. Clari + Salesloft has not shipped one platform replacing Groove and Salesloft by its December twelve-month mark | **Due now** (Dec 3 passed) | Read their release notes and grade before drafting |
+| 4. Clari + Salesloft has not shipped one platform replacing Groove and Salesloft by its December twelve-month mark | **Correct**, graded 2026-12-22 on the live Q4 map. Separate logins for Salesloft, Clari Forecast and Groove remain; the December 2026 release notes announce no replacement | Done. Running score: 2 correct, 2 open |
 
 Also carry over from the Q4 customer-agents map: prediction 1 (Sierra ARR) was incorrect.
 
