@@ -3126,7 +3126,7 @@ a:hover {
 /* "How to read" legend strip below the map */
 .gl-mm-legend-strip {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: .75rem;
   margin-top: 1.25rem;
   padding-top: 1.25rem;
