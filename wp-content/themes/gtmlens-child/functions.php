@@ -1788,6 +1788,7 @@ function gtmlens_get_funding_events( array $args = [] ): array {
 	//    The funding_event wins because it carries the analyst note + curated source.
 	$event_rows = [];
 	$dedup_keys = [];
+	$sold       = []; // vendors whose completed acquisition has its own record
 	$events = get_posts( [
 		'post_type'      => 'funding_event',
 		'posts_per_page' => -1,
@@ -1805,6 +1806,9 @@ function gtmlens_get_funding_events( array $args = [] ): array {
 		$event_date = gtmlens_normalize_date( get_field( 'event_date', $eid, false ) );
 		if ( $linked && $event_date ) {
 			$dedup_keys[ $linked . '|' . $event_date ] = true;
+		}
+		if ( $linked && 'ma' === $event_type && 0 !== strpos( (string) get_field( 'analyst_note', $eid ), 'PENDING' ) ) {
+			$sold[ $linked ] = true;
 		}
 		$event_rows[] = [
 			'company'     => html_entity_decode( (string) get_field( 'company_name', $eid ), ENT_QUOTES, 'UTF-8' ),
@@ -1843,6 +1847,10 @@ function gtmlens_get_funding_events( array $args = [] ): array {
 		$vendor_date = gtmlens_normalize_date( get_field( 'last_round_date', $vid, false ) );
 		if ( $vendor_date && isset( $dedup_keys[ $vid . '|' . $vendor_date ] ) ) {
 			continue; // funding_event covers this round
+		}
+		// Otherwise the last private round of a sold vendor would show as a second acquisition.
+		if ( isset( $sold[ $vid ] ) && 'Acquired' === (string) get_field( 'funding_stage', $vid ) ) {
+			continue;
 		}
 
 		$cats       = wp_get_post_terms( $vid, 'vendor_category', [ 'fields' => 'names' ] );

@@ -33,8 +33,14 @@ function gtmlens_scale_score( $vendor_id ) {
 	return 14;
 }
 
+// An acquired vendor's last_round_date is its sale, which is not funding momentum.
+function gtmlens_map_round_date( $vendor_id ) {
+	if ( 'Acquired' === (string) get_field( 'funding_stage', $vendor_id ) ) return '';
+	return (string) get_field( 'last_round_date', $vendor_id );
+}
+
 function gtmlens_momentum_score( $vendor_id ) {
-	$round_d        = (string) get_field( 'last_round_date', $vendor_id );
+	$round_d        = gtmlens_map_round_date( $vendor_id );
 	$last_round_m   = (int) get_field( 'last_round_size_usd_m', $vendor_id );
 	$founded        = (string) get_field( 'founded', $vendor_id );
 	$months = 999;
@@ -70,6 +76,7 @@ function gtmlens_classify_vendor( $vendor_id ) {
 		if ( 'Acquired' !== $stage && $months <= 12 ) return 'leader'; // newly listed
 		return $months <= 36 ? 'established' : 'incumbent';
 	}
+	if ( 'Bootstrapped' === $stage ) return 'bootstrapped';
 	$s = gtmlens_scale_score( $vendor_id );
 	$m = gtmlens_momentum_score( $vendor_id );
 	if ( $s >= 50 && $m >= 50 ) return 'leader';
@@ -149,7 +156,7 @@ function gtmlens_market_map_render() {
 	];
 	$type_label = [
 		'leader' => 'Leader', 'challenger' => 'Challenger', 'established' => 'Established',
-		'emerging' => 'Emerging', 'incumbent' => 'Incumbent', 'niche' => 'Niche',
+		'emerging' => 'Emerging', 'incumbent' => 'Incumbent', 'niche' => 'Niche', 'bootstrapped' => 'Bootstrapped',
 	];
 	$type_def = [
 		'leader' => 'High scale AND high momentum — setting the category direction right now.',
@@ -158,6 +165,7 @@ function gtmlens_market_map_render() {
 		'emerging' => 'Mid-scale with steady activity — building, not breaking through yet.',
 		'incumbent' => 'Public/acquired with no recent activity — the legacy footprint.',
 		'niche' => 'Low scale, no recent round — operating but momentum stalled.',
+		'bootstrapped' => 'Grown without venture funding, so funding momentum does not measure them.',
 	];
 	$domains = [
 		'pipedrive' => 'pipedrive.com', 'spotlight-ai' => 'spotlight.ai', 'zapier' => 'zapier.com',
@@ -212,8 +220,8 @@ function gtmlens_market_map_render() {
 		$scale_score    = gtmlens_scale_score( $v->ID );
 		$momentum_score = gtmlens_momentum_score( $v->ID );
 		$type     = gtmlens_classify_vendor( $v->ID );
-		$momentum = gtmlens_momentum_bucket( $round_d );
-		$velocity = gtmlens_velocity_score( $last_round_size, $round_d );
+		$momentum = gtmlens_momentum_bucket( gtmlens_map_round_date( $v->ID ) );
+		$velocity = gtmlens_velocity_score( $last_round_size, gtmlens_map_round_date( $v->ID ) );
 		$size_px  = gtmlens_dot_px_from_velocity( $velocity );
 		$scale_ch = gtmlens_scale_chip( $v->ID );
 		$founded_y = preg_match( '/(\d{4})/', (string) $founded, $fy ) ? (int) $fy[1] : 0;
@@ -271,8 +279,8 @@ function gtmlens_market_map_render() {
 	}
 
 	$present = [];
-	$type_counts = [ 'leader' => 0, 'challenger' => 0, 'established' => 0, 'emerging' => 0, 'incumbent' => 0, 'niche' => 0 ];
-	$by_type = [ 'leader' => [], 'challenger' => [], 'established' => [], 'emerging' => [], 'incumbent' => [], 'niche' => [] ];
+	$type_counts = [ 'leader' => 0, 'challenger' => 0, 'established' => 0, 'emerging' => 0, 'incumbent' => 0, 'niche' => 0, 'bootstrapped' => 0 ];
+	$by_type = [ 'leader' => [], 'challenger' => [], 'established' => [], 'emerging' => [], 'incumbent' => [], 'niche' => [], 'bootstrapped' => [] ];
 	foreach ( $dots as $d ) {
 		$present[ $d['cat'] ] = ( $present[ $d['cat'] ] ?? 0 ) + 1;
 		$type_counts[ $d['type'] ]++;
@@ -340,7 +348,7 @@ function gtmlens_market_map_render() {
 
 		<div class="gl-mm2__type-row" role="toolbar" aria-label="Filter by type">
 			<button class="gl-mm2-type-leg is-active" data-type="all" type="button">All types <span class="gl-mm2-type-leg__n"><?php echo (int) count( $dots ); ?></span></button>
-			<?php foreach ( [ 'leader', 'challenger', 'established', 'emerging', 'incumbent', 'niche' ] as $t ) :
+			<?php foreach ( [ 'leader', 'challenger', 'established', 'emerging', 'incumbent', 'niche', 'bootstrapped' ] as $t ) :
 				if ( $type_counts[ $t ] === 0 ) continue;
 				?>
 				<button class="gl-mm2-type-leg" data-type="<?php echo esc_attr( $t ); ?>" type="button">
@@ -352,7 +360,7 @@ function gtmlens_market_map_render() {
 		</div>
 
 		<div class="gl-mm-list">
-			<p class="gl-mm-list__intro"><?php echo (int) count( $dots ); ?> vendors by category, largest first. <strong>Leader</strong>: large, with recent funding. <strong>Challenger</strong>: smaller, with recent funding. <strong>Established</strong> or <strong>Incumbent</strong>: large, little recent activity. <strong>Emerging</strong>: small, some activity. <strong>Niche</strong>: small and quiet.</p>
+			<p class="gl-mm-list__intro"><?php echo (int) count( $dots ); ?> vendors by category, largest first. <strong>Leader</strong>: large, with recent funding. <strong>Challenger</strong>: smaller, with recent funding. <strong>Established</strong> or <strong>Incumbent</strong>: large, little recent activity. <strong>Emerging</strong>: small, some activity. <strong>Niche</strong>: small and quiet. <strong>Bootstrapped</strong>: grown without venture funding.</p>
 			<?php
 			// Sort on the figure each row shows: valuation from $1B up, otherwise capital raised.
 			$gl_size = function ( $d ) { return $d['val_m'] >= 1000 ? $d['val_m'] : $d['raised_m']; };
@@ -367,7 +375,7 @@ function gtmlens_market_map_render() {
 						<?php foreach ( $gl_by_size as $d ) : if ( $d['cat'] !== $slug ) continue; ?>
 							<li><a href="<?php echo esc_url( $d['url'] ); ?>">
 								<span class="gl-mm-list__name"><?php echo esc_html( $d['name'] ); ?></span>
-								<span class="gl-mm-list__meta"><?php echo esc_html( $type_label[ $d['type'] ] ?? $d['type'] ); ?> · <?php echo esc_html( $d['scale_chip'] ); ?></span>
+								<span class="gl-mm-list__meta"><?php echo esc_html( implode( ' · ', array_unique( [ $type_label[ $d['type'] ] ?? $d['type'], $d['scale_chip'] ] ) ) ); ?></span>
 							</a></li>
 						<?php endforeach; ?>
 					</ul>
@@ -391,7 +399,7 @@ function gtmlens_market_map_render() {
 					<div class="gl-mm2__quadrants" aria-hidden="true">
 						<span class="gl-mm2__qcorner gl-mm2__qcorner--tl">Established</span>
 						<span class="gl-mm2__qcorner gl-mm2__qcorner--tr">Leaders</span>
-						<span class="gl-mm2__qcorner gl-mm2__qcorner--bl">Niche · Sunsetting</span>
+						<span class="gl-mm2__qcorner gl-mm2__qcorner--bl">Smaller · no recent round</span>
 						<span class="gl-mm2__qcorner gl-mm2__qcorner--br">Challengers</span>
 					</div>
 					<div class="gl-mm2__grid" aria-hidden="true">
@@ -476,7 +484,7 @@ function gtmlens_market_map_render() {
 		</div>
 
 		<div class="gl-mm-legend-strip">
-			<?php foreach ( [ 'leader', 'challenger', 'established', 'emerging', 'incumbent', 'niche' ] as $t ) :
+			<?php foreach ( [ 'leader', 'challenger', 'established', 'emerging', 'incumbent', 'niche', 'bootstrapped' ] as $t ) :
 				if ( $type_counts[ $t ] === 0 ) continue;
 				?>
 				<div class="gl-mm-legend-card" data-type="<?php echo esc_attr( $t ); ?>">
@@ -500,7 +508,7 @@ function gtmlens_market_map_render() {
 		</div>
 
 		<footer class="gl-mm2__foot">
-			<p class="gl-mm2__foot-method"><strong>How to read.</strong> Y = composite SCALE: public/acquired anchored at top; otherwise valuation > total raised > stage. X = composite MOMENTUM: recent round (≤6mo strongest), boosted by round size + young founding. Dot size = funding velocity (recent round size, decays 36mo). Halo: green ≤6mo, amber ≤18mo, grey ≤36mo. <a href="<?php echo esc_url( home_url( '/editorial-policy/' ) ); ?>">Methodology →</a></p>
+			<p class="gl-mm2__foot-method"><strong>How to read.</strong> Y = composite SCALE: public/acquired anchored at top; otherwise valuation > total raised > stage. X = composite MOMENTUM: recent round (≤6mo strongest), boosted by round size + young founding. Being acquired does not count as a round. Dot size = funding velocity (recent round size, decays 36mo). Halo: green ≤6mo, amber ≤18mo, grey ≤36mo. <a href="<?php echo esc_url( home_url( '/editorial-policy/' ) ); ?>">Methodology →</a></p>
 			<a class="gl-mm2__foot-cta" href="<?php echo esc_url( home_url( '/vendors/' ) ); ?>">Browse the full directory →</a>
 		</footer>
 	</section>

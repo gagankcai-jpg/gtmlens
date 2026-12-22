@@ -3049,6 +3049,7 @@ a:hover {
   --gl-type-emerging:    #047857;  /* green */
   --gl-type-incumbent:   #475569;  /* slate */
   --gl-type-niche:       #b91c1c;  /* red */
+  --gl-type-bootstrapped: #6d28d9; /* purple */
 }
 
 /* Type-color border + halo on each dot */
@@ -3057,6 +3058,7 @@ a:hover {
 .gl-mm2-dot[data-type="emerging"]    { --ct: var(--gl-type-emerging); }
 .gl-mm2-dot[data-type="incumbent"]   { --ct: var(--gl-type-incumbent); }
 .gl-mm2-dot[data-type="niche"]       { --ct: var(--gl-type-niche); }
+.gl-mm2-dot[data-type="bootstrapped"] { --ct: var(--gl-type-bootstrapped); }
 
 .gl-mm2-dot__chip {
   border-color: var(--ct, var(--cc, #6B7C99)) !important;
@@ -3097,6 +3099,7 @@ a:hover {
 .gl-mm2-type-leg[data-type="emerging"]   { --tc: var(--gl-type-emerging); }
 .gl-mm2-type-leg[data-type="incumbent"]  { --tc: var(--gl-type-incumbent); }
 .gl-mm2-type-leg[data-type="niche"]      { --tc: var(--gl-type-niche); }
+.gl-mm2-type-leg[data-type="bootstrapped"] { --tc: var(--gl-type-bootstrapped); }
 .gl-mm2-type-leg__sw {
   width: 10px; height: 10px; border-radius: 50%;
   background: var(--tc, #6B7C99);
@@ -3142,6 +3145,7 @@ a:hover {
 .gl-mm-legend-card[data-type="emerging"]   { --tc: var(--gl-type-emerging); }
 .gl-mm-legend-card[data-type="incumbent"]  { --tc: var(--gl-type-incumbent); }
 .gl-mm-legend-card[data-type="niche"]      { --tc: var(--gl-type-niche); }
+.gl-mm-legend-card[data-type="bootstrapped"] { --tc: var(--gl-type-bootstrapped); }
 .gl-mm-legend-card__head { display: flex; align-items: center; gap: .4rem; }
 .gl-mm-legend-card__type {
   font-size: .68rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
