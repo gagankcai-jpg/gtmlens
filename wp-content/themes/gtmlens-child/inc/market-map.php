@@ -178,7 +178,7 @@ function gtmlens_market_map_render() {
 	$favicon_fb = function ( $domain ) {
 		return 'https://icons.duckduckgo.com/ip3/' . rawurlencode( $domain ) . '.ico';
 	};
-	$short_label = [
+	$short_label = [ 'gemini-google' => 'Gemini',
 		'claude-anthropic' => 'Claude', '6sense' => '6sense', 'spotlight-ai' => 'Spotlight',
 		'factors-ai' => 'Factors', 'phantombuster' => 'PhantomB', 'demandbase' => 'Demandbase',
 		'hockeystack' => 'HockeyStack',
@@ -558,7 +558,9 @@ function gtmlens_market_map_render() {
 					var lab = o.d.querySelector('.gl-mm2-dot__label'), q = lab.getBoundingClientRect();
 					var c = chips[o.i], host = o.d.getBoundingClientRect(), w = q.width, h = q.height;
 					var cx = (c.l + c.r) / 2, cy = (c.t + c.b) / 2;
-					var spots = [[cx - w / 2, c.b + 1], [cx - w / 2, c.t - h - 1], [c.r + 1, cy - h / 2], [c.l - w - 1, cy - h / 2]];
+					var spots = [[cx - w / 2, c.b + 1], [cx - w / 2, c.t - h - 1], [c.r + 1, cy - h / 2], [c.l - w - 1, cy - h / 2],
+						[c.r - 6, c.b - 4], [c.l - w + 6, c.b - 4], [c.r - 6, c.t - h + 4], [c.l - w + 6, c.t - h + 4],
+						[cx - 6, c.b + 1], [cx - w + 6, c.b + 1], [cx - 6, c.t - h - 1], [cx - w + 6, c.t - h - 1]];
 					for (var n = 0; n < spots.length; n++) {
 						var r = { l: spots[n][0], t: spots[n][1], r: spots[n][0] + w, b: spots[n][1] + h };
 						if (r.l < area.l || r.r > area.r || r.t < area.t || r.b > area.b) continue;
