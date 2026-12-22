@@ -475,3 +475,8 @@ Hypothesis #7 (roundup research misses rounds): 1 confirmation (Bland, found 202
 - Pending deals: start the tracker note with "PENDING". That shows the badge and keeps the value out of quarter totals. Remove the prefix, and move the date, when the deal closes. Current: Braze, Cresta, Warmly.
 - Search covers vendors, comparisons, insights, stacks and pages; funding-event pages are excluded and title matches come first.
 - Article pages hide the cover (kadence_post_layout); it still feeds cards and og:image.
+
+- **Vendor "Our view" (live Dec 22, 2026):** fields `view_text`, `view_verdict` (Buy/Pilot/Wait/Skip), `view_verdict_note` (only `<strong>` allowed), `view_reviewed`. Empty `view_text` = old layout. On these nine pages updates sit above the original analysis, so do not write "above"/"below"; name the section. Stamp `view_reviewed` only when the view was actually reviewed.
+- **Default Series A:** dated May 27, 2026 from Default's own post (page date). $9.4M is Dealroom only; size stays undisclosed until a second independent source.
+- **Lyzr $100M:** still unconfirmed Dec 22, 2026. The af.net "secures" item is from July 8, not December; Lyzr's newsroom shows a $500M Series B valuation but no closing notice.
+- `last_round_size` written as "Undisclosed (…)" leaves a stray bracket in the tracker; write plain "Undisclosed".
