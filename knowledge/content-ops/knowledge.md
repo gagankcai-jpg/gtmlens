@@ -470,3 +470,8 @@ Hypothesis #7 (roundup research misses rounds): 1 confirmation (Bland, found 202
 - Top scale ranks on valuation or market cap; scale_score is banded and ties everything at $5B+.
 - Clay's plan dropdowns show component prices ($54 actions + $113 credits = $167 Launch). Quote the plan total.
 - Payload method: commit a JSON of old/new pairs, load it in the browser by commit hash, dry-run for exactly one match each, then apply.
+
+## 2026-12-22 — Design Phase 1 live
+- Pending deals: start the tracker note with "PENDING". That shows the badge and keeps the value out of quarter totals. Remove the prefix, and move the date, when the deal closes. Current: Braze, Cresta, Warmly.
+- Search covers vendors, comparisons, insights, stacks and pages; funding-event pages are excluded and title matches come first.
+- Article pages hide the cover (kadence_post_layout); it still feeds cards and og:image.

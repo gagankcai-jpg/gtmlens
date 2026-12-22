@@ -1,6 +1,6 @@
 # Design plan, Q1 2027 (draft, 2026-12-22)
 
-Companion to `ai-gtm-market-map-q1-2027-plan.md`. Nothing here is built yet.
+Companion to `ai-gtm-market-map-q1-2027-plan.md`. **Phase 1 went live 2026-12-22.** Decisions A and B: the recommended options (see decisions/2026-12-22-design-plan-q1-2027.md). Phases 2 and 3 are not built.
 
 ## Goal
 A reader on a phone can find a vendor, see our current view of it, and trust what is pending or dated, without scrolling through history.
@@ -18,7 +18,7 @@ A reader on a phone can find a vendor, see our current view of it, and trust wha
 ## Phase 1: before the map (small, independent)
 1. **Search box in the header.** Search exists; add the form to the desktop menu and the mobile drawer. Label results by type (Vendor, Comparison, Insight). Done when a search for "Sierra" can be started from any page.
 2. **Contrast.** Replace `#94a3b8` (about 2.6:1 on white; 18 uses in style.css, 2 in front-page.php) with the existing `--gl-text-muted` `#5A6272`. Then re-run the audit, which also flagged map chip colours.
-3. **Pending deals.** Add a `deal_status` field (closed / pending) to tracker events. Show a "Pending" badge in the tracker and the homepage strip. Today "pending" appears only in the note, and Q4's $7.6B includes Braze's $5.66B, which has not closed. Show closed and pending totals separately.
+3. **Pending deals.** (Built without a new field: a note that starts with "PENDING" marks the deal.) Show a "Pending" badge in the tracker and the homepage strip. Today "pending" appears only in the note, and Q4's $7.6B includes Braze's $5.66B, which has not closed. Show closed and pending totals separately.
 4. **Tracker length.** Show 20 events, then "Show more". Filters and search still act on every event.
 5. **One banner per report.** Hide the cover image on the article page and keep the title banner, which holds the page's H1. The cover stays on cards and social previews.
 6. **Quiz wording.** The homepage says 5 minutes, the quiz page says 90 seconds. Time it, then use one figure.
