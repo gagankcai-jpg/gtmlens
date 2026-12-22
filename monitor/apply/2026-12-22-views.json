@@ -1,0 +1,151 @@
+{
+ "328": {
+  "name": "Sierra",
+  "set": {
+   "view_text": "Sierra is the strongest choice for a very large company that wants AI to take over support work it now pays an outsourcer to do. You pay for outcomes plus a platform fee, so the contract's definition of a resolved case matters more than the headline rate. The $30B valuation is about 75 times stated revenue, which tells you about investor expectations and nothing about whether it will work for you.",
+   "view_verdict": "Buy",
+   "view_verdict_note": "For Fortune 500 and Global 2000 companies replacing $5M+ a year in outsourced support. <strong>Skip</strong> if you are under $50M in recurring revenue or have no AI or operations team to run it.",
+   "view_reviewed": "20261222",
+   "last_updated": "20261222"
+  },
+  "replace": []
+ },
+ "331": {
+  "name": "Cresta",
+  "set": {
+   "view_text": "Cresta suits large, regulated contact centers, but it is about to change owner. Salesforce signed a deal to buy it on November 2, 2026, and expects to close in the quarter that starts in February 2027, subject to regulatory approval. If you run on Genesys, NICE or Five9, the open question is how long Cresta will support them under Salesforce.",
+   "view_verdict": "Wait",
+   "view_verdict_note": "On any new multi-year contract until the deal closes. <strong>Existing customers:</strong> renew for one year, and get continued support for your contact-center platform written into the contract.",
+   "view_reviewed": "20261222",
+   "last_updated": "20261222"
+  },
+  "replace": [
+   [
+    "analyst_take",
+    "The take above expected",
+    "Our original analysis expected"
+   ]
+  ]
+ },
+ "332": {
+  "name": "Highspot",
+  "set": {
+   "view_text": "Highspot is now \"Highspot by Seismic\", after merging into its main rival on August 18, 2026. Large companies had two credible independent options and now have one, so there is less pressure on price. Combining two products like these usually takes years. It still fits large sales teams with a formal methodology.",
+   "view_verdict": "Wait",
+   "view_verdict_note": "If you are a new buyer, until Seismic will commit in the contract to which product you will be on. <strong>Existing customers:</strong> keep renewals short, with change-of-control and data-export clauses, and give roadmap promises no value in the price.",
+   "view_reviewed": "20261222",
+   "last_updated": "20261222"
+  },
+  "replace": [
+   [
+    "analyst_take",
+    "see the October 2026 update below",
+    "see the October 2026 update above"
+   ],
+   [
+    "analyst_take",
+    "see the July 2026 data note below",
+    "see the July 2026 data note above"
+   ],
+   [
+    "analyst_take",
+    "The consolidation scenario above resolved",
+    "The consolidation scenario in our original analysis resolved"
+   ]
+  ],
+  "drop_first_p": "Update, Oct 2026:"
+ },
+ "338": {
+  "name": "Unify",
+  "set": {
+   "view_text": "Unify changed direction on June 24, 2026, from a platform for sales teams to a self-serve assistant for individual reps. That makes it cheap to try: up to three seats are free and paid plans start at $20 per seat a month. It is also the last major independent in its part of the market, so plan for the possibility that it gets bought.",
+   "view_verdict": "Pilot",
+   "view_verdict_note": "For individual reps and small outbound teams, starting on the free seats. <strong>Wait</strong> if you want a company-wide platform.",
+   "view_reviewed": "20261222",
+   "last_updated": "20261222",
+   "best_fit": "<ul>\n<li>Individual reps and small outbound teams that want to start self-serve</li>\n<li>Teams that already have clean CRM and intent data and want to act on it</li>\n<li>Buyers who want a signal tool that is not tied to one CRM vendor</li>\n</ul>"
+  },
+  "replace": []
+ },
+ "347": {
+  "name": "Spekit",
+  "set": {
+   "view_text": "Spekit does one useful thing well: it shows reps guidance inside the tools they already use. But its last disclosed funding was in January 2022, and Glean, Highspot and the built-in copilots now cover much of the same ground. We would want proof of recent customer growth before relying on it.",
+   "view_verdict": "Wait",
+   "view_verdict_note": "For new buyers. If in-app guidance is an urgent gap for a team of 50–300 account executives, take one year at most.",
+   "view_reviewed": "20261222",
+   "last_updated": "20261222",
+   "last_round_source_url": "https://www.newswire.com/news/spekit-raises-45m-to-reinvent-training-for-remote-teams-21606672"
+  },
+  "replace": [
+   [
+    "analyst_take",
+    " The Series B extension in 2024 telegraphs slower growth than the category leaders.",
+    ""
+   ]
+  ]
+ },
+ "341": {
+  "name": "Reo.Dev",
+  "set": {
+   "view_text": "Reo.Dev finds buying signals in developer activity, such as GitHub and package installs, that general intent tools do not see. If developers choose your product before their company buys it, that is worth testing. If they don't, it has little to offer you. Much of the signal comes from third-party sources, so check match rates on your own accounts first.",
+   "view_verdict": "Pilot",
+   "view_verdict_note": "For companies that sell to developers. <strong>Skip</strong> for everyone else.",
+   "view_reviewed": "20261222",
+   "last_updated": "20261222",
+   "last_round_source_url": "https://yourstory.com/2026/07/reodev-raises-113-million-series-a-elevation-capital"
+  },
+  "replace": [
+   [
+    "analyst_take",
+    "Production deployment is premature; pilot at low cost",
+    "Pilot at low cost"
+   ],
+   [
+    "analyst_take",
+    "Watch for: founder reveal, customer logos, and whether",
+    "Watch for whether"
+   ],
+   [
+    "swot_strengths",
+    "Founder team appears technical (no public reveal yet).",
+    "Founder team appears technical."
+   ]
+  ]
+ },
+ "337": {
+  "name": "Pylon",
+  "set": {
+   "view_text": "Pylon is built for B2B support that happens in shared Slack channels, and that is where it makes sense. Prices are public, at $89 or $139 per seat a month on annual billing. AI is charged separately in credits, so estimate that volume before you compare it with other help desks.",
+   "view_verdict": "Buy",
+   "view_verdict_note": "For B2B companies supporting 50 or more accounts in shared Slack channels. <strong>Skip</strong> for consumer support, or if most of your requests arrive by email.",
+   "view_reviewed": "20261222",
+   "last_updated": "20261222"
+  },
+  "replace": []
+ },
+ "346": {
+  "name": "Lyzr",
+  "set": {
+   "view_text": "Lyzr lets a company run AI agents inside its own cloud or data center, which matters most in banking, healthcare and other regulated work. It is a platform to build on, so you need engineers. The company said in July 2026 that a $100M round was on track, and we have found no confirmation that it closed.",
+   "view_verdict": "Pilot",
+   "view_verdict_note": "For regulated enterprises with their own engineers, with one agent in one process. <strong>Skip</strong> for small companies or anyone wanting a finished product.",
+   "view_reviewed": "20261222",
+   "last_updated": "20261222"
+  },
+  "replace": []
+ },
+ "345": {
+  "name": "Default",
+  "set": {
+   "view_text": "Default replaces several separate tools for sorting inbound leads and sending them to the right rep. It publishes its price: $12,000 a year for Growth, plus seats. At that price it depends on volume. Below roughly 1,000 inbound leads a month, the cost is reported to be hard to justify.",
+   "view_verdict": "Buy",
+   "view_verdict_note": "For Series B and later SaaS companies above that volume. <strong>Skip</strong> below it, or if your inbound is mostly self-serve trials.",
+   "view_reviewed": "20261222",
+   "last_updated": "20261222",
+   "last_round_date": "20260527",
+   "last_round_source_url": "https://www.default.com/post/agent-launch"
+  },
+  "replace": []
+ }
+}

@@ -4121,3 +4121,28 @@ a.gl-spark-col:hover .gl-spark-amt { color: #1d4ed8; }
   .gl-mm-list__meta { display: block; font-size: .8rem; color: var(--gl-text-muted); }
   .gl-mm-list__all { display: block; padding: 11px 14px; border-top: 1px solid var(--gl-border); font-size: .85rem; font-weight: 600; }
 }
+
+
+/* === P23: Vendor page — our view, verdict and what changed === */
+.gl-view { margin: 1.5rem 0 2rem; padding: 1.4rem 1.5rem; background: #fff; border: 1px solid var(--gl-border); border-top: 3px solid #0d1f3c; border-radius: 8px; }
+.gl-view__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; margin: 0 0 .7rem; }
+.gl-view__head h2 { margin: 0; }
+.gl-view__date, .gl-take-date { font-size: .85rem; color: var(--gl-text-muted); }
+.gl-view__text { margin: 0 0 1.1rem; font-size: 1.05rem; line-height: 1.65; }
+.gl-view__verdict { display: flex; gap: 1rem; align-items: flex-start; padding: 1rem 1.1rem; border-radius: 6px; background: var(--gl-surface); }
+.gl-view__verdict p { margin: 0; line-height: 1.6; }
+.gl-view__call { flex: 0 0 auto; min-width: 4.2rem; padding: .2rem .7rem; border-radius: 5px; background: #4b5563; color: #fff; text-align: center; }
+.gl-view__verdict--buy .gl-view__call { background: #047857; }
+.gl-view__verdict--pilot .gl-view__call { background: #1d4ed8; }
+.gl-view__verdict--wait .gl-view__call { background: #92400e; }
+.gl-changed { list-style: none; margin: 0 0 2rem; padding: 0; }
+.gl-changed li { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem; margin: 0; padding: 1rem 0; border-top: 1px solid var(--gl-border); }
+.gl-changed__date { font-weight: 700; color: #0d1f3c; font-size: .9rem; line-height: 1.8; }
+.gl-changed__body p { margin: 0 0 .7rem; }
+.gl-changed__body p:last-child { margin-bottom: 0; }
+.gl-take-date { margin: 0 0 .8rem; }
+@media (max-width: 600px) {
+  .gl-view { padding: 1.1rem; }
+  .gl-view__verdict { flex-direction: column; gap: .6rem; }
+  .gl-changed li { grid-template-columns: 1fr; gap: .2rem; }
+}

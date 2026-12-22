@@ -1,6 +1,6 @@
 # Vendor views, Phase 3 draft: nine profiles
 
-**Status: draft for Gagan's edits, Dec 22, 2026. Nothing here is on the site.**
+**Status: approved by Gagan as written, Dec 22, 2026. Published to the nine profiles the same day.
 
 Only "Our view", "Verdict" and "Last reviewed" would be published. "Rests on" and "Before publishing" are notes for you.
 

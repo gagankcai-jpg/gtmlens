@@ -670,7 +670,7 @@ function gtmlens_schema_vendor(): void {
 	$vendor_url   = get_field( 'vendor_url', $post_id );
 	$logo         = get_field( 'logo', $post_id );
 	$logo_url     = is_array( $logo ) ? esc_url( $logo['url'] ) : '';
-	$analyst_take = get_field( 'analyst_take', $post_id );
+	$analyst_take = get_field( 'view_text', $post_id ) ?: get_field( 'analyst_take', $post_id );
 	$reviewer     = get_field( 'reviewer', $post_id );
 	$last_upd     = get_field( 'last_updated', $post_id );
 	$pub_date     = get_the_date( 'c', $post_id );
@@ -2569,3 +2569,42 @@ function gtmlens_hide_article_cover( $layout ) {
 	return $layout;
 }
 /* === /P21 === */
+
+
+/* === P23: Our view — current view and verdict above the original analysis === */
+add_action( 'acf/init', 'gtmlens_register_view_fields' );
+function gtmlens_register_view_fields() {
+	if ( ! function_exists( 'acf_add_local_field_group' ) ) return;
+	acf_add_local_field_group( [
+		'key'          => 'group_vendor_view',
+		'title'        => 'Our View',
+		'show_in_rest' => 1,
+		'position'     => 'acf_after_title',
+		'location'     => [ [ [ 'param' => 'post_type', 'operator' => '==', 'value' => 'vendor' ] ] ],
+		'fields'       => [
+			[ 'key' => 'field_vendor_view_text', 'label' => 'Our view', 'name' => 'view_text', 'type' => 'textarea', 'rows' => 4, 'instructions' => 'Two to four sentences. Leave empty to keep the standard layout.' ],
+			[ 'key' => 'field_vendor_view_verdict', 'label' => 'Verdict', 'name' => 'view_verdict', 'type' => 'select', 'choices' => [ 'Buy' => 'Buy', 'Pilot' => 'Pilot', 'Wait' => 'Wait', 'Skip' => 'Skip' ], 'allow_null' => 1, 'return_format' => 'value' ],
+			[ 'key' => 'field_vendor_view_verdict_note', 'label' => 'Verdict: for whom', 'name' => 'view_verdict_note', 'type' => 'textarea', 'rows' => 3 ],
+			[ 'key' => 'field_vendor_view_reviewed', 'label' => 'View last reviewed', 'name' => 'view_reviewed', 'type' => 'date_picker', 'display_format' => 'd/m/Y', 'return_format' => 'Y-m-d' ],
+		],
+	] );
+}
+
+// Splits a take into the original text and its "Update (Mon YYYY):" entries, newest first.
+function gtmlens_split_take( string $html ): array {
+	$original = '';
+	$updates  = [];
+	foreach ( preg_split( '/(?<=<\/p>)\s*/', $html, -1, PREG_SPLIT_NO_EMPTY ) as $para ) {
+		if ( preg_match( '/^\s*<p[^>]*>\s*(?:<strong>\s*)?Update \(([A-Z][a-z]{2} \d{4})\):\s*(?:<\/strong>\s*)?/', $para, $m ) ) {
+			$updates[] = [ 'date' => $m[1], 'html' => '<p>' . substr( $para, strlen( $m[0] ) ) ];
+		} elseif ( $updates ) {
+			$updates[ count( $updates ) - 1 ]['html'] .= $para;
+		} else {
+			$original .= $para;
+		}
+	}
+	$updates = array_reverse( $updates );
+	usort( $updates, fn( $a, $b ) => strtotime( '1 ' . $b['date'] ) <=> strtotime( '1 ' . $a['date'] ) );
+	return [ $original, $updates ];
+}
+/* === /P23 === */

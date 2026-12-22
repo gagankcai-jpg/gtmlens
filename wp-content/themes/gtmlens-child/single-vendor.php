@@ -179,7 +179,54 @@ while ( have_posts() ) :
 				<?php endif; ?>
 
 				<!-- Analyst take -->
-			<?php if ( $analyst_take ) : ?>
+			<?php
+			$view_text = (string) get_field( 'view_text', $pid );
+			if ( $view_text ) :
+				$view_verdict  = (string) get_field( 'view_verdict', $pid );
+				$view_note     = (string) get_field( 'view_verdict_note', $pid );
+				$view_reviewed = strtotime( (string) get_field( 'view_reviewed', $pid ) );
+				[ $take_original, $take_updates ] = gtmlens_split_take( (string) $analyst_take );
+				?>
+				<section class="gl-view" aria-labelledby="gl-view-heading">
+					<div class="gl-view__head">
+						<h2 id="gl-view-heading"><?php esc_html_e( 'Our view', 'gtmlens-child' ); ?></h2>
+						<?php if ( $view_reviewed ) : ?>
+							<span class="gl-view__date"><?php esc_html_e( 'Last reviewed', 'gtmlens-child' ); ?> <time datetime="<?php echo esc_attr( gmdate( 'Y-m-d', $view_reviewed ) ); ?>"><?php echo esc_html( date_i18n( 'M j, Y', $view_reviewed ) ); ?></time></span>
+						<?php endif; ?>
+					</div>
+					<p class="gl-view__text"><?php echo esc_html( $view_text ); ?></p>
+					<?php if ( $view_verdict ) : ?>
+						<div class="gl-view__verdict gl-view__verdict--<?php echo esc_attr( strtolower( $view_verdict ) ); ?>">
+							<strong class="gl-view__call"><span class="screen-reader-text"><?php esc_html_e( 'Verdict:', 'gtmlens-child' ); ?> </span><?php echo esc_html( $view_verdict ); ?></strong>
+							<p><?php echo wp_kses( $view_note, [ 'strong' => [] ] ); ?></p>
+						</div>
+					<?php endif; ?>
+				</section>
+
+				<?php if ( $take_updates ) : ?>
+					<section aria-labelledby="gl-changed-heading">
+						<h2 id="gl-changed-heading"><?php esc_html_e( 'What changed', 'gtmlens-child' ); ?></h2>
+						<ol class="gl-changed">
+							<?php foreach ( $take_updates as $upd ) : ?>
+								<li>
+									<span class="gl-changed__date"><?php echo esc_html( $upd['date'] ); ?></span>
+									<div class="gl-changed__body"><?php echo wp_kses_post( $upd['html'] ); ?></div>
+								</li>
+							<?php endforeach; ?>
+						</ol>
+					</section>
+				<?php endif; ?>
+
+				<?php if ( $take_original ) : ?>
+					<section aria-labelledby="gl-analyst-heading">
+						<h2 id="gl-analyst-heading"><?php esc_html_e( 'Original analysis', 'gtmlens-child' ); ?></h2>
+						<p class="gl-take-date"><?php printf( esc_html__( 'First published %s. Some facts have been corrected since; our current view is at the top.', 'gtmlens-child' ), esc_html( get_the_date( 'F Y', $pid ) ) ); ?></p>
+						<div class="gl-analyst-take">
+							<?php echo wp_kses_post( $take_original ); ?>
+						</div>
+					</section>
+				<?php endif; ?>
+			<?php elseif ( $analyst_take ) : ?>
 				<section aria-labelledby="gl-analyst-heading">
 					<h2 id="gl-analyst-heading"><?php esc_html_e( 'Analyst Take', 'gtmlens-child' ); ?></h2>
 					<div class="gl-analyst-take">
