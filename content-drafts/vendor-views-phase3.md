@@ -35,7 +35,7 @@ The views are drawn from facts already on the live profiles. No product was test
 
 ## 2. Cresta (profile 331)
 
-**Our view:** Cresta suits large, regulated contact centers, but it is about to change owner. Salesforce signed a deal to buy it on November 2, 2026, and expects to close in the quarter that starts in February 2027, subject to regulatory approval. If you run on Genesys, NICE or Five9, the open question is how long Cresta will support them under Salesforce.
+**Our view:** Cresta suits large, regulated contact centers, but it is about to change owner. Salesforce signed a deal to buy it on November 2, 2026, and expects to close in the quarter that starts in February 2027, subject to regulatory approval. Salesforce says Cresta will keep supporting the contact-center platforms its customers use today. If you run on Genesys, NICE or Five9, the open question is for how long.
 
 **Verdict: Wait** on any new multi-year contract until the deal closes. **Existing customers:** renew for one year, and get continued support for your contact-center platform written into the contract.
 
