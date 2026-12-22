@@ -1,4 +1,4 @@
-// Pricing as of August 2026 (Claude and Clay notes updated December 2026) — verify before publishing
+// Pricing as of August 2026 (Claude, Clay and ZoomInfo notes updated December 2026) — verify before publishing
 {
   "vendors": {
     "clay": {
@@ -37,7 +37,7 @@
     "zoominfo": {
       "name": "ZoomInfo",
       "category": "data-enrichment",
-      "entryPrice": 1500,
+      "entryPrice": 833,
       "tier": "$$$",
       "fitTags": [
         "series-c",
@@ -46,7 +46,7 @@
         "enterprise-icp",
         "10+"
       ],
-      "pricingNote": "Estimated team-plan floor; enterprise contracts $50K-$500K+/yr. Moving from seats to hybrid consumption pricing from late Q3 2026, migrations through 2027 — model usage before signing",
+      "pricingNote": "Pro plan from $10,000/yr, shown per month (Starter from $3,000/yr; Enterprise by quote). Priced on credits — model your usage before signing",
       "url": "/vendors/zoominfo/"
     },
     "smartlead": {
