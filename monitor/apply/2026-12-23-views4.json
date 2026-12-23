@@ -1,0 +1,103 @@
+{
+ "vendors": {
+  "67": {
+   "name": "Smartlead",
+   "set": {
+    "view_text": "Smartlead sends cold email at volume for a low, published price, and every plan allows unlimited sending accounts. The Pro plan covers 90,000 emails a month for $78 on annual billing. It rewards people who like to configure things, so the quality of your setup and your list will matter more than the tool.",
+    "view_verdict": "Buy",
+    "view_verdict_note": "For teams sending more than about 2,000 cold emails a month with someone technical to run it. Test it for 30 days on your own domains before paying for a year. <strong>Skip</strong> if you send small numbers of personal emails, or your security team needs formal certifications we could not confirm.",
+    "view_reviewed": "20261223",
+    "last_updated": "20261223",
+    "total_raised": "Not disclosed (bootstrapped)"
+   },
+   "append": "<p><strong>Update (Dec 2026):</strong> Smartlead now sells contact data as well as sending. SmartProspect, its contact database, costs $59 a month extra on the Base and Pro plans and is included on Smart and Prime. Smartlead says it searches more than 300 million profiles (company-stated). It also lists direct connections to Salesforce, Pipedrive, Attio and Zoho. We have not tested either.</p>",
+   "replace": [
+    [
+     "swot_weaknesses",
+     "The absence of a built-in contact database means Smartlead is always a component in a multi-vendor stack, never the stack itself — this limits its expansion revenue potential and makes it vulnerable to bundled alternatives.",
+     "Its contact database, SmartProspect, is a paid extra on the lower plans and unproven next to Apollo's, so most teams still use Smartlead as one part of a larger stack."
+    ],
+    [
+     "swot_weaknesses",
+     "(SOC 2 Type II is not confirmed as of Q1 2026, estimated)",
+     "(we could not confirm SOC 2 Type II as of December 2026)"
+    ],
+    [
+     "worst_fit",
+     "Smartlead has no prospecting layer",
+     "Smartlead now sells contact data, but sending is still its main job"
+    ],
+    [
+     "worst_fit",
+     "Teams that need native CRM sequences with activity logging and bidirectional sync — Smartlead's CRM integrations are webhook-based and require middleware",
+     "Teams that want sequences to run inside the CRM itself — Smartlead connects directly to Salesforce, Pipedrive and others, but remains a separate tool"
+    ]
+   ]
+  },
+  "157": {
+   "name": "Typeform",
+   "set": {
+    "view_text": "Typeform makes forms that ask one question at a time, and many teams choose it because the result looks polished. Check the response limits first: the $28 Basic plan covers only 100 responses a month, while $56 buys 1,000. It now also sells automated follow-up through Growth Flow, from $266 a month, which puts it in competition with inbound tools such as Default.",
+    "view_verdict": "Pilot",
+    "view_verdict_note": "For marketing teams with a form that matters. Run it against your current form and compare how many people finish. <strong>Skip</strong> if a free form tool does the job, or if you mainly need to send demo requests to the right rep.",
+    "view_reviewed": "20261223",
+    "last_updated": "20261223"
+   },
+   "append": "<p><strong>Update (Dec 2026):</strong> Typeform is moving beyond forms. Growth Flow (from $266 a month on annual billing) and Research Flow launched in June 2026, and usability testing followed on December 8. Its pricing page now lists automated lead scoring and routing. Response limits matter when you choose a plan: Basic covers 100 a month, Plus 1,000 and Business 10,000.</p>",
+   "replace": [
+    [
+     "swot_weaknesses",
+     "Lead-routing and scoring are not native — teams typically pair Typeform with HubSpot or Default for routing logic.",
+     "Lead scoring and routing are recent additions, and we have not compared them with HubSpot or Default."
+    ],
+    [
+     "worst_fit",
+     "are purpose-built for that job and integrate with sequencing and routing in ways Typeform does not",
+     "are purpose-built for that job, while scoring and routing are recent additions at Typeform"
+    ]
+   ]
+  },
+  "447": {
+   "name": "Hightouch",
+   "set": {
+    "view_text": "Hightouch takes customer data you already keep in a warehouse, such as Snowflake or BigQuery, and sends it to your ad, email and CRM tools. If you have the warehouse and someone who looks after it, this is a sound choice, and a free plan with two active syncs lets you check that it works. Its newer AI marketing agents are a separate decision, so do not let them drive the purchase.",
+    "view_verdict": "Buy",
+    "view_verdict_note": "For companies with a working data warehouse and a data team. <strong>Pilot</strong> the AI marketing products separately, with a control group. <strong>Skip</strong> if you have no warehouse yet.",
+    "view_reviewed": "20261223",
+    "last_updated": "20261223"
+   },
+   "append": "\r\n\r\n<strong>Update (Dec 2026):</strong> On October 9, 2026 Hightouch acquired Strata, which uses AI agents to build and maintain integrations. The price was not disclosed. Hightouch now also sells its own event collection, real-time personalization and identity resolution, so it can do more of a full customer data platform's job than our original analysis says. We have not tested how fast it is.",
+   "replace": [
+    [
+     "swot_weaknesses",
+     "Batch-first architecture means real-time use cases (cart abandonment, in-session personalization) require a separate streaming stack.",
+     "It started as a batch tool. It now sells real-time personalization, but we have not tested it for cases such as cart abandonment."
+    ],
+    [
+     "worst_fit",
+     "Teams that need real-time (sub-second) event activation — Hightouch is batch / micro-batch, not streaming-first",
+     "Teams that depend on sub-second responses — Hightouch now sells real-time products, but test the speed before you commit"
+    ],
+    [
+     "worst_fit",
+     "Use cases that need a full source-of-truth CDP (identity resolution, real-time event collection) — pair with Segment/Rudderstack for collection, not as a replacement",
+     "Teams that want a customer data platform with its own storage — Hightouch works from your warehouse"
+    ]
+   ]
+  }
+ },
+ "event": {
+  "title": "Strata — ma — 2026-10-09",
+  "acf": {
+   "company_name": "Strata",
+   "category": 275,
+   "event_type": "ma",
+   "stage": "Acquired",
+   "amount_usd_m": null,
+   "valuation_usd_m": null,
+   "event_date": "20261009",
+   "source_url": "https://hightouch.com/blog/hightouch-acquires-strata",
+   "analyst_note": "Hightouch acquired Strata, which uses AI agents to build and maintain API integrations; terms undisclosed. Strata CEO Kelsey Mullaney joins Hightouch. Announced on the Hightouch blog."
+  }
+ }
+}

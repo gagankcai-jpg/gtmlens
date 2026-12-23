@@ -1,6 +1,6 @@
 # Vendor views, batch 4 draft: Smartlead, Typeform, Hightouch
 
-**Status: draft for Gagan's edits, Dec 23, 2026. Nothing here is on the site.**
+**Status: approved by Gagan as drafted, Dec 23, 2026. Published the same day with the profile fixes.
 
 Same format as earlier batches. Only "Our view", "Verdict" and "Last reviewed" would be published. These are desk judgements: no product was tested and no customer was interviewed. Vendor pages were read on Dec 23.
 
