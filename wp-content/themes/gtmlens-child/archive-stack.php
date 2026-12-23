@@ -159,7 +159,7 @@ foreach ( $all_stacks as $s ) {
 		</table>
 	</div>
 	<p style="margin-top:16px;font-size:.8rem;color:var(--gl-text-muted);">
-		<?php esc_html_e( 'Costs are sums of vendor entry-price tiers from each stack\'s tool list. Real-world spend varies with seat count, usage, and credit purchases — see the single-stack pages for full breakdowns.', 'gtmlens-child' ); ?>
+		<?php esc_html_e( 'Costs are estimates from list prices for the team size each stack describes. Real-world spend varies with seat count, usage, and credit purchases — see the single-stack pages for full breakdowns.', 'gtmlens-child' ); ?>
 	</p>
 </section>
 <?php endif; ?>

@@ -76,15 +76,16 @@ while ( have_posts() ) :
 				'data-enrichment'      => 'Data & Sources',
 				'intent-signal'        => 'Data & Sources',
 				'lead-capture'         => 'Data & Sources',
-				'foundation-models'    => 'Intelligence Layer',
+				'foundation-models'    => 'Automation',
 				'outbound'             => 'Engagement',
 				'linkedin-automation'  => 'Engagement',
 				'ai-sdr'               => 'Engagement',
 				'crm'                  => 'System of Record',
-				'orchestration'        => 'System of Record',
-				'revenue-intelligence' => 'Intelligence Layer',
+				'orchestration'        => 'Automation',
+				'revenue-intelligence' => 'Calls & Attribution',
+				'attribution-analytics' => 'Calls & Attribution',
 			];
-			$stage_order = ['Data & Sources', 'Engagement', 'System of Record', 'Intelligence Layer'];
+			$stage_order = ['Data & Sources', 'Engagement', 'System of Record', 'Calls & Attribution', 'Automation'];
 			$by_stage = [];
 			foreach ( $stage_order as $s ) { $by_stage[ $s ] = []; }
 			foreach ( $tools as $tool ) {
@@ -101,13 +102,11 @@ while ( have_posts() ) :
 			<div class="gl-stack-flow">
 				<?php foreach ( $stage_order as $stage_label ) :
 					$stage_tools = $by_stage[ $stage_label ];
+					if ( ! $stage_tools ) continue;
 					?>
 					<div class="gl-stack-stage">
 						<div class="gl-stack-stage__label"><?php echo esc_html( $stage_label ); ?></div>
 						<div class="gl-stack-stage__tools">
-							<?php if ( empty( $stage_tools ) ) : ?>
-								<div class="gl-stack-stage__empty">— not in this stack —</div>
-							<?php else : ?>
 								<?php foreach ( $stage_tools as $tool ) :
 									$t_logo = get_field( 'logo', $tool->ID );
 									$t_price = get_field( 'entry_price', $tool->ID );
@@ -122,7 +121,6 @@ while ( have_posts() ) :
 										<?php endif; ?>
 									</a>
 								<?php endforeach; ?>
-							<?php endif; ?>
 						</div>
 					</div>
 				<?php endforeach; ?>

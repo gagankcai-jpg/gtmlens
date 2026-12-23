@@ -1,0 +1,84 @@
+{
+ "87": {
+  "name": "Series A",
+  "content": "<h2>Why this stack</h2>\n<p>At Series A you have shown that people will buy. The job now is to make outreach repeatable without buying tools you cannot staff. Six tools cover it. The most important purchase is not on the list: one person who owns the setup. Without that person, <a href=\"https://gtmlens.com/vendors/clay/\">Clay</a> and <a href=\"https://gtmlens.com/vendors/n8n/\">n8n</a> become expensive shelfware.</p>\n<h2>How the tools connect</h2>\n<ul>\n<li><strong>Outbound:</strong> <a href=\"https://gtmlens.com/vendors/apollo/\">Apollo</a> supplies contacts. Clay fills the gaps and adds research. <a href=\"https://gtmlens.com/vendors/smartlead/\">Smartlead</a> sends the email.</li>\n<li><strong>Inbound:</strong> <a href=\"https://gtmlens.com/vendors/rb2b/\">RB2B</a> shows who visited your site, and n8n sends the good ones to the right rep. Person-level names need a paid plan and cover US visitors only.</li>\n<li><strong>Record:</strong> <a href=\"https://gtmlens.com/vendors/hubspot/\">HubSpot</a> holds every contact, deal and reply. Professional also records and transcribes calls, so you do not need a separate call tool yet.</li>\n</ul>\n<h2>What to leave out for now</h2>\n<ul>\n<li><strong>AI SDRs (<a href=\"https://gtmlens.com/vendors/artisan/\">Artisan</a>, <a href=\"https://gtmlens.com/vendors/11x/\">11x</a>).</strong> Our Artisan profile says to skip it if you are building your own stack around Clay, and one costs several times this whole budget by our estimate.</li>\n<li><strong>LinkedIn automation (<a href=\"https://gtmlens.com/vendors/heyreach/\">HeyReach</a>).</strong> Add it once more than a few people send LinkedIn messages. It carries a risk to their accounts.</li>\n<li><strong>Gong, <a href=\"https://gtmlens.com/vendors/6sense/\">6sense</a>, <a href=\"https://gtmlens.com/vendors/salesforce/\">Salesforce</a>.</strong> They are built for larger teams.</li>\n</ul>\n<h2>When to move to Series B</h2>\n<p>Any two of these: you have five or more SDRs; paid ads pass $20,000 a month and nobody can say what they produce; managers can no longer listen to enough calls to coach.</p>\n<h2>Alternatives</h2>\n<p><a href=\"https://gtmlens.com/vendors/attio/\">Attio</a> instead of HubSpot if you want a flexible CRM and do not need marketing tools. <a href=\"https://gtmlens.com/vendors/instantly/\">Instantly</a> instead of Smartlead: run both for 30 days on your own domains. <a href=\"https://gtmlens.com/vendors/lemlist/\">lemlist</a> if you want email and LinkedIn in one tool.</p>\n<p><strong>Monthly budget: $1,100–$2,000</strong> for 5–8 HubSpot seats and 3–5 Apollo seats.</p>",
+  "excerpt": "Six tools for a Series A sales team: HubSpot, Apollo, Clay, Smartlead, RB2B and n8n, for about $1,100–$2,000 a month. What to buy, what to leave out, and when to move up.",
+  "acf": {
+   "budget_tier": "series-a",
+   "icp_use_case": "B2B SaaS growing from $1M to $5M ARR, with 2–4 SDRs, account executives who close their own deals, and one clear target customer.",
+   "tools": [
+    74,
+    72,
+    63,
+    67,
+    83,
+    86
+   ],
+   "monthly_cost_estimate": "$1,100–$2,000/mo",
+   "migration_path": 235
+  }
+ },
+ "235": {
+  "name": "Series B",
+  "content": "<h2>Why this stack</h2>\n<p>The job changes from finding a motion that works to widening it. The Series A core stays. You add three things: LinkedIn as a second channel, call summaries for coaching, and a way to see which spending pays off.</p>\n<h2>How the tools connect</h2>\n<ul>\n<li><strong>Core:</strong> <a href=\"https://gtmlens.com/vendors/apollo/\">Apollo</a>, <a href=\"https://gtmlens.com/vendors/clay/\">Clay</a> and <a href=\"https://gtmlens.com/vendors/smartlead/\">Smartlead</a> run outbound, and <a href=\"https://gtmlens.com/vendors/rb2b/\">RB2B</a> feeds inbound, as before.</li>\n<li><strong>LinkedIn:</strong> <a href=\"https://gtmlens.com/vendors/heyreach/\">HeyReach</a> works the same Clay lists as email. Keep daily limits low and never run every account through one tool.</li>\n<li><strong>Calls:</strong> <a href=\"https://gtmlens.com/vendors/sybill/\">Sybill</a> writes summaries and updates <a href=\"https://gtmlens.com/vendors/hubspot/\">HubSpot</a> after each call.</li>\n<li><strong>Attribution:</strong> <a href=\"https://gtmlens.com/vendors/factors-ai/\">Factors.ai</a> links ads, website visits and deals. Buy it only if you spend more than about $20,000 a month on ads.</li>\n<li><strong>Glue:</strong> <a href=\"https://gtmlens.com/vendors/n8n/\">n8n</a> moves data between them, and stops outreach to accounts with an open deal.</li>\n</ul>\n<h2>What to leave out for now</h2>\n<ul>\n<li><strong>AI SDRs.</strong> Our <a href=\"https://gtmlens.com/vendors/11x/\">11x</a> profile says skip for now unless you are a sophisticated enterprise buyer. If you still want to test one, run it for 90 days on accounts nobody else works, count meetings that happen (not meetings booked), and do not sign for a year.</li>\n<li><strong>Gong.</strong> We would buy it at 50 or more account executives. Sybill covers the basics from $30 per user a month.</li>\n<li><strong>ZoomInfo.</strong> Apollo and Clay are enough for mid-market. If you need direct phone numbers, test <a href=\"https://gtmlens.com/vendors/zoominfo/\">ZoomInfo</a>'s Starter plan from $3,000 a year.</li>\n<li><strong>Salesforce.</strong> Moving costs months of RevOps time and brings little at this size.</li>\n</ul>\n<h2>When to move to Series C</h2>\n<p>Any two of these: you are selling to large companies and wrong contact data is costing you; you have more than 10 SDRs; the board asks forecast questions that HubSpot reports cannot answer.</p>\n<h2>Alternatives</h2>\n<p><a href=\"https://gtmlens.com/vendors/hockeystack/\">HockeyStack</a> instead of Factors.ai if LinkedIn ads are your main channel. <a href=\"https://gtmlens.com/vendors/airspeed/\">Airspeed</a> instead of Sybill if your real problem is out-of-date CRM records. <a href=\"https://gtmlens.com/vendors/expandi/\">Expandi</a> instead of HeyReach for a few accounts.</p>\n<p><strong>Monthly budget: $3,100–$7,000</strong> for 10–20 HubSpot seats. About $500–$1,700 of it is Factors.ai.</p>",
+  "excerpt": "The Series B stack adds LinkedIn outreach, call summaries and attribution to the Series A core, for about $3,100–$7,000 a month. What to buy and what to leave out.",
+  "acf": {
+   "budget_tier": "series-b",
+   "icp_use_case": "B2B SaaS growing from $5M to $15M ARR, with 5–10 SDRs, 5–10 account executives and someone in RevOps.",
+   "tools": [
+    74,
+    72,
+    63,
+    67,
+    98,
+    83,
+    101,
+    86,
+    344
+   ],
+   "monthly_cost_estimate": "$3,100–$7,000/mo",
+   "migration_path": 236
+  }
+ },
+ "236": {
+  "name": "Series C",
+  "content": "<h2>Why this stack</h2>\n<p>You are now selling to two kinds of customer, and larger ones need better data and more control. Resist replacing everything at once. This stack adds one major tool, <a href=\"https://gtmlens.com/vendors/zoominfo/\">ZoomInfo</a>, and keeps the rest.</p>\n<h2>How the tools connect</h2>\n<ul>\n<li><strong>Data:</strong> ZoomInfo covers named large accounts and phone numbers. <a href=\"https://gtmlens.com/vendors/apollo/\">Apollo</a> still covers mid-market. <a href=\"https://gtmlens.com/vendors/clay/\">Clay</a> checks and combines both.</li>\n<li><strong>Outreach:</strong> <a href=\"https://gtmlens.com/vendors/smartlead/\">Smartlead</a> and <a href=\"https://gtmlens.com/vendors/heyreach/\">HeyReach</a> carry volume. Use <a href=\"https://gtmlens.com/vendors/hubspot/\">HubSpot</a>'s own sequences for named accounts, where a manager should see each message.</li>\n<li><strong>Calls:</strong> <a href=\"https://gtmlens.com/vendors/sybill/\">Sybill</a>, on the plan with full CRM context.</li>\n<li><strong>Record:</strong> HubSpot stays. <a href=\"https://gtmlens.com/vendors/n8n/\">n8n</a> workflows now need a named owner and version control.</li>\n</ul>\n<h2>What to leave out for now</h2>\n<ul>\n<li><strong>Outreach and <a href=\"https://gtmlens.com/vendors/salesloft/\">Salesloft</a>.</strong> Our <a href=\"https://gtmlens.com/vendors/outreach/\">Outreach</a> profile tells new buyers with fewer than 200 reps to wait. The exception is a customer or regulator that requires message approval and audit trails. If so, get quotes from both.</li>\n<li><strong>Gong.</strong> Still 50 or more account executives. Start the evaluation at about 40.</li>\n<li><strong>6sense and <a href=\"https://gtmlens.com/vendors/demandbase/\">Demandbase</a>.</strong> They pay off with a real named-account program and a sales team of 50 or more.</li>\n<li><strong>Salesforce.</strong> Wait until customers, partners or the board require it, or you near $50M ARR.</li>\n</ul>\n<h2>When to move to Enterprise</h2>\n<p>Any two of these: <a href=\"https://gtmlens.com/vendors/salesforce/\">Salesforce</a> is being required from outside; you have about 50 account executives; you run a named-account program with a full-time owner.</p>\n<h2>Alternatives</h2>\n<p><a href=\"https://gtmlens.com/vendors/airspeed/\">Airspeed</a> instead of Sybill for teams of up to 100 reps whose CRM data is unreliable. <a href=\"https://gtmlens.com/vendors/hockeystack/\">HockeyStack</a> instead of <a href=\"https://gtmlens.com/vendors/factors-ai/\">Factors.ai</a>. If you already pay for ZoomInfo, try the <a href=\"https://gtmlens.com/vendors/chorus/\">Chorus</a> call recording that comes with it before buying another call tool.</p>\n<p><strong>Monthly budget: $7,700–$15,200</strong> for 20–40 HubSpot seats, with ZoomInfo at its $10,000-a-year starting price. Most teams this size will need more credits than that.</p>",
+  "excerpt": "The Series C stack adds ZoomInfo and keeps HubSpot, for about $7,700–$15,200 a month. Why Salesforce, Gong and Outreach can wait, and what would change that.",
+  "acf": {
+   "budget_tier": "series-c",
+   "icp_use_case": "B2B SaaS at $15M to $50M ARR moving to larger customers, with 10–25 SDRs and 10–15 account executives.",
+   "tools": [
+    74,
+    89,
+    72,
+    63,
+    67,
+    98,
+    83,
+    101,
+    86,
+    344
+   ],
+   "monthly_cost_estimate": "$7,700–$15,200/mo",
+   "migration_path": 94
+  }
+ },
+ "94": {
+  "name": "Enterprise",
+  "content": "<h2>Why this stack</h2>\n<p>At this size, control matters more than flexibility. Customers, partners and the board expect <a href=\"https://gtmlens.com/vendors/salesforce/\">Salesforce</a>, and every other tool has to work through it. These five are the base. Everything else should have to earn its place.</p>\n<h2>How the tools connect</h2>\n<ul>\n<li><strong>Salesforce</strong> is the record for accounts, deals and forecasts.</li>\n<li><strong>6sense</strong> shows which target accounts look active. Use its scores to choose where reps spend time.</li>\n<li><strong>ZoomInfo</strong> keeps contacts and phone numbers current in Salesforce.</li>\n<li><strong>Gong</strong> records calls and feeds coaching and deal reviews.</li>\n<li><strong>Clay</strong> prepares research and messages for the top accounts.</li>\n</ul>\n<h2>Sales engagement: decide by size</h2>\n<p>Under about 200 reps, keep the sending tool you have. Above that, and on Salesforce, <a href=\"https://gtmlens.com/vendors/outreach/\">Outreach</a> is worth buying, and you have room to negotiate. Its price now combines seats with AI credits. Existing <a href=\"https://gtmlens.com/vendors/salesloft/\">Salesloft</a> customers with 50 or more reps can stay. Salesloft and Clari are now one company, so ask for one price for both.</p>\n<h2>What to leave out</h2>\n<ul>\n<li><strong>AI SDRs as a core tool.</strong> Run a time-limited pilot with an exit clause, on accounts your reps do not cover.</li>\n<li><strong>Two intent tools.</strong> Pick <a href=\"https://gtmlens.com/vendors/6sense/\">6sense</a> or <a href=\"https://gtmlens.com/vendors/demandbase/\">Demandbase</a>, not both.</li>\n<li><strong>A second call recorder.</strong> <a href=\"https://gtmlens.com/vendors/zoominfo/\">ZoomInfo</a> plans now include <a href=\"https://gtmlens.com/vendors/chorus/\">Chorus</a>. Check whether it is enough before paying for <a href=\"https://gtmlens.com/vendors/gong/\">Gong</a> as well.</li>\n</ul>\n<h2>Custom AI work</h2>\n<p>Teams with engineers can use an AI model API for account briefs, lead routing and proposal drafts. Test at least two providers on your own task.</p>\n<h2>Alternatives</h2>\n<p>Demandbase instead of 6sense if marketing owns the named-account program. <a href=\"https://gtmlens.com/vendors/hubspot/\">HubSpot</a> instead of Salesforce if you sell mainly inbound and have simple territories.</p>\n<p><strong>Monthly budget: $38,000–$74,000</strong> for 50–100 account executives and 60–120 Salesforce users, plus a ZoomInfo quote. More than half of it is Gong, using our own estimate of about $5,000 per user a year.</p>",
+  "excerpt": "The enterprise stack for 50 or more account executives: Salesforce, ZoomInfo, Gong, 6sense and Clay, for about $38,000–$74,000 a month plus ZoomInfo.",
+  "acf": {
+   "budget_tier": "enterprise",
+   "icp_use_case": "B2B software companies above $50M ARR, with 50 or more account executives, a RevOps team and a named-account program.",
+   "tools": [
+    88,
+    89,
+    92,
+    91,
+    63
+   ],
+   "monthly_cost_estimate": "$38,000–$74,000/mo, plus ZoomInfo",
+   "migration_path": null
+  }
+ }
+}

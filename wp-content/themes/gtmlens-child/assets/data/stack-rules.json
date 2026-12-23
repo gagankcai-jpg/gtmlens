@@ -110,7 +110,7 @@
         "enterprise-icp",
         "10+"
       ],
-      "pricingNote": "Per-user; enterprise minimums apply",
+      "pricingNote": "Estimated, per user, plus AI credits. We would buy it above about 200 reps; below that, keep the tool you have",
       "url": "/vendors/outreach/"
     },
     "salesloft": {
@@ -389,7 +389,8 @@
         "enterprise-icp",
         "10+"
       ],
-      "url": "/vendors/gong/"
+      "url": "/vendors/gong/",
+      "pricingNote": "Estimated; Gong does not publish prices. We would buy it at 50 or more account executives"
     },
     "chorus": {
       "name": "Chorus",
@@ -416,6 +417,21 @@
         "mid-market"
       ],
       "url": "/vendors/hockeystack/"
+    },
+    "sybill": {
+      "name": "Sybill",
+      "category": "revenue-intelligence",
+      "entryPrice": 30,
+      "tier": "$$",
+      "fitTags": [
+        "series-b",
+        "series-c",
+        "mid-market",
+        "4-10",
+        "10+"
+      ],
+      "url": "/vendors/sybill/",
+      "pricingNote": "Pro $30/user/mo; Business $90 (published)"
     },
     "spotlight-ai": {
       "name": "Spotlight.ai",
@@ -605,22 +621,22 @@
       "category": "outbound",
       "if": {
         "stage": [
-          "series-b"
+          "series-b",
+          "series-c"
         ]
       },
       "pick": "smartlead",
-      "_note": "Smartlead scales through Series B; migrate to Outreach at Series C"
+      "_note": "Smartlead carries volume through Series C"
     },
     {
       "category": "outbound",
       "if": {
         "stage": [
-          "series-c",
           "enterprise"
         ]
       },
       "pick": "outreach",
-      "_note": "Outreach for compliant multi-channel sequencing at scale"
+      "_note": "Outreach at enterprise; worth buying above about 200 reps"
     },
     {
       "category": "outbound",
@@ -896,21 +912,12 @@
       "if": {
         "stage": [
           "series-b",
-          "series-c"
-        ]
-      },
-      "pick": "11x",
-      "_note": "11x's Claude-powered agent handles tier-2 outbound at machine throughput"
-    },
-    {
-      "category": "ai-sdr",
-      "if": {
-        "stage": [
+          "series-c",
           "enterprise"
         ]
       },
-      "pick": "artisan",
-      "_note": "Artisan: more enterprise-oriented contract structure at scale"
+      "pick": null,
+      "_note": "AI SDRs are a time-limited pilot, not a core tool, per our 11x and Artisan profiles"
     },
     {
       "category": "revenue-intelligence",
@@ -957,12 +964,21 @@
       "if": {
         "stage": [
           "series-b",
-          "series-c",
+          "series-c"
+        ]
+      },
+      "pick": "sybill",
+      "_note": "Sybill covers call summaries and CRM updates until about 50 account executives"
+    },
+    {
+      "category": "revenue-intelligence",
+      "if": {
+        "stage": [
           "enterprise"
         ]
       },
       "pick": "gong",
-      "_note": "Gong: industry standard for call intelligence at scale"
+      "_note": "Gong at enterprise: buy at 50 or more account executives"
     },
     {
       "category": "lead-capture",

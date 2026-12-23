@@ -1,6 +1,6 @@
 # Stack pages rewrite: Series A, B, C and Enterprise
 
-**Status: draft for Gagan's edits, Dec 23, 2026. Nothing here is on the site.** (Price fixes for Salesforce, Factors.ai and Sybill went live separately the same day.)
+**Status: approved by Gagan as drafted, Dec 23, 2026. Published the same day, with the quiz and layout changes.
 
 The rule behind all four: **a stack never recommends a tool at a size where its own profile says skip or wait.** Tools outside that rule are named with the point at which we would buy them.
 
