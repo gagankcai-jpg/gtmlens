@@ -500,3 +500,4 @@ Hypothesis #7 (roundup research misses rounds): 1 confirmation (Bland, found 202
 - **Seed budget** is $180–$570: HubSpot Starter x2–4, Apollo Basic x1–3, Clay Flex to Launch, Smartlead Base to Pro, RB2B free to Starter. The older $1,200 had no working behind it.
 - Known gaps: the quiz picks one tool per category, so Apollo never shows beside Clay.
 - Research claims need backing: the toolkit's "observing 100+ stacks" was removed Dec 23, 2026. Still unconfirmed by the owner: "conversations with 14 GTM operators" in the AI customer agents Q2 2026 map.
+- **Views batch 4 (live Dec 23, 2026):** Smartlead, Typeform, Hightouch; 19 profiles have a view. Hightouch's purchase of Strata (Oct 9) had been missed by the Oct 29 profile update: check a vendor's own blog and press page, not only news searches.
