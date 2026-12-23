@@ -545,7 +545,7 @@ function gtmlens_stack_quiz_shortcode(): string {
 	);
 
 	wp_localize_script( 'gtmlens-stack-quiz', 'stackQuizData', [
-		'rulesUrl' => get_stylesheet_directory_uri() . '/assets/data/stack-rules.json',
+		'rulesUrl' => get_stylesheet_directory_uri() . '/assets/data/stack-rules.json?ver=' . filemtime( get_stylesheet_directory() . '/assets/data/stack-rules.json' ),
 	] );
 
 	ob_start(); ?>
