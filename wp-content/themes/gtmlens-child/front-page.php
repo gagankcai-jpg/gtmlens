@@ -47,8 +47,8 @@ $latest_comparisons = get_posts( [
 	'post_type'      => 'comparison',
 	'posts_per_page' => 3,
 	'post_status'    => 'publish',
-	'orderby'        => 'date',
-	'order'          => 'DESC',
+	'meta_key'       => 'last_updated',
+	'orderby'        => [ 'meta_value' => 'DESC', 'date' => 'DESC' ],
 ] );
 
 // ── Vendor categories (ordered) ──────────────────────────────────────────────

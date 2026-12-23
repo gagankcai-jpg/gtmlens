@@ -89,6 +89,31 @@ while ( have_posts() ) :
 				</div>
 			</div>
 
+			<!-- P23: Our view -->
+			<?php
+			$view_text = (string) get_field( 'view_text', $pid );
+			if ( $view_text ) :
+				$view_verdict  = (string) get_field( 'view_verdict', $pid );
+				$view_note     = (string) get_field( 'view_verdict_note', $pid );
+				$view_reviewed = strtotime( (string) get_field( 'view_reviewed', $pid ) );
+				?>
+				<section class="gl-view" aria-labelledby="gl-view-heading">
+					<div class="gl-view__head">
+						<h2 id="gl-view-heading"><?php esc_html_e( 'Our view', 'gtmlens-child' ); ?></h2>
+						<?php if ( $view_reviewed ) : ?>
+							<span class="gl-view__date"><?php esc_html_e( 'Last reviewed', 'gtmlens-child' ); ?> <time datetime="<?php echo esc_attr( gmdate( 'Y-m-d', $view_reviewed ) ); ?>"><?php echo esc_html( date_i18n( 'M j, Y', $view_reviewed ) ); ?></time></span>
+						<?php endif; ?>
+					</div>
+					<p class="gl-view__text"><?php echo esc_html( $view_text ); ?></p>
+					<?php if ( $view_verdict ) : ?>
+						<div class="gl-view__verdict gl-view__verdict--<?php echo esc_attr( strtolower( $view_verdict ) ); ?>">
+							<strong class="gl-view__call"><span class="screen-reader-text"><?php esc_html_e( 'Verdict:', 'gtmlens-child' ); ?> </span><?php echo esc_html( $view_verdict ); ?></strong>
+							<p><?php echo wp_kses( $view_note, [ 'strong' => [] ] ); ?></p>
+						</div>
+					<?php endif; ?>
+				</section>
+			<?php endif; ?>
+
 			<!-- P11c: Stack-position visual -->
 				<?php
 				$cat_slug = $primary_category ? $primary_category->slug : '';
@@ -180,29 +205,9 @@ while ( have_posts() ) :
 
 				<!-- Analyst take -->
 			<?php
-			$view_text = (string) get_field( 'view_text', $pid );
 			if ( $view_text ) :
-				$view_verdict  = (string) get_field( 'view_verdict', $pid );
-				$view_note     = (string) get_field( 'view_verdict_note', $pid );
-				$view_reviewed = strtotime( (string) get_field( 'view_reviewed', $pid ) );
 				[ $take_original, $take_updates ] = gtmlens_split_take( (string) $analyst_take );
 				?>
-				<section class="gl-view" aria-labelledby="gl-view-heading">
-					<div class="gl-view__head">
-						<h2 id="gl-view-heading"><?php esc_html_e( 'Our view', 'gtmlens-child' ); ?></h2>
-						<?php if ( $view_reviewed ) : ?>
-							<span class="gl-view__date"><?php esc_html_e( 'Last reviewed', 'gtmlens-child' ); ?> <time datetime="<?php echo esc_attr( gmdate( 'Y-m-d', $view_reviewed ) ); ?>"><?php echo esc_html( date_i18n( 'M j, Y', $view_reviewed ) ); ?></time></span>
-						<?php endif; ?>
-					</div>
-					<p class="gl-view__text"><?php echo esc_html( $view_text ); ?></p>
-					<?php if ( $view_verdict ) : ?>
-						<div class="gl-view__verdict gl-view__verdict--<?php echo esc_attr( strtolower( $view_verdict ) ); ?>">
-							<strong class="gl-view__call"><span class="screen-reader-text"><?php esc_html_e( 'Verdict:', 'gtmlens-child' ); ?> </span><?php echo esc_html( $view_verdict ); ?></strong>
-							<p><?php echo wp_kses( $view_note, [ 'strong' => [] ] ); ?></p>
-						</div>
-					<?php endif; ?>
-				</section>
-
 				<?php if ( $take_updates ) : ?>
 					<section aria-labelledby="gl-changed-heading">
 						<h2 id="gl-changed-heading"><?php esc_html_e( 'What changed', 'gtmlens-child' ); ?></h2>
