@@ -60,5 +60,5 @@ Rebrand, new page templates, theme change, newsletter design.
 | 7–9 Phase 2 | Done | 0 label overlaps at 1024, 1280, 1568px; phone homepage 7,651px against a target of about 7,000px |
 | 10 Category table | Waiting | belongs in the Q1 report, last week of January 2027 |
 | 11 Current view | Partly done | 12 of 60 profiles. 22 with one update and 26 with none remain. 23 of 60 have no verdict of any kind (target 0) |
-| 11 "Current view in the first screen" | Missed | starts 1,062px down on a phone (screen 800px) and 652px down on desktop |
+| 11 "Current view in the first screen" | Done Dec 23 | moved under the vendor name: starts 335px down on a phone (was 1,062) and 267px on desktop (was 652). The verdict starts at 702–757px on an 800px phone screen, so shorter phones need a scroll to see it |
 | 12 Logos | No decision | all 60 empty |
