@@ -680,22 +680,22 @@
       "if": {
         "stage": [
           "seed",
-          "series-b"
+          "series-b",
+          "series-c"
         ]
       },
       "pick": "heyreach",
-      "_note": "HeyReach at seed and Series B for teams that send on LinkedIn"
+      "_note": "HeyReach at seed, Series B and Series C for teams that send on LinkedIn"
     },
     {
       "category": "linkedin-automation",
       "if": {
         "stage": [
-          "series-c",
           "enterprise"
         ]
       },
       "pick": "expandi",
-      "_note": "Expandi: more account-level controls suit larger orgs"
+      "_note": "Expandi: more account-level controls suit enterprise teams"
     },
     {
       "category": "crm",
