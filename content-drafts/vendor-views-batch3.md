@@ -1,6 +1,6 @@
 # Vendor views, batch 3 draft: Clay, Apollo, Decagon, Glean, Claude
 
-**Status: draft for Gagan's edits, Dec 23, 2026. Nothing here is on the site.**
+**Status: Clay, Apollo, Decagon and Glean approved as drafted and published Dec 23, 2026. Claude is on hold; its profile has not been changed.
 
 Same format as batches 1 and 2. Only "Our view", "Verdict" and "Last reviewed" would be published. These are desk judgements: no product was tested and no customer was interviewed. Vendor pricing pages were read on Dec 23.
 

@@ -1,0 +1,86 @@
+{
+ "vendors": {
+  "63": {
+   "name": "Clay",
+   "set": {
+    "view_text": "Clay is the strongest tool for researching and enriching leads from many data sources in one place, but it needs someone who enjoys building workflows. The new Flex plan at $50 a month makes it cheap to find out whether you have that person. Costs rise with use, because you pay for both actions and data credits, so set a monthly budget before you scale.",
+    "view_verdict": "Buy",
+    "view_verdict_note": "For seed to Series B teams with a GTM engineer or RevOps owner. <strong>Pilot</strong> on Flex if you are not sure who would run it. <strong>Skip</strong> if nobody will own it.",
+    "view_reviewed": "20261223",
+    "last_updated": "20261223"
+   },
+   "append": "<p><strong>Update (Dec 2026):</strong> On December 8 Clay launched Flex, a $50-a-month plan billed monthly, with 500 data credits and 3,000 actions. Clay also sells its own email sequencer now: up to 1,000 active leads on Flex, and no limit on Launch. So it can send campaigns itself, though we have not compared its delivery with Smartlead or Instantly.</p>",
+   "replace": [
+    [
+     "worst_fit",
+     "Pre-seed and bootstrap teams under $500/mo total stack budget — Clay's credit consumption ramps faster than founders expect once Claygent and waterfall enrichment are turned on",
+     "Teams with a fixed, small budget and nobody watching usage — the $50 Flex plan is cheap to start, but credit use ramps faster than founders expect once Claygent and waterfall enrichment are turned on"
+    ],
+    [
+     "worst_fit",
+     "Clay does not replace Smartlead or Outreach, and trying to use it as a sender is a category mismatch",
+     "Clay now has its own email sequencer, but research and enrichment are still the main reason to buy it"
+    ],
+    [
+     "swot_weaknesses",
+     "Limited native sequencing — assumes Smartlead/Outreach downstream.",
+     "Its own email sequencer is newer than those of Smartlead and Outreach, which many teams still use downstream."
+    ],
+    [
+     "swot_opportunities",
+     "Native sequencing build-out would close the loop and remove dependency on third-party senders.",
+     "Building out its own sequencer would reduce dependency on third-party senders."
+    ]
+   ]
+  },
+  "72": {
+   "name": "Apollo",
+   "set": {
+    "view_text": "Apollo gives a small team contact data, email sequences and a dialer for one published price, from $49 per seat a month on annual billing. That is simpler, and often cheaper, than joining up several specialist tools. Unused credits expire at the end of each billing cycle, including any extra ones you buy, so size the plan to what you use.",
+    "view_verdict": "Buy",
+    "view_verdict_note": "For seed to Series A teams that want one tool and one bill. <strong>Skip</strong> if you mainly sell to very large companies or build your own data workflows.",
+    "view_reviewed": "20261223",
+    "last_updated": "20261223",
+    "entry_price": "$49/seat/mo (Basic, annual)"
+   },
+   "append": "",
+   "replace": [
+    [
+     "analyst_take",
+     "<em><strong>Update (Oct 2026):</strong></em>",
+     "<strong>Update (Oct 2026):</strong>"
+    ],
+    [
+     "swot_strengths",
+     "the $49/month Basic plan",
+     "the Basic plan at $49 per seat a month"
+    ]
+   ]
+  },
+  "329": {
+   "name": "Decagon",
+   "set": {
+    "view_text": "Decagon is the main alternative to Sierra for companies that handle a lot of customer support and want their own team to control how the AI behaves. It says most customers pay per conversation, not per resolved case. That is predictable, but it means you should measure how many conversations it really resolves before you commit to volume.",
+    "view_verdict": "Pilot",
+    "view_verdict_note": "For high-volume consumer support with a well-kept help center. Limit it to your three most common request types and agree the target resolution rate first. <strong>Skip</strong> if most requests need account-specific judgement.",
+    "view_reviewed": "20261223",
+    "last_updated": "20261223"
+   },
+   "append": "\r\n\r\n<strong>Update (Dec 2026):</strong> Three launches since our last update. Missions (November 12) lets an agent handle tasks that run over days or weeks. Arcus (December 3) is Decagon's own AI model for customer conversations. An MCP server (December 16) lets teams build agents from the AI tools they already use. Decagon also says most of its customers pay per conversation, not per resolution.",
+   "replace": []
+  },
+  "330": {
+   "name": "Glean",
+   "set": {
+    "view_text": "Glean searches a company's documents, chats and CRM in one place, and that is useful for account research and deal preparation. But it is a company-wide tool that IT usually buys, not a sales tool. Seats are licensed per user, and AI agents use extra credits on top, so ask for an estimate of both.",
+    "view_verdict": "Skip",
+    "view_verdict_note": "As a purchase by the sales team alone. <strong>Pilot</strong> it for account research and deal prep if your company already has it, or if IT is choosing one for 500+ employees.",
+    "view_reviewed": "20261223",
+    "last_updated": "20261223",
+    "entry_price": "Quote only: per-user seats plus credits for AI agents and premium models"
+   },
+   "append": "\r\n\r\n<strong>Update (Dec 2026):</strong> Glean's documentation describes its pricing as per-user seats with a shared pool of credits. Everyday search and chat are included in the seat up to a weekly limit; AI agents and premium models use credits, and you pay extra above the included amount. On August 26 Glean launched Tau, a desktop app that works across local files, applications and code.",
+   "replace": []
+  }
+ }
+}
