@@ -1,6 +1,6 @@
 # Design plan, Q1 2027 (draft, 2026-12-22)
 
-Companion to `ai-gtm-market-map-q1-2027-plan.md`. **Phase 1 went live 2026-12-22.** Decisions A and B: the recommended options (see decisions/2026-12-22-design-plan-q1-2027.md). **Phase 2 items 7–9 went live 2026-12-22**: phones get the list; names are placed by script with no overlaps; category colours were dropped as a key (rings show vendor type). Item 10 belongs in the Q1 report. Phase 3 is not built.
+Companion to `ai-gtm-market-map-q1-2027-plan.md`. **Phase 1 went live 2026-12-22.** Decisions A and B: the recommended options (see decisions/2026-12-22-design-plan-q1-2027.md). **Phase 2 items 7–9 went live 2026-12-22**: phones get the list; names are placed by script with no overlaps; category colours were dropped as a key (rings show vendor type). Item 10 belongs in the Q1 report. **Phase 3 is partly live** (Dec 23 check below).
 
 ## Goal
 A reader on a phone can find a vendor, see our current view of it, and trust what is pending or dated, without scrolling through history.
@@ -52,3 +52,13 @@ A reader on a phone can find a vendor, see our current view of it, and trust wha
 
 ## Not in this plan
 Rebrand, new page templates, theme change, newsletter design.
+
+## Status check, 2026-12-23 (measured on the live site)
+| Item | Status | Measured |
+|---|---|---|
+| 1–6 Phase 1 | Done | 0 low-contrast text on home, tracker and a vendor page; tracker 5,902px on a phone |
+| 7–9 Phase 2 | Done | 0 label overlaps at 1024, 1280, 1568px; phone homepage 7,651px against a target of about 7,000px |
+| 10 Category table | Waiting | belongs in the Q1 report, last week of January 2027 |
+| 11 Current view | Partly done | 12 of 60 profiles. 22 with one update and 26 with none remain. 23 of 60 have no verdict of any kind (target 0) |
+| 11 "Current view in the first screen" | Missed | starts 1,062px down on a phone (screen 800px) and 652px down on desktop |
+| 12 Logos | No decision | all 60 empty |

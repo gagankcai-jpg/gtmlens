@@ -52,3 +52,9 @@ Leads, do not publish: Decagon ~$6B talks; $5B Series E; OpenAI "$11B closed".
 - Extra corrections found while applying: HubSpot CFO handover date (Feb 11, 2027, not Nov 30); lemlist's unsourced ~$15M raised removed; quiz Clay entry $54 -> Flex $50 ($54 was only the actions component of Launch); Typeform $28 annual; Instantly Hypergrowth $107; stale Clay, Instantly, Attio, HubSpot, lemlist and Artisan prices in the seed and pre-seed stacks.
 - Not applied: HubSpot net-new-ARR and Europe pricing-test claims (transcript could not be opened); Default Series A date (single source).
 - Still open: map label collisions; section C improvements; Series A/B/C and Enterprise stacks not re-verified.
+
+## CHECKED 2026-12-23 (live)
+- All 79 edits were applied. 72 read back exactly or as intended blanks; the other 7 were deliberately replaced later (ZoomInfo and lemlist text, dates, seed stack, one deleted Claude line confirmed gone). Both events are live. 159 URLs return 200.
+- Closed since: map label collisions, search, quiz wording, pending badges, phone list, Default Series A date (May 27, 2026, Default's own post), weekly import (ran Dec 21).
+- Still open: homepage "Latest comparisons" sorts by publish date, not update date; 17 titles over 70 characters; Series A, B, C and Enterprise stack text not re-verified; old profiles (actively-ai, dreamdata, netomi, relevance-ai: Jul 4; alta, sable: Jul 23); comparisons 6sense-vs-demandbase and phantombuster-vs-heyreach (Apr 30) and 16 from Aug; Search Console 403 list (needs the owner's login).
+- HubSpot net-new-ARR and Europe pricing-test claims remain unpublished on purpose (source could not be opened).
