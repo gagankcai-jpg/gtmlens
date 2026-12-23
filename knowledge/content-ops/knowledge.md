@@ -498,4 +498,5 @@ Hypothesis #7 (roundup research misses rounds): 1 confirmation (Bland, found 202
 - `get_page_text`/tag-stripped checks cannot see CSS `::before` text: the stack cost badge's "$" and the search type labels are both drawn that way.
 - **Quiz budget (Dec 23, 2026):** results show the budget range and link of the matching stack page, read from `monthly_cost_estimate`; there is no summed total any more. Change a budget on the stack page and the quiz follows. The budget answer is only sent with the email form; nothing is checked against it.
 - **Seed budget** is $180–$570: HubSpot Starter x2–4, Apollo Basic x1–3, Clay Flex to Launch, Smartlead Base to Pro, RB2B free to Starter. The older $1,200 had no working behind it.
-- Known gaps: the quiz picks one tool per category, so Apollo never shows beside Clay; it picks Expandi at Series C while the page lists HeyReach.
+- Known gaps: the quiz picks one tool per category, so Apollo never shows beside Clay.
+- Research claims need backing: the toolkit's "observing 100+ stacks" was removed Dec 23, 2026. Still unconfirmed by the owner: "conversations with 14 GTM operators" in the AI customer agents Q2 2026 map.
