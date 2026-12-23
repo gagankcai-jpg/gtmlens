@@ -492,3 +492,7 @@ Hypothesis #7 (roundup research misses rounds): 1 confirmation (Bland, found 202
 
 - **Claude profile (68) is on hold (Dec 23, 2026).** The drafts are written by Claude, so the owner sets that verdict and decides on a disclosure line. Do not publish a view for it, or edit its claims, without their explicit yes. Draft and flagged claims: content-drafts/vendor-views-batch3.md.
 - Before publishing a view, check that the take's updates start exactly `<strong>Update (Mon YYYY):</strong>`; Apollo's were wrapped in `<em>` and would have stayed in the original analysis.
+
+- **Stacks (rewritten Dec 23, 2026):** a stack never recommends a tool at a size where its profile says skip or wait. When a profile verdict changes, check the four stacks, `stack-rules.json` (quiz) and the toolkit page (207). Stack writes need the full acf (`budget_tier` is required); keep `monthly_cost_estimate` under about 18 characters or it leaves its card.
+- **Quiz data was cached by returning visitors** until Dec 23 because its address had no version. It now carries `?ver=<filemtime>`. After any quiz change, test the live quiz in a browser that has opened it before.
+- `get_page_text`/tag-stripped checks cannot see CSS `::before` text: the stack cost badge's "$" and the search type labels are both drawn that way.

@@ -1,6 +1,6 @@
 # Stack review: Series A, B, C and Enterprise (Dec 23, 2026)
 
-**Status: proposal. Nothing changed on the site.**
+**Status: applied Dec 23, 2026** (stacks, quiz, tool groups, empty rows, overview wording). Correction: the cost badge did not drop its dollar sign; the page draws it with CSS.
 
 Checked: the text and tool list of each page, our 11 profile verdicts on the tools they use, and 14 vendor pricing pages.
 Tool prices at the top of each page come from the profiles and update themselves. The written advice does not.
