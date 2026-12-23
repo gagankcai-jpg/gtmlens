@@ -118,8 +118,8 @@ if ( ! is_wp_error( $all_vendor_cats ) && $all_vendor_cats ) {
 
 // ── Stack tier chips ─────────────────────────────────────────────────────────
 $stack_tiers = [
-	'pre-seed'   => [ 'label' => 'Pre-Seed', 'sub' => 'under $500/mo' ],
-	'seed'       => [ 'label' => 'Seed',     'sub' => '$500–$2k/mo'  ],
+	'pre-seed'   => [ 'label' => 'Pre-Seed', 'sub' => 'under $200/mo' ],
+	'seed'       => [ 'label' => 'Seed',     'sub' => 'under $600/mo'  ],
 	'series-a'   => [ 'label' => 'Series A', 'sub' => '$1k–$2k/mo' ],
 	'enterprise' => [ 'label' => 'Enterprise','sub' => '$10k+/mo'    ],
 ];

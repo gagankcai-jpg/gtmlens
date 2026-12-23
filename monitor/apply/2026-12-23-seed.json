@@ -1,0 +1,54 @@
+{
+ "edits": [
+  [
+   84,
+   "<p><em><strong>Pricing note (Oct 29, 2026):</strong>",
+   "__CUT_TO__</em></p>\n",
+   ""
+  ],
+  [
+   84,
+   "RB2B (free tier) identifies individual visitors to your website and pushes their LinkedIn profiles to Slack",
+   "",
+   "RB2B shows who visited your website. The free plan names companies only; the $79 Starter plan sends the LinkedIn profiles of US visitors to Slack"
+  ],
+  [
+   84,
+   "spending ~$1,200/month, which is well within a seed-stage budget and delivers",
+   "",
+   "spending about $180–$570 a month for 1–3 reps, which is well within a seed-stage budget and delivers"
+  ],
+  [
+   84,
+   "Clay Starter includes a credit allowance for enrichment API calls. At seed-stage volume (200–500 contacts/week), you’ll likely need to purchase additional credits ($50–100/mo). Factor this into your $1,200 estimate.",
+   "",
+   "Start on Flex at $50 a month. Clay says it covers about 2,500 work emails, or about 150 fully enriched contacts. Move to Launch ($167 a month, billed annually) when you regularly run out."
+  ],
+  [
+   84,
+   " ($1,400+/mo) for call intelligence",
+   "",
+   " for call intelligence"
+  ],
+  [
+   84,
+   "RB2B’s free-tier person-level identification is sufficient signal",
+   "",
+   "RB2B is sufficient signal"
+  ],
+  [
+   84,
+   "climbing past $300/mo because volume is outgrowing the Starter tier",
+   "",
+   "climbing past $300/mo because volume is outgrowing the Launch plan"
+  ],
+  [
+   207,
+   "Five slots. ~$1,200/month.",
+   "",
+   "Five slots. About $180–$570/month."
+  ]
+ ],
+ "excerpt84": "The first real GTM stack: Apollo, Clay, Smartlead, HubSpot Starter and RB2B give a seed-stage team of 1–3 reps personalized outbound and early inbound signal for about $180–$570 a month.",
+ "cost84": "$180–$570/mo"
+}

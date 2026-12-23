@@ -40,7 +40,7 @@ function stackQuiz() {
           { value: 'pre-seed', label: 'Pre-Seed / Bootstrap', desc: 'Pre-product or early revenue, tight budget' },
           { value: 'seed', label: 'Seed', desc: 'Proving GTM motion, first hires' },
           { value: 'series-a', label: 'Series A', desc: '$1M–$5M ARR, repeatable outbound motion' },
-          { value: 'series-b', label: 'Series B', desc: '$5M–$15M ARR, AI-SDR layer comes online' },
+          { value: 'series-b', label: 'Series B', desc: '$5M–$15M ARR, widening what works' },
           { value: 'series-c', label: 'Series C', desc: '$15M–$50M ARR, moving up-market' },
           { value: 'enterprise', label: 'Enterprise', desc: 'Late stage / public, enterprise-grade infra' },
         ],
@@ -80,13 +80,13 @@ function stackQuiz() {
       {
         key: 'budget',
         label: 'What is your monthly GTM tool budget?',
-        hint: 'Total spend across the recommended stack will be checked against this ceiling.',
+        hint: 'For your own reference. Your results show the typical range for your stage.',
         options: [
-          { value: '<500', label: 'Under $500/mo', desc: 'Bootstrap / extreme constraint' },
-          { value: '500-2000', label: '$500–$2,000/mo', desc: 'Seed-stage typical' },
-          { value: '2000-6000', label: '$2,000–$6,000/mo', desc: 'Series A range' },
-          { value: '6000-12000', label: '$6,000–$12,000/mo', desc: 'Series B range' },
-          { value: '12000-20000', label: '$12,000–$20,000/mo', desc: 'Series C range' },
+          { value: '<500', label: 'Under $500/mo', desc: 'Pre-seed and seed typical' },
+          { value: '500-2000', label: '$500–$2,000/mo', desc: 'Series A typical' },
+          { value: '2000-6000', label: '$2,000–$6,000/mo', desc: 'Series B typical' },
+          { value: '6000-12000', label: '$6,000–$12,000/mo', desc: 'Upper Series B or lower Series C' },
+          { value: '12000-20000', label: '$12,000–$20,000/mo', desc: 'Upper Series C' },
           { value: '20000+', label: '$20,000+/mo', desc: 'Late stage / enterprise' },
         ],
       },
@@ -135,6 +135,12 @@ function stackQuiz() {
     },
 
     // ── Navigation ────────────────────────────────────────────────────────
+    // Budget range and link for the chosen stage, from the stack pages.
+    get stageInfo() {
+      const stages = (window.stackQuizData && window.stackQuizData.stages) || {};
+      return stages[this.answers.stage] || null;
+    },
+
     get currentQuestion() {
       return this.questions[this.step] || null;
     },

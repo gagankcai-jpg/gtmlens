@@ -544,7 +544,19 @@ function gtmlens_stack_quiz_shortcode(): string {
 		[ 'in_footer' => true, 'strategy' => 'defer' ]
 	);
 
+	// Budgets come from the stack pages, so the quiz and the pages always agree.
+	$stages = [];
+	foreach ( get_posts( [ 'post_type' => 'stack', 'posts_per_page' => -1, 'post_status' => 'publish' ] ) as $s ) {
+		$cost = (string) get_field( 'monthly_cost_estimate', $s->ID );
+		$stages[ (string) get_field( 'budget_tier', $s->ID ) ] = [
+			'title' => get_the_title( $s ),
+			'url'   => get_permalink( $s ),
+			'cost'  => is_numeric( $cost ) ? '$' . number_format( (float) $cost ) . '/mo' : $cost,
+		];
+	}
+
 	wp_localize_script( 'gtmlens-stack-quiz', 'stackQuizData', [
+		'stages'   => $stages,
 		'rulesUrl' => get_stylesheet_directory_uri() . '/assets/data/stack-rules.json?ver=' . filemtime( get_stylesheet_directory() . '/assets/data/stack-rules.json' ),
 	] );
 
@@ -593,12 +605,15 @@ function gtmlens_stack_quiz_shortcode(): string {
 			<div class="gl-quiz__results">
 				<p class="gl-quiz__step-meta"><?php esc_html_e( 'Your recommended stack', 'gtmlens-child' ); ?></p>
 				<h2 class="gl-quiz__h2"><?php esc_html_e( 'Here\'s the stack that matches your inputs', 'gtmlens-child' ); ?></h2>
-				<p class="gl-quiz__results-meta">
-					<?php esc_html_e( 'Total entry-tier cost:', 'gtmlens-child' ); ?>
-					<strong>$<span x-text="totalCost.toLocaleString()"></span>/mo</strong>
-					<span class="gl-quiz__results-meta-sep">·</span>
-					<span x-text="`${stack.length} tools across ${stack.length} categories`"></span>
-				</p>
+				<template x-if="stageInfo">
+					<p class="gl-quiz__results-meta">
+						<?php esc_html_e( 'Typical monthly budget at this stage:', 'gtmlens-child' ); ?>
+						<strong x-text="stageInfo.cost"></strong>
+						<span class="gl-quiz__results-meta-sep">·</span>
+						<a :href="stageInfo.url" x-text="`See the ${stageInfo.title}`"></a>
+					</p>
+				</template>
+				<p class="gl-quiz__hint"><?php esc_html_e( 'The budget is for the team size on that page. The prices below are starting prices, mostly for one seat, so they add up to less.', 'gtmlens-child' ); ?></p>
 
 				<div class="gl-quiz__stack">
 					<template x-for="row in stack" :key="row.vendorSlug">

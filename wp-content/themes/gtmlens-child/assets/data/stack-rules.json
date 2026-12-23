@@ -250,7 +250,7 @@
         "smb",
         "mid-market"
       ],
-      "pricingNote": "Free tier 100 IDs/mo; paid plans from $149/mo",
+      "pricingNote": "Free plan shows companies only (150 a month). Named US visitors from $79/mo",
       "url": "/vendors/rb2b/"
     },
     "warmly": {
@@ -669,13 +669,22 @@
       "category": "linkedin-automation",
       "if": {
         "stage": [
+          "series-a"
+        ]
+      },
+      "pick": null,
+      "_note": "Left out of the Series A stack; add it once more than a few people send LinkedIn messages"
+    },
+    {
+      "category": "linkedin-automation",
+      "if": {
+        "stage": [
           "seed",
-          "series-a",
           "series-b"
         ]
       },
       "pick": "heyreach",
-      "_note": "HeyReach: best price-perf for early teams, multi-account at series-a+"
+      "_note": "HeyReach at seed and Series B for teams that send on LinkedIn"
     },
     {
       "category": "linkedin-automation",
@@ -709,12 +718,11 @@
           "inbound"
         ],
         "stage": [
-          "seed",
-          "series-a"
+          "seed"
         ]
       },
       "pick": "attio",
-      "_note": "Attio's relational data model fits PLG/inbound motions"
+      "_note": "Attio's relational data model fits PLG/inbound motions at seed"
     },
     {
       "category": "crm",
@@ -812,8 +820,8 @@
           "series-a"
         ]
       },
-      "pick": "warmly",
-      "_note": "Warmly for inbound/PLG at series-a. NOT seed: $833/mo floor consumes a seed budget, and standalone availability is uncertain post-HubSpot."
+      "pick": "rb2b",
+      "_note": "RB2B at Series A, matching the Series A stack page"
     },
     {
       "category": "intent-signal",
@@ -938,7 +946,6 @@
           "plg"
         ],
         "stage": [
-          "series-a",
           "series-b"
         ]
       },
@@ -950,14 +957,10 @@
       "if": {
         "stage": [
           "series-a"
-        ],
-        "team": [
-          "4-10",
-          "10+"
         ]
       },
-      "pick": "spotlight-ai",
-      "_note": "Spotlight.ai entry tier viable at Series A for sales coaching"
+      "pick": null,
+      "_note": "HubSpot Professional records calls; no separate call tool at Series A"
     },
     {
       "category": "revenue-intelligence",
@@ -1009,14 +1012,23 @@
       "category": "lead-capture",
       "if": {
         "stage": [
-          "series-a",
+          "series-a"
+        ]
+      },
+      "pick": null,
+      "_note": "HubSpot forms cover this at Series A"
+    },
+    {
+      "category": "lead-capture",
+      "if": {
+        "stage": [
           "series-b",
           "series-c",
           "enterprise"
         ]
       },
       "pick": "typeform",
-      "_note": "Typeform's branding + integrations scale with marketing org"
+      "_note": "Typeform's branding and integrations scale with a marketing team"
     }
   ],
   "tierBudgets": {
