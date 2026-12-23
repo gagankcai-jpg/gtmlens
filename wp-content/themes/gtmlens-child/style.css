@@ -4146,7 +4146,8 @@ a.gl-spark-col:hover .gl-spark-amt { color: #1d4ed8; }
 .gl-changed__body p:last-child { margin-bottom: 0; }
 .gl-take-date { margin: 0 0 .8rem; }
 @media (max-width: 600px) {
-  .gl-view { padding: 1.1rem; }
-  .gl-view__verdict { flex-direction: column; gap: .6rem; }
+  .gl-view { display: flex; flex-direction: column; padding: 1.1rem; }
+  .gl-view__verdict { flex-direction: column; gap: .6rem; margin: 0 0 1rem; }
+  .gl-view__text { order: 1; margin: 0; }
   .gl-changed li { grid-template-columns: 1fr; gap: .2rem; }
 }
