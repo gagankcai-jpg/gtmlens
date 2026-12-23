@@ -1,0 +1,46 @@
+{
+ "edits": [
+  [
+   "vendor",
+   88,
+   "entry_price",
+   null,
+   "$25/user/mo (Starter Suite); $195/user/mo (Core); $395/user/mo (Advanced); $550/user/mo (Max) — US list prices, billed annually"
+  ],
+  [
+   "vendor",
+   88,
+   "swot_weaknesses",
+   "Pricing at the Enterprise and Unlimited tiers ($165–$330/user/mo) is 3–4x HubSpot's comparable tier",
+   "Pricing for the Core and Advanced editions ($195 and $395 per user a month) is about 2 to 2.6 times HubSpot's Sales Hub Professional and Enterprise ($100 and $150)"
+  ],
+  [
+   "vendor",
+   88,
+   "last_updated",
+   null,
+   "20261223"
+  ],
+  [
+   "vendor",
+   101,
+   "entry_price",
+   null,
+   "$199/mo (Lite); $6,000/yr (Basic); $20,000/yr (Growth); $36,000+/yr (Enterprise) — published pricing"
+  ],
+  [
+   "vendor",
+   101,
+   "last_updated",
+   null,
+   "20261223"
+  ],
+  [
+   "stack",
+   235,
+   "content",
+   "at $19/user.",
+   "at $30 per user a month (Pro)."
+  ]
+ ]
+}

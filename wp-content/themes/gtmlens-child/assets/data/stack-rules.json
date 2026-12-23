@@ -1,4 +1,4 @@
-// Pricing as of August 2026 (Claude, Clay and ZoomInfo notes updated December 2026) — verify before publishing
+// Pricing as of August 2026 (Claude, Clay, ZoomInfo and Salesforce notes updated December 2026) — verify before publishing
 {
   "vendors": {
     "clay": {
@@ -223,7 +223,7 @@
     "salesforce": {
       "name": "Salesforce",
       "category": "crm",
-      "entryPrice": 175,
+      "entryPrice": 195,
       "tier": "Enterprise",
       "fitTags": [
         "series-c",
@@ -232,7 +232,7 @@
         "10+"
       ],
       "url": "/vendors/salesforce/",
-      "pricingNote": "Sales Cloud Enterprise $175/user/mo annual (Aug 2025 list increase)"
+      "pricingNote": "Core edition, $195/user/mo billed annually (US list price, Dec 2026)"
     },
     "rb2b": {
       "name": "RB2B",
