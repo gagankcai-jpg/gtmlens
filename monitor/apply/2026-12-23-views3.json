@@ -24,7 +24,7 @@
     [
      "swot_weaknesses",
      "Limited native sequencing — assumes Smartlead/Outreach downstream.",
-     "Its own email sequencer is newer than those of Smartlead and Outreach, which many teams still use downstream."
+     "Its own email sequencer is a recent addition, and we have not compared it with Smartlead or Outreach."
     ],
     [
      "swot_opportunities",
