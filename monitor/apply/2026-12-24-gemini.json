@@ -49,7 +49,7 @@
     "The model names, benchmark figures, context-window and cost claims below date from May 2026. Several no longer hold; see the December 2026 update at the end."
    ]
   ],
-  "append": "\n\nUpdate (Dec 2026): Gemini 3.5 Flash, described above as the default, is no longer offered; requests go to 3.6 Flash. The current main models (Carbon, Neon and Helium) each handle up to 1M tokens. On price, Gemini is no longer the cheapest choice at either end: Carbon lists at $4/$20 per million tokens after doubling on December 1, and Flash-Lite at $0.30/$2.50 is above the smallest GPT and Claude models. On December 16 Google released Gemini Live 1, a real-time voice model covering more than 70 languages, at $3 per million audio tokens in and $12 out. Google's Vertex AI page now leads to the Gemini platform."
+  "append": "\n\nUpdate (Dec 2026): Gemini 3.5 Flash, described above as the default, is no longer offered; requests go to 3.6 Flash. The current main models (Carbon, Neon and Helium) each handle up to 1M tokens. Its low-cost model, Flash-Lite, lists at $0.30/$2.50 per million tokens; the smallest GPT and Claude models list at $0.10/$0.50. List price does not show which model does a given job better. On December 16 Google released Gemini Live 1, a real-time voice model covering more than 70 languages, at $3 per million audio tokens in and $12 out. Google's Vertex AI page now leads to the Gemini platform."
  },
  "post470": [
   [
