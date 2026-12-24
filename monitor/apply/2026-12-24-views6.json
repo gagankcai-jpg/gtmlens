@@ -1,0 +1,159 @@
+{
+ "vendors": {
+  "477": {
+   "name": "Aligned",
+   "set": {
+    "view_text": "Aligned gives each deal one shared page where the buyer finds documents, next steps and contacts. That helps most when several people have to agree on a purchase. It only works if reps and buyers keep using it, and the win-rate gains it quotes come from its own customers, so try it on real deals first.",
+    "view_verdict": "Pilot",
+    "view_verdict_note": "For teams selling larger deals with several decision-makers. Start on the free plan with five open deals and see whether buyers come back to the page. <strong>Skip</strong> if most deals close with one person in a call or two.",
+    "view_reviewed": "20261224",
+    "last_updated": "20261224"
+   },
+   "append": "",
+   "replace": []
+  },
+  "344": {
+   "name": "Sybill",
+   "set": {
+    "view_text": "Sybill records sales calls, writes the summary and sends it to your CRM, at published prices far below what Gong is reported to cost. Pro is $30 per user a month. Automatic filling of CRM fields needs the Business plan at $90, so check which one you need before you compare it with a rival.",
+    "view_verdict": "Buy",
+    "view_verdict_note": "For teams of about 10–50 account executives who sell mainly on video calls. <strong>Skip</strong> if you already use Gong, sell mostly by phone, or need live help during calls.",
+    "view_reviewed": "20261224",
+    "last_updated": "20261224"
+   },
+   "append": "\r\n\r\n<strong>Update (Dec 2026):</strong> Check the plan before you buy. Pro ($30 per user a month) sends meeting summaries to your CRM. Filling in CRM fields automatically needs Business ($90).",
+   "replace": [
+    [
+     "best_fit",
+     "10-200 AE teams",
+     "Teams of about 10–50 account executives"
+    ]
+   ]
+  },
+  "343": {
+   "name": "Bardeen",
+   "set": {
+    "view_text": "Bardeen now presents itself mainly as a web scraper, which collects lists of leads from websites, with plans from $10 a month. That is a cheap way for one person to save time. It is a narrower product than the sales automation tool we first reviewed, and its last funding news was in August 2024.",
+    "view_verdict": "Skip",
+    "view_verdict_note": "As a tool your team depends on; use n8n or Zapier instead. For one person who needs lists from websites, the $10 plan is a low-risk choice.",
+    "view_reviewed": "20261224",
+    "last_updated": "20261224"
+   },
+   "append": "\r\n\r\n<strong>Update (Dec 2026):</strong> Bardeen now presents itself mainly as a web scraper with enrichment and web search. Plans are Basic at $10 and Premium at $50 a month, and unused credits expire each billing period.",
+   "replace": [
+    [
+     "analyst_take",
+     "give individual operators a $99/mo seat and let them build",
+     "give individual operators their own seat and let them build"
+    ]
+   ]
+  },
+  "340": {
+   "name": "Crescendo",
+   "set": {
+    "view_text": "Crescendo runs customer support with AI agents and its own support staff, so one company is responsible for the whole job. That suits a business replacing an outsourcer, and it avoids the risk of AI that cannot finish the task. Its pricing page no longer shows how it charges, so ask whether paying per resolved case is still on offer.",
+    "view_verdict": "Pilot",
+    "view_verdict_note": "For companies spending roughly $2M or more a year on support staff or an outsourcer. Start with one product line and agree how a resolved case is counted. <strong>Skip</strong> if you want software only, or your volume is low.",
+    "view_reviewed": "20261224",
+    "last_updated": "20261224",
+    "entry_price": "Quote only"
+   },
+   "append": "\r\n\r\n<strong>Update (Dec 2026):</strong> Crescendo's pricing page no longer shows how it charges, so we cannot confirm that it still bills per resolved case. On June 23, 2026 it announced a partnership with Alorica, the outsourcing company its CEO used to run, to bring its AI to Alorica's voice and chat work.",
+   "replace": []
+  },
+  "339": {
+   "name": "Bland",
+   "set": {
+    "view_text": "Bland builds AI agents that make and answer phone calls, with published prices from $0.14 a minute and no platform fee to start. It is strongest where callers expect the call, such as bookings, reminders and account questions. Cold calling is different: US rules restrict automated voices, and the legal risk is yours, not Bland's.",
+    "view_verdict": "Pilot",
+    "view_verdict_note": "For companies with high call volume and engineers to set it up, starting with incoming calls. <strong>Skip</strong> for cold calling unless your lawyers have approved it.",
+    "view_reviewed": "20261224",
+    "last_updated": "20261224",
+    "entry_price": "$0.14/min (Start, no platform fee); $299/mo + $0.12/min (Build); Enterprise custom"
+   },
+   "append": "\r\n\r\n<strong>Update (Dec 2026):</strong> The Scale plan ($499 a month) is no longer on the pricing page. The plans are now Start, Build and Enterprise. Phone charges are billed separately.",
+   "replace": []
+  },
+  "335": {
+   "name": "Aurasell",
+   "set": {
+    "view_text": "Aurasell puts CRM, prospecting and call tools in one product, and it can run on its own or on top of Salesforce or HubSpot. It now publishes a startup price of $15,000 a year with no charge per user. It is young, its customer and revenue figures come from the company, and a CRM is hard to undo, so there is little to gain from being early.",
+    "view_verdict": "Wait",
+    "view_verdict_note": "Until you can speak to customers who have used it for a year. If you want to try it sooner, run it on top of your current CRM instead of replacing it. <strong>Skip</strong> if you depend on heavily customized Salesforce.",
+    "view_reviewed": "20261224",
+    "last_updated": "20261224"
+   },
+   "append": "\r\n\r\n<strong>Update (Dec 2026):</strong> Aurasell now publishes a startup price: $15,000 a year with 3 million AI credits and no charge per user. Larger plans are by quote.",
+   "replace": [
+    [
+     "analyst_take",
+     "seed stage, undisclosed founders, no customers public",
+     "seed stage, with little evidence yet from customers"
+    ],
+    [
+     "analyst_take",
+     "Track the founder reveal and first 5 customer logos as the trigger to look closer.",
+     "Track the first customers willing to speak about results as the trigger to look closer."
+    ],
+    [
+     "analyst_take",
+     "pricing is still unpublished, so this remains largely",
+     "so this remains largely"
+    ],
+    [
+     "swot_weaknesses",
+     "No published pricing.",
+     "Only the startup price is published."
+    ]
+   ]
+  },
+  "334": {
+   "name": "Monaco",
+   "set": {
+    "view_text": "Monaco replaces the CRM and most of the sales tools around it, and its agents find leads, write to them and update records. You pay $10,000 upfront for credits, which Monaco says lasts most customers about three months, then monthly for what you use. With no long contract, the money at risk is limited, but moving your CRM is still real work.",
+    "view_verdict": "Pilot",
+    "view_verdict_note": "For startups that have not settled on a CRM and sell mainly through outbound. <strong>Wait</strong> if you already run Salesforce or HubSpot well. <strong>Skip</strong> if most customers come to you.",
+    "view_reviewed": "20261224",
+    "last_updated": "20261224",
+    "best_fit": "<ul><li>Startups that have not settled on a CRM</li><li>Teams that sell mainly through outbound</li></ul>",
+    "worst_fit": "<ul><li>Companies running Salesforce or HubSpot well</li><li>Companies whose customers mostly come to them</li></ul>"
+   },
+   "append": "\r\n\r\n<strong>Update (Dec 2026):</strong> On September 4, 2026 Monaco bought Overlayy, a sales assistant startup in Bengaluru; terms were not disclosed. Monaco now publishes its pricing: $10,000 upfront for one million credits, which it says lasts most customers about three months, then monthly usage with no seat or platform fee.",
+   "replace": [
+    [
+     "analyst_take",
+     "(Benchmark-led, May 2026), undisclosed founders, no public ARR",
+     "(Benchmark-led, May 2026), no public ARR"
+    ],
+    [
+     "analyst_take",
+     "By Q4 2026 the picture will be clearer; until then, prioritize 11x or Artisan for production AI SDR work.",
+     "The picture should become clearer as customers go public."
+    ],
+    [
+     "analyst_take",
+     "Watch for: founder reveal, customer case studies,",
+     "Watch for: customer case studies,"
+    ]
+   ]
+  }
+ },
+ "event": {
+  "title": "Overlayy — ma — 2026-09-04",
+  "acf": {
+   "company_name": "Overlayy",
+   "category": 83,
+   "event_type": "ma",
+   "stage": "Acquired",
+   "amount_usd_m": null,
+   "valuation_usd_m": null,
+   "event_date": "20260904",
+   "source_url": "https://overlayy.com/acquisition-pr",
+   "analyst_note": "Monaco acquired Overlayy, a Bengaluru startup that builds an AI assistant for sales reps; terms undisclosed. The team joins Monaco. Per the companies' release of Sept 4, 2026."
+  }
+ },
+ "stack235": [
+  "updates <a href=\"https://gtmlens.com/vendors/hubspot/\">HubSpot</a> after each call.",
+  "sends them to <a href=\"https://gtmlens.com/vendors/hubspot/\">HubSpot</a>. Filling in CRM fields automatically needs its $90 plan."
+ ]
+}
