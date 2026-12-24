@@ -1,0 +1,72 @@
+{
+ "comparisons": {
+  "467": {
+   "content": [
+    [
+     "<td>Platform/usage-based; you operate the agent</td>",
+     "<td>Per conversation (most customers) or per resolution, by quote; you operate the agent</td>"
+    ],
+    [
+     "<td>Outcome-based — from ~$1.25/resolution; Total Outcomes Guarantee</td>",
+     "<td>Per resolution: $1.25 plus a fixed monthly fee (company blog, April 2026; its pricing page gives no figures); Total Outcome Guarantee</td>"
+    ],
+    [
+     "High-volume, clean-knowledge deflection at near-zero marginal cost",
+     "High-volume, clean-knowledge support that you run yourself"
+    ],
+    [
+     "and to honor the Total Outcomes Guarantee",
+     "and to honor the Total Outcome Guarantee"
+    ],
+    [
+     "For that buyer, paying per resolution feels like renting forever; they’d rather capitalize the platform and push marginal cost to zero.",
+     "Decagon still charges for use, and says most customers pay per conversation, not per resolution. What this buyer gets is control and a predictable bill, not a free one."
+    ],
+    [
+     "and the will to run an autonomous agent and capture near-zero marginal cost; it’s priced",
+     "and the will to run an autonomous agent; it’s priced"
+    ],
+    [
+     "Crescendo is the honest answer, and the cheaper entry point.",
+     "Crescendo is the honest answer."
+    ],
+    [
+     "in June 2026 Salesforce agreed to buy Fin (formerly Intercom) for $3.6B",
+     "Salesforce completed its $3.6B purchase of Fin (formerly Intercom) in September 2026"
+    ]
+   ],
+   "acf": [
+    [
+     "verdict",
+     "Decagon is the bet that autonomous AI resolution scales to near-zero marginal cost;",
+     "Decagon is the bet that software you run yourself can resolve most support;"
+    ],
+    [
+     "decision_rule_a",
+     "You want to drive marginal cost per ticket toward zero, not toward a per-resolution fee.",
+     "You want a predictable bill per conversation and will track the resolution rate yourself."
+    ]
+   ]
+  },
+  "364": {
+   "content": [
+    [
+     "<td>Outcome-based (quality + cost guarantees); BPO-replacement contracts</td>",
+     "<td>Per resolution: $1.25 plus a fixed monthly fee (company blog, April 2026; its pricing page gives no figures); outcome guarantee</td>"
+    ],
+    [
+     "now backed by its $3.6B acquisition of Fin, formerly Intercom, agreed in June 2026",
+     "now backed by its $3.6B acquisition of Fin, formerly Intercom, completed in September 2026"
+    ]
+   ],
+   "acf": []
+  }
+ },
+ "vendor340": {
+  "entry_price": "$1.25 per resolution plus a fixed monthly fee (company blog, Apr 2026); final price by quote",
+  "analyst_take": [
+   "Crescendo's pricing page no longer shows how it charges, so we cannot confirm that it still bills per resolved case.",
+   "Crescendo still sells outcome-based pricing: its blog gave $1.25 per resolution plus a fixed monthly fee in April 2026. Its pricing page shows no figures, so confirm both by quote."
+  ]
+ }
+}
