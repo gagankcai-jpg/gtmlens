@@ -1,6 +1,6 @@
 # Gemini review: home page and every page that mentions it (Dec 24, 2026)
 
-**Status: proposal. Nothing changed on the site.** Google's changelog, pricing, models and deprecations pages were read on Dec 24. The newest entry is Dec 18 (Gemini Helium).
+**Status: profile facts, Gemini Live 1 and the Spark correction applied and checked Dec 24, 2026. Jan 1 price change still to do. Claude comparison lines on hold.** Google's changelog, pricing, models and deprecations pages were read on Dec 24. The newest entry is Dec 18 (Gemini Helium).
 
 Note: this review was done by Claude, whose maker competes with Google. Every item below is a checkable fact with a source.
 
