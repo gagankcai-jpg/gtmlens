@@ -51,7 +51,7 @@
   "340": {
    "name": "Crescendo",
    "set": {
-    "view_text": "Crescendo runs customer support with AI agents and its own support staff, so one company is responsible for the whole job. That suits a business replacing an outsourcer, and it avoids the risk of AI that cannot finish the task. Its pricing page no longer shows how it charges, so ask whether paying per resolved case is still on offer.",
+    "view_text": "Crescendo runs customer support with AI agents and its own support staff, so one company is responsible for the whole job. That suits a business replacing an outsourcer, and it avoids the risk of AI that cannot finish the task. It charges per resolved case plus a monthly fee, but its pricing page gives no figures, so get both in writing.",
     "view_verdict": "Pilot",
     "view_verdict_note": "For companies spending roughly $2M or more a year on support staff or an outsourcer. Start with one product line and agree how a resolved case is counted. <strong>Skip</strong> if you want software only, or your volume is low.",
     "view_reviewed": "20261224",
