@@ -1,6 +1,6 @@
 # Vendor views, batch 6 draft: Aligned, Sybill, Bardeen, Crescendo, Bland, Aurasell, Monaco
 
-**Status: approved by Gagan as drafted, Dec 24, 2026. Published the same day with the profile fixes.
+**Status: approved by Gagan as drafted, Dec 24, 2026. NOT YET PUBLISHED: WordPress was logged out. Payload ready in monitor/apply/2026-12-24-views6.json.
 
 Same format as earlier batches. Only "Our view", "Verdict" and "Last reviewed" would be published. These are desk judgements: no product was tested and no customer was interviewed. Each company's own site was read on Dec 24.
 
