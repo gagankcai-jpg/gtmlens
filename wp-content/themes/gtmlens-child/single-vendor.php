@@ -141,7 +141,7 @@ while ( have_posts() ) :
 	$gl_stage  = (string) get_field( 'funding_stage' );
 	$gl_fnd    = (string) get_field( 'founded' );
 	$gl_hq     = (string) get_field( 'hq' );
-	$gl_fmt    = function( $m ) { if ( $m >= 1000 ) return '$' . number_format( $m / 1000, 1 ) . 'B'; if ( $m > 0 ) return '$' . number_format( $m, fmod( $m, 1 ) > 0.049 ? 1 : 0 ) . 'M'; return ''; };
+	$gl_fmt    = function( $m ) { if ( $m >= 1000000 ) return '$' . number_format( $m / 1000000, 2 ) . 'T'; if ( $m >= 1000 ) return '$' . number_format( $m / 1000, 1 ) . 'B'; if ( $m > 0 ) return '$' . number_format( $m, fmod( $m, 1 ) > 0.049 ? 1 : 0 ) . 'M'; return ''; };
 	$gl_has    = ( $gl_tr_m || $gl_val_m || $gl_lr_m || $gl_stage || $gl_fnd || $gl_hq );
 	if ( $gl_has ) : ?>
 	<div class="gl-vendor-stats">

@@ -99,6 +99,7 @@ foreach ( $buckets as $q => $list ) {
 if ( ! function_exists( 'gtmlens_fmt_usd_m' ) ) {
 	function gtmlens_fmt_usd_m( int $m ): string {
 		if ( $m <= 0 )    return '—';
+		if ( $m >= 1000000 ) return '$' . number_format( $m / 1000000, 2 ) . 'T';
 		if ( $m >= 1000 ) return '$' . number_format( $m / 1000, 1 ) . 'B';
 		return '$' . number_format( $m ) . 'M';
 	}
@@ -264,7 +265,7 @@ if ( $gl_pace_pct !== null ) :
 	$gl_delta_rounds = $gl_rounds_60_30 > 0 ? round( ( $gl_rounds_30 - $gl_rounds_60_30 ) / max( 1, $gl_rounds_60_30 ) * 100 ) : null;
 	$gl_delta_cap = $gl_cap_60_30 > 0 ? round( ( $gl_cap_30 - $gl_cap_60_30 ) / max( 1, $gl_cap_60_30 ) * 100 ) : null;
 	$gl_delta_cap_gtm = $gl_cap_60_30_gtm > 0 ? round( ( $gl_cap_30_gtm - $gl_cap_60_30_gtm ) / max( 1, $gl_cap_60_30_gtm ) * 100 ) : null;
-	$gl_fmt_m = function( $m ) { if ( $m >= 1000 ) return '$' . number_format( $m / 1000, 1 ) . 'B'; return '$' . number_format( $m ) . 'M'; };
+	$gl_fmt_m = function( $m ) { if ( $m >= 1000000 ) return '$' . number_format( $m / 1000000, 2 ) . 'T'; if ( $m >= 1000 ) return '$' . number_format( $m / 1000, 1 ) . 'B'; return '$' . number_format( $m ) . 'M'; };
 	$gl_delta_chip = function( $d, $cur = 0 ) {
 		if ( $d === null ) {
 			if ( $cur > 0 ) return '<span class="gl-delta gl-delta--new">new</span>';
@@ -503,6 +504,7 @@ function gtmlensFundingV2() {
 		},
 		fmtUsd(m) {
 			if (!m || m <= 0) return '—';
+			if (m >= 1000000) return '$' + (m/1000000).toFixed(2) + 'T';
 			if (m >= 1000) return '$' + (m/1000).toFixed(1) + 'B';
 			return '$' + Number(m).toLocaleString() + 'M';
 		},

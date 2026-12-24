@@ -1913,6 +1913,7 @@ function gtmlens_get_funding_events( array $args = [] ): array {
  */
 function gtmlens_fmt_usd_m_php( int $m ): string {
 	if ( $m <= 0 )    return '—';
+	if ( $m >= 1000000 ) return '$' . number_format( $m / 1000000, 2 ) . 'T';
 	if ( $m >= 1000 ) return '$' . number_format( $m / 1000, 1 ) . 'B';
 	return '$' . number_format( $m ) . 'M';
 }

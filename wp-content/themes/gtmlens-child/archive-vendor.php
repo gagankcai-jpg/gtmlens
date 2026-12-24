@@ -67,6 +67,7 @@ if ( ! function_exists( 'gtmlens_p21_compare_pairs' ) ) {
 }
 
 function gtmlens_p21_fmt_m( $m ) {
+	if ( $m >= 1000000 ) { return '$' . number_format( $m / 1000000, 2 ) . 'T'; }
 	if ( $m >= 1000 ) { return '$' . number_format( $m / 1000, 1 ) . 'B'; }
 	if ( $m > 0 ) { return '$' . number_format( $m ) . 'M'; }
 	return '<span class="gl-empty">&mdash;</span>';
