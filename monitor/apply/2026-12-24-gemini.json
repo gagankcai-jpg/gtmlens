@@ -1,0 +1,64 @@
+{
+ "vendor360": {
+  "set": {
+   "vendor_url": "https://deepmind.google/models/gemini/",
+   "total_raised": "Public — Alphabet market cap about $3.5T",
+   "last_valuation": "Alphabet public market cap ~$3.5T (Dec 23, 2026)",
+   "last_valuation_usd_m": 3500000,
+   "last_updated": "20261224"
+  },
+  "replace": [
+   [
+    "entry_price",
+    "Vertex AI: usage-based.",
+    "Google Cloud (Gemini platform, formerly Vertex AI): usage-based."
+   ],
+   [
+    "best_fit",
+    "Cost-sensitive workloads where GPT-5 / Claude pricing doesn't pencil",
+    "High-volume work on Google Cloud — Gemini 3.5 Flash-Lite lists at $0.30/$2.50 per million tokens, though the smallest GPT and Claude models list lower"
+   ],
+   [
+    "best_fit",
+    "Use cases requiring very long context (Gemini 3.5's 2M+ token window is best-in-class)",
+    "Long documents — Carbon, Neon and Helium each handle up to 1M tokens"
+   ],
+   [
+    "swot_strengths",
+    "Gemini 3.5 model quality is competitive with GPT-5 and Claude on most benchmarks; gap closed materially in 2025.",
+    "A broad current range: Carbon, Neon and Helium for text, and Gemini Live 1 for voice. We have not checked their benchmark results."
+   ],
+   [
+    "swot_opportunities",
+    "Workspace bundling at scale — Gemini-as-default for 3B+ Gmail users is structural distribution.",
+    "Workspace bundling at scale — Gemini as the default assistant across Gmail and Workspace is structural distribution."
+   ],
+   [
+    "swot_opportunities",
+    "Vertical-AI products (Med-PaLM, financial services Gemini variants)",
+    "Vertical-AI products for healthcare and financial services"
+   ],
+   [
+    "swot_opportunities",
+    "Agentspace + native enterprise agent capabilities competing directly with Sierra and ChatGPT Operator on bundling rather than quality.",
+    "Gemini for business (which replaced Agentspace) competing with agent vendors such as Sierra on bundling rather than quality."
+   ],
+   [
+    "analyst_take",
+    "The model names, benchmark figures and context-window claims below date from May 2026 and have not been re-verified against the new lineup.",
+    "The model names, benchmark figures, context-window and cost claims below date from May 2026. Several no longer hold; see the December 2026 update at the end."
+   ]
+  ],
+  "append": "\n\nUpdate (Dec 2026): Gemini 3.5 Flash, described above as the default, is no longer offered; requests go to 3.6 Flash. The current main models (Carbon, Neon and Helium) each handle up to 1M tokens. On price, Gemini is no longer the cheapest choice at either end: Carbon lists at $4/$20 per million tokens after doubling on December 1, and Flash-Lite at $0.30/$2.50 is above the smallest GPT and Claude models. On December 16 Google released Gemini Live 1, a real-time voice model covering more than 70 languages, at $3 per million audio tokens in and $12 out. Google's Vertex AI page now leads to the Gemini platform."
+ },
+ "post470": [
+  [
+   "Spark is the lightweight, embeddable tier aimed squarely at the high-volume, low-margin tasks — classification, routing, first-draft personalization — that make up most of a GTM agent’s actual token spend.",
+   "Spark is an always-on personal AI agent in the Gemini app that works across Gmail and Workspace. <em>(Corrected Dec 24, 2026: we had described Spark as a small, low-cost model.)</em>"
+  ],
+  [
+   "With Opus 4.8, GPT-5.5 Instant, and Gemini Spark all shipping",
+   "With Opus 4.8, GPT-5.5 Instant, and Gemini 3.5 all shipping"
+  ]
+ ]
+}
