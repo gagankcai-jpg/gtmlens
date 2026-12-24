@@ -1,6 +1,6 @@
 # Vendor views, batch 5 draft: Netomi, Relevance AI, Dreamdata, Actively AI, Alta, Sable
 
-**Status: draft for Gagan's edits, Dec 24, 2026. Nothing here is on the site.**
+**Status: approved by Gagan as drafted, Dec 24, 2026. Published the same day with the link and profile fixes.
 
 Same format as earlier batches. Only "Our view", "Verdict" and "Last reviewed" would be published. These are desk judgements: no product was tested and no customer was interviewed. Each company's own site was read on Dec 24.
 

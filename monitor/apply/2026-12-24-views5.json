@@ -1,0 +1,159 @@
+{
+ "vendors": {
+  "494": {
+   "name": "Netomi",
+   "set": {
+    "view_text": "Netomi runs customer support for large companies such as Delta, MetLife and the NBA, and Accenture led its $110M round in April 2026. Its website now says new engagements are by referral, and it publishes no prices and few product details. That suits companies that already work with Accenture and leaves everyone else with little to compare.",
+    "view_verdict": "Wait",
+    "view_verdict_note": "Unless Accenture or an existing customer can introduce you. If you need to choose now, Sierra and Decagon are easier to evaluate. <strong>Skip</strong> if you are small or mid-size.",
+    "view_reviewed": "20261224",
+    "last_updated": "20261224",
+    "best_fit": "<ul><li>Large companies in regulated, high-volume industries such as airlines, insurance and financial services</li><li>Companies already working with Accenture on customer service</li></ul>",
+    "worst_fit": "<ul><li>Small and mid-size companies</li><li>Buyers who want to compare prices and features before talking to anyone</li></ul>"
+   },
+   "append": "\r\n\r\n<strong>Update (Dec 2026):</strong> Netomi's website now says new engagements are by referral, and it no longer describes the product in detail. We asked in July whether the Accenture alliance would produce named joint customers by the fourth quarter of 2026. We found none announced.",
+   "replace": []
+  },
+  "342": {
+   "name": "Relevance AI",
+   "set": {
+    "view_text": "Relevance AI lets people who do not code build AI agents for tasks such as research, outreach and lead handling. Paid plans start at $19 a month on annual billing, and the free plan has been retired. You pay for each action as well as for the AI model behind it, and failed actions count too, so test with real workloads before you commit.",
+    "view_verdict": "Pilot",
+    "view_verdict_note": "For teams with someone in operations who will build and look after the agents. <strong>Skip</strong> if you want a finished AI sales rep, or nobody has time to maintain one.",
+    "view_reviewed": "20261224",
+    "last_updated": "20261224",
+    "entry_price": "$19/mo (Pro, annual); $234/mo (Team, annual); Enterprise custom"
+   },
+   "append": "\r\n\r\n<strong>Update (Dec 2026):</strong> The free plan has been retired. Pro starts at $19 a month and Team at $234 a month on annual billing, with 2,500 and 7,000 actions a month. Its main pricing page now shows only the Enterprise plan. In November Relevance AI began calling its product \"AI factories\", meaning groups of agents built around one process.",
+   "replace": []
+  },
+  "336": {
+   "name": "Dreamdata",
+   "set": {
+    "view_text": "Dreamdata shows which marketing activity leads to B2B sales, across long buying journeys with many people involved. The free plan has five seats and two months of history, which is enough to see whether it recognizes your accounts. Paid plans are by quote, so use the free plan to decide what you need before you talk to sales.",
+    "view_verdict": "Pilot",
+    "view_verdict_note": "For B2B marketing teams with several paid channels and long sales cycles, starting on the free plan. <strong>Skip</strong> if you sell mainly through self-serve sign-ups, or one channel brings most of your customers.",
+    "view_reviewed": "20261224",
+    "last_updated": "20261224"
+   },
+   "append": "\r\n\r\n<strong>Update (Dec 2026):</strong> On September 22, 2026 Dreamdata launched Dreamdata AI: an analytics agent, an MCP server that connects its data to other AI tools, and a data warehouse offering. The free plan now covers five seats and two months of history.",
+   "replace": []
+  },
+  "333": {
+   "name": "Actively AI",
+   "set": {
+    "view_text": "Actively AI gives each account its own AI agent, which studies your CRM and tells reps what to do next. It supports the sales team instead of replacing it, which we think is the more sensible use of AI in sales. Prices are not public and its results are self-reported, so agree on one number to improve before you start.",
+    "view_verdict": "Pilot",
+    "view_verdict_note": "For sales teams working hundreds of named accounts with clean CRM data. <strong>Skip</strong> if you mainly need more outbound volume, or you cannot yet say who your best customers are.",
+    "view_reviewed": "20261224",
+    "last_updated": "20261224",
+    "vendor_url": "https://www.actively.ai",
+    "pricing_page_url": ""
+   },
+   "append": "\r\n\r\n<strong>Update (Dec 2026):</strong> Actively AI became available inside ChatGPT on November 19, 2026, as a launch partner for ChatGPT for Sales. It has also named Zillow Rentals and SentinelOne as customers (company-stated). The company now uses the address actively.ai.",
+   "replace": []
+  },
+  "561": {
+   "name": "Alta",
+   "set": {
+    "view_text": "Alta runs outbound, inbound and calling agents that share one memory and work on top of the CRM you already have. Plans start at $1,400 a month, a cost you can test for a few months. Its growth figures and customer names come from the company, and it is young, so do not move every process into it at once.",
+    "view_verdict": "Pilot",
+    "view_verdict_note": "For teams with no GTM engineer that would rather buy one system than connect several. Start with one job, such as answering inbound leads, and keep an exit clause. <strong>Skip</strong> if you already have a working Clay setup and someone to run it.",
+    "view_reviewed": "20261224",
+    "last_updated": "20261224",
+    "entry_price": "$1,400/mo (starting price, per its pricing page)",
+    "pricing_page_url": "https://www.altahq.com/plans",
+    "total_raised": "$32M disclosed ($7M seed, $25M Series A)",
+    "total_raised_usd_m": 32,
+    "best_fit": "<ul><li>Teams with no GTM engineer that want one connected system</li><li>Companies that want to start with one job, such as answering inbound leads</li></ul>",
+    "worst_fit": "<ul><li>Teams with a working Clay setup and someone to run it</li><li>Buyers who need independently verified results</li></ul>"
+   },
+   "append": "\r\n\r\n<strong>Update (Dec 2026):</strong> Alta now gives a starting price of $1,400 a month. In December it added Done, an assistant that reps use by chat, including iMessage and WhatsApp. We also corrected total funding to $32M, which includes the $7M seed round of March 2025.",
+   "replace": [
+    [
+     "swot_weaknesses",
+     "No public pricing; growth figures",
+     "Only a starting price is public; growth figures"
+    ]
+   ]
+  },
+  "563": {
+   "name": "Sable",
+   "set": {
+    "view_text": "Sable's AI, called Aidan, gives live product demos by clicking through your real product while it talks to the buyer. The idea is promising, but the company is new, publishes no prices, and most evidence comes from Sable and its investors. A demo that freezes in front of a serious buyer would cost more than it saves.",
+    "view_verdict": "Wait",
+    "view_verdict_note": "Until there are published prices and customers willing to speak about results. If you want to try it early, use it for website visitors your team would not have called. <strong>Skip</strong> if your product needs a tailored demo.",
+    "view_reviewed": "20261224",
+    "last_updated": "20261224",
+    "vendor_url": "https://sable.ai",
+    "best_fit": "<ul><li>Software companies with more demo requests than their team can handle</li><li>Website visitors a sales team would not otherwise call</li></ul>",
+    "worst_fit": "<ul><li>Products that need a tailored demo</li><li>Buyers who need published prices and independent references</li></ul>"
+   },
+   "append": "\r\n\r\n<strong>Update (Dec 2026):</strong> Sable now uses the address sable.ai. We found no published prices and no independent customer results, the two things we said in July we were waiting for.",
+   "replace": []
+  },
+  "477": {
+   "name": "Aligned",
+   "set": {
+    "vendor_url": "https://alignedup.com",
+    "pricing_page_url": "https://alignedup.com/pricing/"
+   },
+   "append": "",
+   "replace": []
+  },
+  "335": {
+   "name": "Aurasell",
+   "set": {
+    "vendor_url": "https://www.aurasell.ai",
+    "pricing_page_url": "https://www.aurasell.ai/pricing",
+    "entry_price": "$15,000/yr (Startup, 3M AI credits, no per-user charge); larger plans quoted",
+    "last_updated": "20261224"
+   },
+   "append": "",
+   "replace": []
+  },
+  "334": {
+   "name": "Monaco",
+   "set": {
+    "vendor_url": "https://www.monaco.com",
+    "pricing_page_url": "https://www.monaco.com/pricing",
+    "entry_price": "$10,000 upfront for 1M credits, then monthly usage",
+    "last_updated": "20261224"
+   },
+   "append": "",
+   "replace": []
+  },
+  "341": {
+   "name": "Reo.Dev",
+   "set": {
+    "pricing_page_url": ""
+   },
+   "append": "",
+   "replace": []
+  },
+  "329": {
+   "name": "Decagon",
+   "set": {
+    "pricing_page_url": "https://decagon.ai/blog/pricing-ai-agents"
+   },
+   "append": "",
+   "replace": []
+  },
+  "328": {
+   "name": "Sierra",
+   "set": {
+    "pricing_page_url": "https://sierra.ai/blog/outcome-based-pricing-for-ai-agents"
+   },
+   "append": "",
+   "replace": []
+  },
+  "155": {
+   "name": "Demandbase",
+   "set": {
+    "pricing_page_url": "https://www.demandbase.com/pricing/"
+   },
+   "append": "",
+   "replace": []
+  }
+ }
+}
