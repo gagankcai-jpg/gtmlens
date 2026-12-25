@@ -1,4 +1,4 @@
-# Comparison corrections (approved 2026-12-25)
+# Comparison corrections (LIVE 2026-12-25, checked on the public pages)
 
 Fourteen comparison pages, last updated April or August 2026, checked against vendors' own pages on December 25, 2026. The numbered list gives the current text and the proposed text for each change.
 
