@@ -1,4 +1,4 @@
-# Corrections for five more comparisons (approved 2026-12-26)
+# Corrections for five more comparisons (LIVE 2026-12-26, checked on the public pages)
 
 Thirty-seven changes. Checked on December 25, 2026 against the pricing pages of Clay, Apollo, RB2B, Warmly, ZoomInfo and Gong, and against our own vendor profiles. Spotlight.ai's site refuses automated reads, so its $20 and $40 prices come from a search result showing its pricing page and FAQ; they match our profile.
 
