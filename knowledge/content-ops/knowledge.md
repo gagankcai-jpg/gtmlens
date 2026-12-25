@@ -516,5 +516,5 @@ Hypothesis #7 (roundup research misses rounds): 1 confirmation (Bland, found 202
 - Comparison bars: the label column is 132px (was 80px) so words up to about 129px fit; live Dec 26, 2026, checked on desktop and at 375px. A longer single word would need a wider column.
 - **Last six comparisons corrected (live Dec 26, 2026):** 52 changes on 556, 390, 185, 467, 364, 349 (list: content-drafts/comparison-corrections-3-2026-12-26.md), plus the Cresta profile. All comparisons except Claude vs GPT were checked against vendor sites between Dec 24 and 26, apart from vendors that block automated reads. Research claims about talking to operators were removed from 11x vs Artisan and Sierra vs Decagon.
 - Crescendo's guarantee is "beat your current score within 30 days of going live or that month is free", not a guaranteed score. Decagon has no per-seat price.
-- Still open: Decagon's profile lists its target as "Notion, Eventbrite, Duolingo class"; it now also names American Airlines and Deutsche Telekom.
+- Decagon's target customers updated Dec 26 (profile and both comparisons). Still open on that profile: "4x faster deployment than Sierra in published case studies", which we could not find a source for and removed from the comparison.
 - When editing article tables, match one cell at a time: line breaks between cells differ between the stored and public HTML.
