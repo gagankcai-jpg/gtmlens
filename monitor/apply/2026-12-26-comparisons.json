@@ -1,0 +1,292 @@
+{
+ "comparisons": {
+  "190": {
+   "slug": "diy-apollo-smartlead-vs-clay",
+   "acf": {
+    "verdict": "The Apollo+Smartlead DIY stack wins on raw monthly cost for teams sending a fixed list to a known ICP with no enrichment needs; Clay wins on total workflow value for teams that need multi-source enrichment, AI personalization, and CRM sync in a single platform.",
+    "decision_rule_a": "- You are pre-revenue or under $1M ARR and the difference of about $80 a month between the pair and Clay Launch matters — start with the pair, try a Clay workflow on its free plan, and move when upkeep takes more time than it saves.\n- Your outbound motion is simple: a fixed ICP, a single data source, no enrichment waterfall, and a sequence that does not require per-record personalization — the DIY stack is not undershooting this use case, it is appropriately scoped for it.\n- You want component-level flexibility — the ability to swap Apollo for ZoomInfo or Smartlead for Instantly without rebuilding your entire prospecting infrastructure — and you have an operator who can manage the integration layer.\n- Your current Clay bill is growing due to credit consumption on enrichment at scale and the marginal cost of the next 1,000 enriched contacts on Clay is more than another data provider would charge for the same data — compare the cost per contact before you renew."
+   },
+   "content": [
+    [
+     "The plan names, prices and credit math below reflect Clay's earlier plans and have not been recalculated.",
+     "Prices on this page were updated in December 2026."
+    ]
+   ],
+   "rows": [
+    {
+     "dimension": "Pricing transparency",
+     "winner": "Apollo",
+     "note": "Apollo Basic at $49 a month (billed annually) plus Smartlead Base at $39 is $88 a month. Clay's Flex plan is $50 a month, Launch $167 and Growth $446 (Launch and Growth billed annually). Clay now includes its own email sequencer, so a small team may not need a separate sending tool."
+    },
+    {
+     "dimension": "ICP fit for SMB",
+     "winner": "Apollo",
+     "note": "For a founder running outbound to a well-defined list with no enrichment needs — contacts already sourced, personalization is light, and CRM is a spreadsheet — the Apollo+Smartlead stack is the rational choice. Clay's value is proportional to workflow complexity; a simple send-to-list motion does not justify Clay's price or learning curve."
+    },
+    {
+     "dimension": "ICP fit for enterprise",
+     "winner": "Clay",
+     "note": "Enterprise GTM teams running account-based programs with multi-signal enrichment (technographics, intent data, job postings, funding signals), persona-level personalization at scale, and CRM sync requirements are the target buyer Clay built for. The DIY stack cannot replicate Clay's enrichment waterfall architecture — connecting 10 data providers with fallback logic in Apollo+Smartlead requires bespoke middleware that costs more to build and maintain than Clay's subscription."
+    },
+    {
+     "dimension": "Data quality / product depth",
+     "winner": "Clay",
+     "note": "Clay can try many data providers in turn until one has the answer, and says it connects to more than 200. That usually finds more contacts than a single database. Test both on a sample of your own list, because we have found no independent figure for the difference."
+    },
+    {
+     "dimension": "Integration breadth",
+     "winner": "Clay",
+     "note": "Clay connects to more than 200 data providers and to Smartlead, Instantly and HeyReach. Automatic CRM updates start on the Growth plan. The Apollo and Smartlead pair often needs Zapier or n8n to pass data between tools."
+    },
+    {
+     "dimension": "AI-native features",
+     "winner": "Clay",
+     "note": "Clay's Claygent web browsing agent and AI personalization nodes — generating custom openers from LinkedIn posts, recent company news, and job posting signals — produce personalization depth that the Apollo+Smartlead DIY stack cannot replicate without significant custom development. Apollo's AI email writer and Smartlead's subject line tester are useful features but not comparable to Clay's full-stack AI personalization workflow."
+    },
+    {
+     "dimension": "Time to value",
+     "winner": "Apollo",
+     "note": "An Apollo+Smartlead stack can have a campaign live in under 4 hours for an experienced operator — connect Apollo, export a list, import to Smartlead, write a sequence, launch. Clay's learning curve — understanding tables, enrichment columns, waterfall logic, and conditional formatting — typically takes 2–4 weeks before an operator is running production workflows independently. Clay's onboarding investment is real and should factor into the time-to-first-send comparison."
+    },
+    {
+     "dimension": "Total cost of ownership",
+     "winner": "Tie",
+     "note": "On price alone the pair is cheaper: $88 a month against $167 for Clay Launch, or $446 for Growth if you need CRM sync. Clay can still cost less overall if it replaces a separate enrichment tool and hours of upkeep. Add up what you would really pay for those before deciding."
+    },
+    {
+     "dimension": "Operator flexibility",
+     "winner": "Apollo",
+     "note": "The Apollo+Smartlead stack offers a component-swapping flexibility that Clay's consolidated model does not — you can independently upgrade your data provider (switch Apollo for ZoomInfo), your sending tool (switch Smartlead for Instantly), or your sequencer without rebuilding your full workflow. Clay's consolidation is an efficiency advantage but also a lock-in trade-off; teams that want to mix best-of-breed tools without a central dependency prefer the modular architecture."
+    }
+   ]
+  },
+  "77": {
+   "slug": "clay-vs-apollo",
+   "acf": {
+    "decision_rule_a": "<p>You have a GTM engineer or advanced Clay operator on the team, enrichment data quality is a primary lever for your reply rates, and you are building a composable outbound stack where Clay handles enrichment and sends through its own sequencer or a tool such as Smartlead. Clay is also the right choice if you need custom scoring logic, multi-source waterfall enrichment, or AI research at the prospect level via Claygent. Expect a higher implementation investment and a higher ceiling.</p>"
+   },
+   "content": [],
+   "rows": [
+    {
+     "dimension": "Data Breadth and Accuracy",
+     "winner": "Clay",
+     "note": "Clay can check more than 200 data providers and moves to the next one if the first has no answer. Apollo relies mainly on its own database, which it puts at 240M contacts, and also offers waterfall enrichment. If data quality drives your results, test both on a sample of your own list."
+    },
+    {
+     "dimension": "Implementation Complexity",
+     "winner": "Apollo",
+     "note": "Apollo is a product with a UI; Clay is a platform that requires a GTM engineer or advanced operator to configure tables, enrichment waterfalls, and downstream integrations. A non-technical SDR can be productive in Apollo within a day. The same SDR in Clay requires training, a built template, or a Clay-fluent operator on the team."
+    },
+    {
+     "dimension": "Sequencing and Sending",
+     "winner": "Apollo",
+     "note": "Apollo has an email sequencer and a dialer built in. Clay now has its own email sequencer too: up to 1,000 active leads on Flex and no limit on Launch. Apollo is still the fuller answer if reps also make calls."
+    },
+    {
+     "dimension": "Workflow Flexibility and Automation",
+     "winner": "Clay",
+     "note": "Clay's table-plus-HTTP-request architecture lets operators build enrichment flows that no purpose-built tool can replicate: conditional waterfall logic, AI research via Claygent, custom scoring formulas, and webhook push to any downstream tool. Apollo's workflow automation is linear and template-based by design."
+    },
+    {
+     "dimension": "Pricing at Scale",
+     "winner": "Apollo",
+     "note": "Apollo Basic is $49 a seat a month, billed annually, with data, sequences and email in one plan. Clay is $50 a month for Flex, $167 for Launch and $446 for Growth (Launch and Growth billed annually), with no charge per seat. Against Launch, Apollo is cheaper for up to three people. For a larger team, compare the seat total with Clay's credits."
+    },
+    {
+     "dimension": "AI and Personalization Quality",
+     "winner": "Clay",
+     "note": "Clay's research agent, Claygent, can look up a prospect's company news and funding and use it to write a more specific email. Apollo also has an AI assistant and agents. We have not compared the output, but Clay gives you more control over what gets researched."
+    },
+    {
+     "dimension": "CRM and Ecosystem Integration",
+     "winner": "Tie",
+     "note": "Both connect to HubSpot and Salesforce. Apollo includes core integrations from Basic. Clay's automatic CRM sync starts on Growth, at $446 a month. If keeping the CRM up to date is the main job, Apollo gets you there for less."
+    },
+    {
+     "dimension": "Valuation and Longevity Risk",
+     "winner": "Tie",
+     "note": "Apollo was valued at $1.6B in August 2023 and has not announced a round since. Clay raised $115M in September 2026 at $7.1B, taking its total to about $317M. Neither looks short of money. Clay has more growth to live up to, and Apollo's valuation is over three years old."
+    }
+   ]
+  },
+  "107": {
+   "slug": "rb2b-vs-warmly",
+   "acf": {
+    "verdict": "RB2B suits small teams that want to know who visited their site, from $79 a month. Warmly, which HubSpot bought in June 2026, does more with each visitor, including chat and automated follow-up, but starts at $10,000 a year and is likely to favor HubSpot users.",
+    "decision_rule_b": "- <strong>Acquisition update (Jun 30, 2026):</strong> HubSpot acquired Warmly (terms undisclosed; no closing date published). Expect the roadmap and packaging to prioritize HubSpot CRM; if you run Salesforce or another CRM, treat standalone availability as uncertain before committing.\n\n- You are a Series B or later company with a dedicated SDR team, an ABM motion, and a Salesforce or HubSpot instance that needs account-level signal enrichment to prioritize outreach.\n- You are already buying Bombora or G2 intent data separately and want to consolidate those signals with website identification in a single platform.\n- You need SDR routing rules, territory-based account assignment, and CRM activity logging from website intent signals — features RB2B does not support."
+   },
+   "content": [],
+   "rows": [
+    {
+     "dimension": "Pricing transparency",
+     "winner": "RB2B",
+     "note": "Both publish prices. RB2B's free plan identifies 150 companies a month but no people. Naming people starts at $79 a month (300 visitors), and business emails at $149. Warmly starts at $10,000 a year."
+    },
+    {
+     "dimension": "ICP fit for SMB",
+     "winner": "RB2B",
+     "note": "RB2B is the easier start for a small company with US traffic. The free plan shows whether the right companies visit; you need Starter to see people. Names are available for US visitors only."
+    },
+    {
+     "dimension": "ICP fit for enterprise",
+     "winner": "Warmly",
+     "note": "Warmly combines website visits with lead routing, CRM sync and live chat, which suits a larger sales team. Intent data, hiring and funding signals cost another $10,000 a year."
+    },
+    {
+     "dimension": "Data quality / product depth",
+     "winner": "Warmly",
+     "note": "Warmly identifies companies and contacts and adds routing and follow-up. RB2B says its lower plans identify 15–20% of visitors and Pro+ 35–45%. We found no comparable figure for Warmly, so run both on your own site before you choose."
+    },
+    {
+     "dimension": "Integration breadth",
+     "winner": "Warmly",
+     "note": "Warmly includes CRM sync and more than 40 integrations. RB2B connects to HubSpot, Salesforce, Clay and Zapier from its Pro plan, at $149 a month; cheaper plans only send alerts to Slack or Teams."
+    },
+    {
+     "dimension": "AI-native features",
+     "winner": "Warmly",
+     "note": "Warmly sells AI chat and an agent that qualifies visitors, on plans from $20,000 a year. HubSpot now owns it, so expect it to fit HubSpot's own agents over time. RB2B sticks to identifying visitors."
+    },
+    {
+     "dimension": "Time to value",
+     "winner": "RB2B",
+     "note": "RB2B's JavaScript snippet installs in under 5 minutes and surfaces first person-level identifications within 24 hours of going live. Warmly's onboarding, including intent signal configuration, CRM sync, and SDR routing rules, typically takes 1–2 weeks with implementation support."
+    },
+    {
+     "dimension": "Total cost of ownership",
+     "winner": "RB2B",
+     "note": "RB2B costs $948 a year on Starter and from $1,788 on Pro. Warmly starts at $10,000. Warmly is worth the gap only if you will use its chat, routing and follow-up, not just the visitor list."
+    }
+   ]
+  },
+  "109": {
+   "slug": "apollo-vs-zoominfo",
+   "acf": {
+    "verdict": "Both vendors went agent-native in 2026, so 'which is more AI-native' no longer separates them. Apollo is the better default for small and mid-sized companies: it costs less to start and its pricing has not just changed. ZoomInfo is still deeper on direct phone numbers, org charts and intent data at large companies. It published new credit-based prices in December 2026, from $3,000 a year, so existing customers should get price protection in writing before moving to them."
+   },
+   "content": [
+    [
+     "It means the contract you sign this quarter is priced on a model the vendor has already announced it is replacing, and it means your bill will eventually track agent-driven query volume rather than headcount.",
+     "In December 2026 it published the result: packages from $3,000 a year (Starter) and $10,000 (Pro), bought in credits, plus an unmetered option with fair-use limits. Your bill can now follow what you use, not how many people you have."
+    ],
+    [
+     "and the whole thing costs a rounding error of a ZoomInfo contract",
+     "and one seat costs far less than a ZoomInfo contract"
+    ],
+    [
+     "and a market capitalization that stood at roughly <strong>$1.2B in late August 2026, down about 63% over twelve months</strong> and far below its 2021 peak",
+     "and a market capitalization of about $0.7B on December 21, 2026, far below its 2021 peak"
+    ]
+   ],
+   "rows": [
+    {
+     "dimension": "Pricing transparency",
+     "winner": "Apollo",
+     "note": "Apollo publishes a free tier, Basic at $49/seat/month billed annually, and higher tiers you can read without a sales call. ZoomInfo began publishing prices in December 2026: Starter from $3,000 a year and Pro from $10,000, with Enterprise still by quote. Those are starting prices, so ask what credits your team would need."
+    },
+    {
+     "dimension": "Pricing-model stability",
+     "winner": "Apollo",
+     "note": "ZoomInfo announced in August 2026 that it was moving away from seat licenses, with customers moving over through 2027. In December it published the new packages: credits, or an unmetered option with fair-use limits. If you are an existing customer, get a written price for your current usage before you move."
+    },
+    {
+     "dimension": "Agent access (MCP and CLI)",
+     "winner": "Tie",
+     "note": "Parity as of 2026, and the old Apollo advantage here is gone. Apollo shipped an MCP server in Feb 2026 free on every plan plus a ChatGPT app in late April; ZoomInfo shipped a CLI (Jul 9) and GTM.AI GA (Jul 17) across Claude, ChatGPT, Copilot, Agentforce and Breeze."
+    },
+    {
+     "dimension": "Free-tier usefulness",
+     "winner": "Apollo",
+     "note": "Apollo still wins by default since ZoomInfo has no free tier, but calibrate: Apollo's free plan is now 900 credits per seat per year granted monthly, not the five-figure monthly email credits older comparisons quote. Use it to evaluate, not to operate."
+    },
+    {
+     "dimension": "Enterprise data depth",
+     "winner": "ZoomInfo",
+     "note": "Unchanged by this year's launches. Verified mobile direct dials for VP+ contacts at large enterprises, org-chart mapping and the intent suite remain materially deeper than Apollo's. Community benchmarks put the accuracy gap wide at that tier; treat specific percentages as estimates, not audited figures."
+    },
+    {
+     "dimension": "SMB and mid-market fit",
+     "winner": "Apollo",
+     "note": "For prospecting into companies under roughly 500 employees, Apollo's coverage is sufficient for most outbound motions, an SDR is productive without a data team, and it slots cleanly into a Clay-orchestrated waterfall as one source among several."
+    },
+    {
+     "dimension": "Procurement and compliance",
+     "winner": "ZoomInfo",
+     "note": "SOC 2 Type II, DPAs, data-residency options and a mature vendor-risk package clear enterprise procurement with less friction. Apollo is improving here but is not at parity for regulated or large-enterprise buyers."
+    },
+    {
+     "dimension": "Vendor risk",
+     "winner": "Tie",
+     "note": "Both carry some risk. ZoomInfo is profitable but barely growing, and its market value was about $0.7B on December 21, 2026. Apollo is private, on a $1.6B valuation from August 2023 with no round announced since. Ask both for a change-of-control clause."
+    }
+   ]
+  },
+  "187": {
+   "slug": "spotlight-ai-vs-gong",
+   "acf": {
+    "verdict": "Spotlight.ai is the cheaper choice and publishes its prices, which suits a smaller team buying its first call analysis tool. Gong is the safer choice for a large sales team: it connects to more tools and says it has more than 5,000 customers. We have found no independent test of which analyzes calls better.",
+    "decision_rule_a": "- You are evaluating conversation intelligence net-new in 2026 with a 5–50 rep sales team and Gong's per-seat pricing would consume more than 15% of your sales tech budget.\n- Call summaries and topic tracking are your main need, rather than enterprise pipeline forecasting or manager coaching workflows.\n- You have run a parallel pilot of both platforms on real calls and Spotlight's analysis quality meets your accuracy threshold — let the data decide, not brand recognition.\n- You are a Gong customer facing a renewal with a price increase and want a credible alternative evaluation before committing to another annual term."
+   },
+   "content": [],
+   "rows": [
+    {
+     "dimension": "Pricing transparency",
+     "winner": "Spotlight.ai",
+     "note": "Spotlight.ai publishes prices: $20 per user a month for conversation intelligence and $40 for deal intelligence, billed annually. Gong publishes none. It says it charges per user plus a platform fee based on team size."
+    },
+    {
+     "dimension": "ICP fit for SMB",
+     "winner": "Spotlight.ai",
+     "note": "Spotlight.ai's self-serve onboarding, lower per-seat pricing, and modern UI make it the more accessible conversation intelligence platform for companies with 5–50 sales reps who cannot justify Gong's ACV or implementation overhead. Gong requires a dedicated admin and typically a formal implementation engagement that adds friction for sub-100-person sales organizations."
+    },
+    {
+     "dimension": "ICP fit for enterprise",
+     "winner": "Gong",
+     "note": "Gong's enterprise penetration — thousands of customers including a significant share of the Fortune 1000, company-reported — reflects a product that has solved enterprise procurement: SOC 2 Type II, data-residency options, GDPR tooling, bidirectional Salesforce sync with field-level mapping, and a certified partner ecosystem. Spotlight.ai's enterprise compliance posture is developing but not yet at parity."
+    },
+    {
+     "dimension": "Data quality / product depth",
+     "winner": "Tie",
+     "note": "Both transcribe calls, pick out topics and flag deal risk. We have found no independent test of accuracy, so run both on the same set of your own calls."
+    },
+    {
+     "dimension": "Integration breadth",
+     "winner": "Gong",
+     "note": "Gong integrates natively with Salesforce, HubSpot, Outreach, Salesloft, ZoomInfo, LinkedIn Sales Navigator, Slack, and 100+ additional platforms with deep bidirectional sync. Spotlight.ai's integration surface is narrower — Salesforce and HubSpot are supported with growing depth, but the breadth of Gong's ecosystem reflects a seven-year head start in enterprise integration development."
+    },
+    {
+     "dimension": "AI-native features",
+     "winner": "Tie",
+     "note": "Spotlight.ai was built around newer AI models from the start. Gong has added AI across a larger product. Being newer does not prove better results, and we have not compared them."
+    },
+    {
+     "dimension": "Time to value",
+     "winner": "Spotlight.ai",
+     "note": "Spotlight.ai customers report first call analyzed and first insights surfaced within 48 hours of connecting their calendar and CRM. Gong's implementation — including Salesforce field mapping, recording consent configuration, team provisioning, and admin training — typically runs 2–4 weeks with a formal onboarding engagement."
+    },
+    {
+     "dimension": "Total cost of ownership",
+     "winner": "Spotlight.ai",
+     "note": "At list price, 20 users cost $4,800 a year for conversation intelligence or $9,600 for deal intelligence. Gong does not publish prices, so ask for a quote that includes the platform fee and setup before you compare."
+    },
+    {
+     "dimension": "Vendor risk / ecosystem",
+     "winner": "Gong",
+     "note": "Gong is the safer long-term choice: it says it has more than 5,000 customers and it has raised about $584M. Spotlight.ai was founded in 2022 and says it raised only a small angel round, then grew on customer revenue. Gong has its own question marks: a $7.25B valuation from 2021 and no date for going public."
+    }
+   ]
+  }
+ },
+ "vendorEdits": {
+  "72": [
+   "swot_strengths",
+   "a 275M+ contact database",
+   "a database of 240M contacts"
+  ],
+  "63": [
+   "swot_opportunities",
+   "Building out its own sequencer would reduce dependency on third-party senders.",
+   "Its own email sequencer, a recent addition, could reduce its dependence on third-party senders."
+  ]
+ }
+}
