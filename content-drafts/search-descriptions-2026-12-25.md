@@ -1,4 +1,4 @@
-# Search descriptions and Tally correction (approved 2026-12-25)
+# Search descriptions and Tally correction (LIVE 2026-12-25, checked on the public pages)
 
 ## A. Search descriptions for 14 comparisons
 This text is what Google and link previews can show, and it appears in our own site search results. It does not appear on the comparison page itself. Every new one is 155 characters or fewer. None quotes a price, so they will not go out of date when prices change.
