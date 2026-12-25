@@ -1,0 +1,246 @@
+{
+ "comparisons": {
+  "556": {
+   "slug": "actively-ai-vs-unify",
+   "acf": {
+    "verdict": "These are different tools. Actively AI is for large sales teams: its agents watch each account, suggest the next step and can take some steps themselves. Unify is a self-serve assistant that helps individual reps and small teams find, research and contact buyers. Choose by who will use it.",
+    "decision_rule_a": "- You run a scaled enterprise sales org ($10M+ ARR, human AEs and SDRs on named accounts) and your bottleneck is prioritization — reps spread across too many accounts with no account-level intelligence deciding where judgment goes. Actively's per-account reasoning agents (tuned on your CRM and deal history) are built for exactly this, with Ramp, Samsara, Attentive, and Ironclad as the reference class.\n\n- You already own an execution stack (sequencer, dialer, LinkedIn tooling) that underperforms because targeting is guesswork — Actively slots on top and directs it rather than replacing it. Actively AI says its agents now take some actions themselves or line them up for approval. Ask which ones, because we have not tested how much of the sending it covers. Pricing is enterprise-custom (third-party estimates $20K–$100K+/yr, unverified) — this is a RevOps/sales-leadership purchase, not a team-lead swipe.",
+    "decision_rule_b": "- You are a growth-stage or AI-native team whose bottleneck is throughput — signals exist but nobody turns them into sent, personalized outbound fast enough. Unify finds buyers, researches them and runs email, call and social sequences in one product, using more than 40 data sources. It is free for up to three seats, then $20 or $60 a seat a month. Website visitor signals and automatic campaigns need the Business plan, which is by quote.\n\n- You want the last major independent in the signals-to-execution category after the 2026 consolidation (Pocus→Apollo, Warmly→HubSpot, Seam AI→Clarify, Common Room→Zoom) — independence is now a real selection criterion for multi-CRM stacks. Contract with data-portability and change-of-control clauses; the same logic that makes Unify the best independent choice makes it the most obvious next acquisition target."
+   },
+   "content": [],
+   "rows": []
+  },
+  "390": {
+   "slug": "cresta-vs-gong",
+   "acf": {
+    "decision_rule_a": "<p><strong>Choose Cresta if:</strong></p><ul><li><strong>You run a contact center, not a sales org.</strong> 200+ agents handling support, claims, retention, or care calls — not AEs running discovery. The buyer is the VP of CX or COO of operations, not the CRO.</li><li><strong>Real-time matters more than post-call.</strong> Cresta's actual moat over Gong is in-call agent assist — Gong is testing live guidance in its Zoom app (beta), but it is built for sales meetings, not contact-center calls.</li><li><strong>You're in a regulated vertical.</strong> Healthcare, financial services, insurance — domains where compliance-aware drafting and audit trails are non-negotiable. Cresta's vertical templates and custom-model training are the actual differentiator here, not the AI.</li><li><strong>Your call volume is high enough to support custom-model training.</strong> Below ~50K calls/month the model investment doesn't earn its keep; above that, Cresta's domain-trained models materially out-perform foundation-model defaults.</li><li><strong>You want AI agents and help for human agents from one vendor.</strong> Cresta now sells both. If you only want AI to take over the work, compare Sierra and Decagon too.</li></ul>",
+    "decision_rule_b": "<p><strong>Choose Gong if:</strong></p><ul><li><strong>You run a B2B sales org with 30+ AEs.</strong> Quota-carrying reps doing discovery, demo, and close calls. The buyer is the CRO or VP of Sales; the metric is win rate, ramp time, and forecast accuracy.</li><li><strong>Call volume per rep is ≥3 substantive calls per week.</strong> This is the threshold where Gong's coaching leverage compounds — a VP can review 1,000 calls/month via AI summaries instead of 10 calls directly. Below that volume, the ROI math collapses.</li><li><strong>Forecasting is a first-class problem.</strong> Gong's deal-risk signals, competitive-mention tracking, and pipeline visibility are the strongest in the category. Salesloft, which now includes Clari Forecast, is the main alternative if forecasting comes first.</li><li><strong>You can absorb the enterprise pricing.</strong> ~$5K/user/yr at typical enterprise contracts. For a 50-AE org that's a $250K+ line item — defendable when win rate moves a point, hard to defend when call volume is thin.</li><li><strong>You're aware of the Microsoft Copilot risk.</strong> If your org runs deep on Microsoft 365 and Teams is the call surface, Copilot for Sales is the displacement threat to track. \"Good enough\" Copilot means Gong has to keep proving premium value in the analysis layer, not the recording layer.</li><li><strong>You are comfortable with some uncertainty about its owner.</strong> Gong was last valued at $7.25B in 2021 and has set no date for going public. Ask for a change-of-control clause.</li></ul>"
+   },
+   "content": [
+    [
+     "The comparison below predates the agreement.",
+     "This page was updated in December 2026 to reflect it."
+    ],
+    [
+     "Real-time agent assist + post-call analysis for contact centers",
+     "AI agents, live help for human agents, and call analysis for contact centers"
+    ],
+    [
+     "No — post-call only",
+     "Limited — live guidance is in beta, in Gong's Zoom app"
+    ],
+    [
+     "$7.25B post (current secondary ~$5B)",
+     "$7.25B post"
+    ],
+    [
+     "~$282M",
+     "$270M+"
+    ],
+    [
+     "Custom; typical $50K–$200K/yr",
+     "Custom; third-party estimates of about $60K–$150K a year (unverified)"
+    ],
+    [
+     "Clari, Chorus (ZoomInfo), Microsoft Copilot for Sales",
+     "Salesloft (now includes Clari), Chorus (ZoomInfo), Microsoft Copilot for Sales"
+    ],
+    [
+     "it's Gong. Cresta has no story for this buyer.",
+     "it's Gong. Cresta covers sales calls handled in a contact center, but it is not built for account executives."
+    ],
+    [
+     "Cresta sits at the augment-the-human position in a category where the capital is concentrated on replacement.",
+     "Cresta started by helping human agents and now sells AI agents as well, in a category where the largest funding rounds have gone to full replacement."
+    ],
+    [
+     "If you're buying Cresta in 2026, you're explicitly betting that the human-agent doesn't disappear in your vertical before your contract renewal. That bet is more defensible in healthcare and FS than in retail or telco — pick accordingly.",
+     "If you are buying Cresta now, the bigger question is Salesforce. The deal is expected to close from February 2027, so get written terms on price, support and which contact-center platforms Cresta will keep working with."
+    ],
+    [
+     "The valuation overhang is real and worth raising in procurement. $7.25B in 2021 secondary trades materially below that today; the IPO delay extends past four years; an acquisition (Salesforce, ServiceNow, or — contrarian — Microsoft itself) is more probable than a public listing. Buyers should plan for ownership change in the 24-month window and use that as negotiating leverage on contract length and price.",
+     "Gong's last priced round was in 2021, at $7.25B, and it has set no date for going public. That is worth raising in a contract negotiation, along with a change-of-control clause."
+    ]
+   ],
+   "rows": []
+  },
+  "185": {
+   "slug": "lemlist-vs-smartlead",
+   "acf": {
+    "decision_rule_a": "- Your outbound motion is founder-led or AE-led with fewer than 500 sends per month per rep and reply rate quality is more important than raw volume — lemlist gives you more ways to tailor each message.\n- Your sequences include LinkedIn touchpoints, personalized images, or video thumbnails and you want all of these managed in a single campaign builder rather than stitched together with Zapier.\n- You are selling a high-ACV product where one good reply pays for the tool."
+   },
+   "content": [],
+   "rows": [
+    {
+     "dimension": "Pricing transparency",
+     "winner": "Smartlead",
+     "note": "Both publish their prices. Smartlead's tiers run from $39/month (Base, 2,000 contacts; $32 on annual) with unlimited email accounts. Lemlist's Email plan is $55/month on annual billing ($69 monthly) with unlimited users and 50,000 emails; Multichannel is $87 per user a month ($109 monthly). Emails and phone numbers cost extra credits on Lemlist. Smartlead stays ahead because its tiers list contacts and sends side by side."
+    },
+    {
+     "dimension": "ICP fit for SMB",
+     "winner": "Lemlist",
+     "note": "lemlist suits a small company where the founder or one rep writes to a short list and wants email, LinkedIn and calls in one sequence. Its Email plan covers unlimited users for one price, and it includes a template library."
+    },
+    {
+     "dimension": "ICP fit for enterprise",
+     "winner": "Smartlead",
+     "note": "Smartlead's unlimited sender account model and centralized inbox management scale cleanly to enterprise SDR teams running 20+ domains in rotation. Lemlist's design-led workflow and per-user Multichannel pricing create operational complexity at scale — managing 50 personalized image variants across a 10-rep team is not a workflow Lemlist optimizes for."
+    },
+    {
+     "dimension": "Data quality / product depth",
+     "winner": "Lemlist",
+     "note": "lemlist lets you add custom text and images to each message, and its higher plan adds LinkedIn, SMS and calls. Smartlead puts more into sending itself: warm-up, inbox rotation and placement tests. Choose by which problem you have."
+    },
+    {
+     "dimension": "Integration breadth",
+     "winner": "Tie",
+     "note": "Both connect to HubSpot, Salesforce and Clay and offer an API. lemlist also lists Pipedrive, Zapier, Make, n8n and an MCP server for AI assistants. Smartlead has webhooks and an API from its Pro plan. Check that the one connection you rely on works the way you need."
+    },
+    {
+     "dimension": "AI-native features",
+     "winner": "Tie",
+     "note": "Both now have AI that goes beyond writing. lemlist's lemAgent finds leads, researches accounts and launches campaigns. Smartlead's SmartAssistant sets up campaigns, and SmartAgents builds small automations from a plain description. We have not compared the results."
+    },
+    {
+     "dimension": "Time to value",
+     "winner": "Tie",
+     "note": "You can sign up for either without a sales call. New sending domains need warming up with both, so do not plan on full volume straight away."
+    },
+    {
+     "dimension": "Total cost of ownership",
+     "winner": "Tie",
+     "note": "It depends on volume. For a team sending 20,000 emails a month, Lemlist's Email plan costs $55/month and covers up to 50,000 emails with unlimited users, while Smartlead's Pro plan costs $78/month and covers up to 90,000 (both on annual billing). Lemlist is cheaper at that volume; Smartlead costs less per email if you use its full allowance. Adding LinkedIn and calls on Lemlist means the Multichannel plan at $87 per user a month."
+    }
+   ]
+  },
+  "467": {
+   "slug": "decagon-vs-crescendo",
+   "acf": {
+    "verdict": "Decagon and Crescendo aren't really competing for the same buyer — they're competing for the same budget line with opposite theories of how it gets spent. Decagon is the bet that software you run yourself can resolve most support; Crescendo is the bet that someone still has to own the outcome when the AI is wrong. Choose Decagon if you have clean knowledge, high volume, and the appetite to operate the agent yourself. Choose Crescendo if you want one vendor to run support for you and give money back when it falls short, and you do not want to staff an AI team.",
+    "decision_rule_b": "<strong>Choose Crescendo if:</strong>\n<ul>\n \t<li>You want money back if results fall short. Crescendo says a month is free if its AI does not beat your current satisfaction score within 30 days of going live, and it credits any case its own system scores as dissatisfied.</li>\n \t<li>Your queue is messy — complex, emotional, or judgment-heavy tickets where full deflection backfires.</li>\n \t<li>You'd rather pay per resolved outcome than staff and operate an AI agent yourself.</li>\n \t<li>You need global, multilingual human coverage from day one and want to replace a BPO, not just deflect tickets.</li>\n</ul>"
+   },
+   "content": [
+    [
+     "AI-native contact center + ~3,000 human CX agents (via PartnerHero)",
+     "AI customer service platform plus human agents (about 3,000 joined through the 2024 PartnerHero purchase)"
+    ],
+    [
+     "Per resolution: $1.25 plus a fixed monthly fee (company blog, April 2026; its pricing page gives no figures); Total Outcome Guarantee",
+     "Per resolution, plus a fixed monthly fee: $1.25 for AI, or $2.25 for AI with human agents (company blog, 2026); Total Outcome Guarantee"
+    ],
+    [
+     "They want a guaranteed CSAT number and a single vendor accountable for it.",
+     "They want one vendor accountable for customer satisfaction, with money back if it falls short."
+    ]
+   ],
+   "rows": []
+  },
+  "364": {
+   "slug": "sierra-vs-crescendo",
+   "acf": {},
+   "content": [
+    [
+     "White-glove, 60-120 days, dedicated team",
+     "Timing by agreement; Sierra also offers tools to build agents yourself"
+    ],
+    [
+     "White-glove + human delivery, 60-90 days",
+     "Crescendo promises 30 days or less, or setup is free"
+    ],
+    [
+     "OpenTable, Sonos, ADT, others — F100 logos",
+     "Rocket Mortgage, SiriusXM, ADT and others; says almost half of the Fortune 50 use it"
+    ],
+    [
+     "Per resolution: $1.25 plus a fixed monthly fee (company blog, April 2026; its pricing page gives no figures); outcome guarantee",
+     "Per resolution, plus a fixed monthly fee: $1.25 for AI, or $2.25 for AI with human agents (company blog, 2026); outcome guarantee"
+    ],
+    [
+     "Sierra's reference customers chose Sierra in part because the F100 brand-name reference base de-risks the procurement decision — not just because the quality is best. Crescendo's reference customers chose Crescendo in part because their CMO had a vote — not just because the hybrid economics are better.",
+     "Both choose which customer stories you see. Ask each for two customers of your size, in your industry, that have been live for at least six months."
+    ]
+   ],
+   "rows": []
+  },
+  "349": {
+   "slug": "sierra-vs-decagon",
+   "acf": {
+    "verdict": "Sierra is the stronger choice for a very large company replacing an outsourced support contract. Decagon suits teams that want to control the AI themselves and prefer to pay per conversation. Both have large enterprise customers, so size alone does not decide it.",
+    "decision_rule_b": "<p><strong>Choose Decagon if:</strong></p><ul><li>You want your own team to build and adjust the AI, with a predictable price per conversation</li><li>Your knowledge base is in good shape and 60%+ of tickets are answerable from documented sources</li><li>You measure success in resolution rate and time-to-value, not transformational narrative</li><li>You're piloting AI support and want a fast 60-day proof-of-concept with clean ROI math</li></ul>"
+   },
+   "content": [
+    [
+     "Sierra wins enterprise; Decagon wins everything else. The choice depends on whether you're replacing a tier-1 BPO contract (Sierra) or building net-new mid-market AI support (Decagon).",
+     "Sierra is the stronger choice for a very large company replacing an outsourced support contract. Decagon suits teams that want to control the AI themselves and prefer to pay per conversation. Both have large enterprise customers, so size alone does not decide it."
+    ],
+    [
+     "You're under Fortune 100 — Sierra's deployment overhead exceeds value at mid-market scale",
+     "You want your own team to build and adjust the AI, with a predictable price per conversation"
+    ],
+    [
+     "Almost 50% of the Fortune 50 in deployment (company-stated) vs. Notion/Eventbrite/Duolingo class. Sierra's enterprise references compound; Decagon's prosumer references signal mid-market fit.",
+     "Sierra says almost half of the Fortune 50 use it. Decagon's customers include American Airlines, Chime, Deutsche Telekom and Duolingo."
+    ],
+    [
+     "4x faster deployment in published case studies. Matters for any non-Fortune-100 buyer.",
+     "Decagon says most large customers go live in weeks, not months. We found no comparable figure from Sierra."
+    ],
+    [
+     "<td>Decagon</td>\n<td>Mid-five-figures SMB / six-figures enterprise vs. Sierra's $100K+/yr starting point. ROI math at sub-$10M support spend pencils on Decagon, not Sierra.</td>",
+     "<td>Tie</td>\n<td>Neither publishes prices. Third-party estimates put a first year with Sierra at $200K–$350K and a typical Decagon contract at about $386K. Neither is verified.</td>"
+    ],
+    [
+     "<td>Sierra</td>\n<td>Pay-per-resolved-interaction in some Sierra deployments; Decagon is mostly per-seat or per-volume tiers.</td>",
+     "<td>Tie</td>\n<td>Sierra charges for results. Decagon offers a price per conversation or per resolved case, and says most customers choose per conversation.</td>"
+    ],
+    [
+     "Decagon is the rational choice for any company that isn't Fortune 100. Sierra's deployment model assumes enterprise scale.",
+     "Decagon looks easier for a mid-sized company to start with, but neither is a small purchase. Get quotes from both."
+    ],
+    [
+     "Neither has shipped explicit vertical-AI products. Both will in next 12 months; whoever wins financial-services / healthcare first owns that buyer.",
+     "Both now list industries such as financial services, healthcare, retail and telecoms. Ask for a live customer in yours."
+    ],
+    [
+     "Custom; typical deployments start at ~$100K/yr. Outcome-based pricing in some deployments.",
+     "By quote, based on results. Third-party estimates put the first year at $200K–$350K (unverified)."
+    ],
+    [
+     "Mid-five figures annually for SMB; six figures for enterprise. Mostly per-volume tiers.",
+     "By quote, per conversation or per resolved case. One third-party estimate puts a typical contract at about $386K a year (unverified)."
+    ],
+    [
+     "<li>Both run on top of Claude/GPT — neither has a defensible foundation-model moat.</li>\n",
+     ""
+    ],
+    [
+     "compresses Decagon's TAM ceiling. Re-evaluate.",
+     "this has started. Sierra (Horizon) and Decagon (Missions) both now run longer tasks for customers, and Sierra's can contact them first."
+    ],
+    [
+     "Salesforce agreed to buy Fin (formerly Intercom) for $3.6B in June 2026, closing its resolution-rate gap by purchase rather than build.",
+     "Salesforce completed its $3.6B purchase of Fin (formerly Intercom) in September 2026."
+    ],
+    [
+     "This comparison is based on public funding announcements, vendor case studies, and conversations with three GTM operators piloting AI customer agents at mid-market and enterprise scale.",
+     "This comparison is based on public funding announcements, vendor websites and published case studies."
+    ]
+   ],
+   "rows": []
+  }
+ },
+ "vendorEdits": {
+  "331": [
+   [
+    "swot_strengths",
+    "Real-time agent assist is a true product differentiator — Gong/Chorus are post-call only.",
+    "Live help for contact-center agents during a conversation is its main strength. Gong's live guidance is still in beta and is built for sales meetings."
+   ],
+   [
+    "analyst_take",
+    "Get that in the contract before signing a multi-year renewal.",
+    "Get that in the contract before signing a multi-year renewal. Two points in the original analysis are also out of date: Cresta now sells its own AI agents alongside its tools for human agents, and Gong is testing live guidance in its Zoom app."
+   ]
+  ]
+ }
+}
