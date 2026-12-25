@@ -1,4 +1,4 @@
-# Comparison corrections (DRAFT, 2026-12-25). Nothing here is live.
+# Comparison corrections (approved 2026-12-25)
 
 Fourteen comparison pages, last updated April or August 2026, checked against vendors' own pages on December 25, 2026. The numbered list gives the current text and the proposed text for each change.
 
@@ -190,7 +190,7 @@ Checked against: attio.com/pricing; hubspot.com/partners/technology; HubSpot Sal
 **28.** Attio's workspace fee, the 10-seat cap and Ultra are missing.
 
 - Now: HubSpot publishes list pricing across all tiers, making budget modelling straightforward. Attio also publishes: $35/user/month on Plus and $79 on Pro with annual billing ($44 and $99 monthly), with a free tier up to three seats and enterprise sales-quoted. HubSpot still wins on sheer legibility across the full tier range, but both are readable without a sales call.
-- New: HubSpot: Both publish prices. Attio now charges a workspace fee that includes one seat, then per seat: Plus is $40 a month plus $35 a seat, and Pro is $100 plus $79, both billed annually. Plus stops at 10 seats. A new Ultra plan starts at $1,000 with five seats. HubSpot Sales Hub Professional is $90 a seat billed annually.
+- New: HubSpot: Both publish prices. Attio now charges a workspace fee that includes one seat, then per seat: Plus is $40 a month with one seat, then $35 for each extra seat; Pro is $100, then $79. Both are billed annually. Plus stops at 10 seats. A new Ultra plan starts at $1,000 with five seats. HubSpot Sales Hub Professional is $90 a seat billed annually.
 
 **29.** Custom objects are not on Free or Plus.
 
@@ -219,7 +219,7 @@ Checked against: pipedrive.com/en/pricing (read through search; page refuses aut
 **33.** Pipedrive raised its three higher plans.
 
 - Now: Pipedrive publishes clear per-seat pricing across four tiers on annual billing — Lite $14, Growth $24, Premium $49 and Ultimate $69 — with AI now included on every plan rather than sold as an add-on. Attio publishes $35/user/month on Plus and $79 on Pro (annual), with enterprise sales-quoted. Both are transparent; Pipedrive is materially cheaper at equivalent seat counts, which remains a real objection for cost-sensitive SMB buyers.
-- New: Pipedrive: Both publish prices. Billed annually, Pipedrive is $14 a seat for Lite, $39 for Growth, $59 for Premium and $79 for Ultimate. Attio is $40 a month plus $35 a seat on Plus, or $100 plus $79 on Pro. Pipedrive Ultimate now costs the same per seat as Attio Pro.
+- New: Pipedrive: Both publish prices. Billed annually, Pipedrive is $14 a seat for Lite, $39 for Growth, $59 for Premium and $79 for Ultimate. Attio Plus is $40 a month with one seat, then $35 for each extra seat; Pro is $100, then $79. Pipedrive Ultimate now costs the same per seat as Attio Pro.
 
 **34.** Used the old $49 price.
 
