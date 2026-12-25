@@ -1,4 +1,4 @@
-# Vendor descriptions (approved 2026-12-25)
+# Vendor descriptions (LIVE 2026-12-25, checked on the public pages)
 
 53 vendor profiles. This text appears in Google and link previews, in our own site search, and **on the vendor list page, where the first 18 words show on each card**. So each new one makes sense from its first sentence. All are 155 characters or fewer. None quotes a price or valuation.
 
