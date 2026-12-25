@@ -2775,7 +2775,7 @@ a:hover {
 .gl-pricing-tier.tier-ent { background: var(--gl-purple-soft); border-color: rgba(109,40,217,.18); }
 .gl-pricing-tier.tier-ent .gl-pt-value { color: var(--gl-purple); }
 .gl-dim-bars { margin: 1.5rem 0 2rem; }
-.gl-dim-row { display: grid; grid-template-columns: 1fr 80px 1fr; align-items: center; gap: .75rem; padding: .55rem 0; border-bottom: 1px solid rgba(13,31,60,.06); }
+.gl-dim-row { display: grid; grid-template-columns: 1fr 132px 1fr; align-items: center; gap: .75rem; padding: .55rem 0; border-bottom: 1px solid rgba(13,31,60,.06); }
 .gl-dim-row:last-child { border-bottom: 0; }
 .gl-dim-label { text-align: center; font-size: .78rem; font-weight: 700; color: var(--gl-text-muted, #5b6b85); text-transform: uppercase; letter-spacing: .04em; }
 .gl-dim-bar-left, .gl-dim-bar-right { height: 10px; border-radius: 5px; background: #f0f1f5; position: relative; overflow: hidden; }
