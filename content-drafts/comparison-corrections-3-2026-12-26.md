@@ -1,4 +1,4 @@
-# Corrections for the last six comparisons (approved 2026-12-26)
+# Corrections for the last six comparisons (LIVE 2026-12-26, checked on the public pages)
 
 Fifty-two changes. Checked on December 26, 2026 against the vendors' own websites (Unify, Actively AI, Cresta, Gong's help center, lemlist, Smartlead, Decagon, Crescendo, Sierra) and our own profiles. Vendor claims about themselves are worded as claims.
 
