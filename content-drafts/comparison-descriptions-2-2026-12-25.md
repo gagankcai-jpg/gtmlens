@@ -1,4 +1,4 @@
-# Descriptions for the other 11 comparisons (approved 2026-12-25)
+# Descriptions for the other 11 comparisons (LIVE 2026-12-25, checked on the public pages)
 
 Same rules as before: 155 characters or fewer, no prices quoted, and the first sentence makes sense on its own. Checked against each comparison and its two vendor profiles, not against vendors' sites again. Claude vs GPT is already short enough (154) and stays as it is.
 
