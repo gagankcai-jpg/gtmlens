@@ -513,4 +513,4 @@ Hypothesis #7 (roundup research misses rounds): 1 confirmation (Bland, found 202
 - **Tally (Dec 25, 2026):** team of about 10 and $6M+ ARR (company-stated, Sep 2026), not two people. SOC 2 not confirmed either way.
 - Vendor sites that refuse automated reads (403): 6sense, HockeyStack, Make, Pipedrive. Do not work around it; use search results plus a second source.
 - **Five more comparisons corrected (live Dec 26, 2026):** 37 changes on 190, 77, 107, 109, 187 (list: content-drafts/comparison-corrections-2-2026-12-25.md). Clay has its own email sequencer; CRM sync starts on Growth. RB2B names people only on paid plans, US visitors only. Apollo's site now says 240M contacts. When Clay's price changes, check both Clay comparisons, not only the profile.
-- On comparison pages the "Pricing transparency" label runs slightly over the right-hand bar on desktop. Not fixed.
+- Comparison bars: the label column is 132px (was 80px) so words up to about 129px fit; live Dec 26, 2026, checked on desktop and at 375px. A longer single word would need a wider column.
