@@ -1,0 +1,98 @@
+{
+ "page207": {
+  "excerpt": "The eight kinds of tool a sales and marketing stack needs, which ones we would pick at each company stage, and which to leave until later.",
+  "content": [
+   [
+    "<a href=\"/vendors/apollo/\">Apollo</a> and <a href=\"/vendors/zoominfo/\">ZoomInfo</a> are the major underlying data providers; you can use them standalone, but most teams running a serious motion compose them through Clay.",
+    "<a href=\"/vendors/apollo/\">Apollo</a> and <a href=\"/vendors/zoominfo/\">ZoomInfo</a> are large data providers. You can use either on its own, or through Clay."
+   ],
+   [
+    "The day you hire your first full-time SDR or the day you need to enrich on a non-trivial signal (job changes, funding, technographics), you graduate to Clay. ZoomInfo is for enterprise teams with named-account programs and a budget to match — it is the only provider with the breadth and accuracy to support tier-1 ABM at scale.",
+    "When you hire your first full-time SDR, or need signals such as job changes and funding, add Clay next to Apollo, provided someone will own it. Consider ZoomInfo once you have a large calling team and sell into big companies; in our stacks it first appears at Series C."
+   ],
+   [
+    "ZoomInfo is the right pick at enterprise scale, but for a Series A team paying $40K/year, you are subsidizing data accuracy you will never measurably use. The same dollar spent on Clay credits + Apollo will outperform on coverage of the accounts that actually matter to you. Buy ZoomInfo when you can name 200+ target accounts and have a real ABM motion to feed; not before.",
+    "ZoomInfo now publishes prices, from $3,000 a year for Starter and $10,000 for Pro, so it is no longer out of reach for a small team. It is still an extra cost if Apollo already covers your accounts. Try it on a list of your own target accounts and compare the phone numbers before you commit."
+   ],
+   [
+    "Zapier is the right pick only if you're building a single-step workflow (form → Slack notification, calendar booking → CRM record) and want it done in 90 seconds with no operational burden.",
+    "Zapier suits a non-technical team that wants the most app connections and the least setup. Check the cost once you pass about 25,000 tasks a month, because you pay for each task."
+   ],
+   [
+    "(Clay, Smartlead, HubSpot Breeze)",
+    "(Clay, Smartlead, HubSpot)"
+   ],
+   [
+    "<a href=\"/vendors/hubspot/\">HubSpot</a> is the default for startups under $20M ARR — fast to set up, strong native integrations, generous free tier. <a href=\"/vendors/salesforce/\">Salesforce</a> is the enterprise standard; if you're selling six-figure deals or running named-account programs, you'll end up here whether you want to or not.",
+    "<a href=\"/vendors/hubspot/\">HubSpot</a> is our default from pre-seed to Series C: quick to set up, with a free tier to start on. <a href=\"/vendors/salesforce/\">Salesforce</a> is the enterprise standard, and it makes sense once you have complex territories, approvals or quoting, or when large customers require it."
+   ],
+   [
+    "Pick HubSpot if you're under $5M ARR and want zero customization burden. Pick Salesforce only if you have an admin (full-time or fractional) — without one it becomes a swamp.",
+    "Pick HubSpot if you want one system that a small team can run, up to about $50M ARR. Pick Salesforce above that, or earlier if buyers or your board require it, and only if you have an admin."
+   ],
+   [
+    "<a href=\"/vendors/smartlead/\">Smartlead</a> has overtaken Instantly as the dominant cold-email sender in 2026, on the strength of its native HubSpot sync, infinite mailbox rotation, and AI personalization features. <a href=\"/vendors/heyreach/\">HeyReach</a> is the LinkedIn equivalent. Apollo includes a sequencer that's adequate for teams under five reps; <a href=\"/vendors/outreach/\">Outreach</a> and <a href=\"/vendors/salesloft/\">Salesloft</a> are the enterprise incumbents (worth the cost only if you have 20+ reps).",
+    "<a href=\"/vendors/smartlead/\">Smartlead</a> and <a href=\"/vendors/instantly/\">Instantly</a> are the main cold email tools. We pick Smartlead because it gives a technical team more control. <a href=\"/vendors/heyreach/\">HeyReach</a> does the same job for LinkedIn. <a href=\"/vendors/apollo/\">Apollo</a> includes a sequencer that is enough for a small team. <a href=\"/vendors/outreach/\">Outreach</a> and <a href=\"/vendors/salesloft/\">Salesloft</a> are built for large sales teams; for a new Outreach contract, we would wait until you have about 200 reps."
+   ],
+   [
+    "For seed and Series A teams, Smartlead + HeyReach is the modern default — lower cost than Outreach, more deliverability infrastructure than Apollo, native AI features that the incumbents are still adding. Reach for Outreach or Salesloft only when your team is large enough that the workflow tooling (call recording, deal coaching, forecasting integration) becomes the bottleneck — not the sending capacity.",
+    "For seed and Series A teams, start with Smartlead alone. Add HeyReach at Series B, when several people run LinkedIn outreach. Look at Outreach or Salesloft only when managing a large team, not sending email, is the problem: call coaching, deal tracking and forecasting in one contract."
+   ],
+   [
+    "<a href=\"/vendors/rb2b/\">RB2B</a> is the breakout — person-level identification of US-based website visitors with a generous free tier. <a href=\"/vendors/warmly/\">Warmly</a> covers similar ground with a more polished workflow layer (Slack alerts, automated outreach triggers).",
+    "<a href=\"/vendors/rb2b/\">RB2B</a> identifies website visitors. The free plan names companies only; paid plans, from $79 a month, name individual people in the US. <a href=\"/vendors/warmly/\">Warmly</a> adds chat and automated follow-up, starts at $10,000 a year, and is now owned by <a href=\"/vendors/hubspot/\">HubSpot</a>."
+   ],
+   [
+    "Every Series A team should have RB2B installed (the free tier alone is enough to start). Add Warmly when you have 3+ reps and need automation around the alerts. Reach for 6sense or Demandbase only when you're running tier-1 ABM with a defined target list of 200+ accounts and a budget over $80K/year for intent data.",
+    "If you sell in the US and get steady website traffic, install RB2B's free plan to see which companies visit, then decide whether names are worth $79 a month. Consider Warmly only if you will use its chat and follow-up and already run HubSpot. Leave 6sense and Demandbase until you have about 50 sales reps, a named-account program and someone to run it."
+   ],
+   [
+    "<a href=\"/vendors/chorus/\">Chorus</a> (now part of ZoomInfo) is the close second. <a href=\"/vendors/factors-ai/\">Factors.ai</a> is the AI-native challenger expanding from analytics into intelligence. <a href=\"/vendors/spotlight-ai/\">Spotlight.ai</a> is the new entrant with a sharper agentic angle.",
+    "<a href=\"/vendors/chorus/\">Chorus</a> now comes with every <a href=\"/vendors/zoominfo/\">ZoomInfo</a> package. <a href=\"/vendors/sybill/\">Sybill</a> and <a href=\"/vendors/spotlight-ai/\">Spotlight.ai</a> are cheaper options that publish their prices."
+   ],
+   [
+    "Below that, the cost ($1,400/seat/month for Gong) doesn't justify the value — you can review calls manually. Above 10 reps, Gong becomes load-bearing infrastructure; below that, Factors.ai or Spotlight.ai at half the cost is the right pragmatic pick.",
+    "Below that, review calls by hand. From about 10 account executives, start with Sybill, from $30 a user a month. Consider Gong at 50 or more account executives with an active coaching program. Gong does not publish prices, so get a quote that includes its platform fee."
+   ],
+   [
+    "<a href=\"/vendors/11x/\">11x</a> is the most-Googled name with mixed practitioner reviews. <a href=\"/vendors/artisan/\">Artisan</a> is the closest competitor with a similar pitch.",
+    "<a href=\"/vendors/11x/\">11x</a> and <a href=\"/vendors/artisan/\">Artisan</a> are the best-known names. We would skip 11x for now, unless you are a large company that can run a short pilot with an exit clause. Artisan is the easier pilot for a small team."
+   ],
+   [
+    "See the <a href=\"/stack-builder/series-a-stack/\">Series A Stack</a> recipe.</li>",
+    "See the <a href=\"/stack-builder/series-a-stack/\">Series A Stack</a> recipe.</li>\n<li><strong>Series B:</strong> Add HeyReach (LinkedIn), Sybill (call analysis) and Factors.ai (marketing attribution). About $3,100–$7,000/month. See the <a href=\"/stack-builder/series-b-stack/\">Series B Stack</a> recipe.</li>\n<li><strong>Series C:</strong> Add ZoomInfo for the calling team, and stay on HubSpot. About $7,700–$15,200/month. See the <a href=\"/stack-builder/series-c-stack/\">Series C Stack</a> recipe.</li>"
+   ],
+   [
+    "It is the most-pitched category in 2026 and the one with the highest failure rate among practitioners.",
+    "It is heavily pitched, and we have found little independent evidence of results."
+   ],
+   [
+    "Teams will spend $1,500/month on Clay, $400 on Smartlead, and $500 on RB2B — and then connect them with manual CSV exports and a Notion page tracking which spreadsheet got copied where. The orchestration tool that would tie this together costs $20/month self-hosted. Skipping it does not save money; it spends a GTM engineer's afternoon every Friday for a year.",
+    "Teams pay for Clay, Smartlead and RB2B, then connect them with manual CSV exports and a spreadsheet of what was copied where. A tool that ties them together starts at about $20 a month. Skipping it does not save money if someone spends hours each week moving files."
+   ],
+   [
+    "Series A teams who pick it because \"we will need it eventually\" lose 3–6 months to setup, fight against its data model, and end up using a third of the features. Pick HubSpot or Attio at Series A; migrate to Salesforce at Series B if you must.",
+    "Teams that pick it because \"we will need it eventually\" pay for setup and administration long before they need them. Pick HubSpot or Attio at Series A, and stay there until about $50M ARR unless buyers or your board require Salesforce."
+   ],
+   [
+    "ZoomInfo, 6sense, Demandbase, Gong, Outreach — all excellent at scale, all overkill at Series A.",
+    "6sense, Demandbase, Gong and Outreach are built for large teams and are too much for Series A."
+   ]
+  ]
+ },
+ "vendor329": {
+  "id": 329,
+  "edits": [
+   [
+    "swot_strengths",
+    "4x faster deployment than Sierra in published case studies — matters for mid-market deals.",
+    ""
+   ],
+   [
+    "best_fit",
+    "Mid-market through enterprise — Decagon's deployment is faster than Sierra's",
+    "Mid-market through enterprise"
+   ]
+  ]
+ }
+}
