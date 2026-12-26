@@ -1,4 +1,4 @@
-# Article descriptions and shorter titles (DRAFT, 2026-12-26). Not live.
+# Article descriptions and shorter titles (sections A and B approved 2026-12-26; C not approved)
 
 This is search text only. Articles keep their headlines and their text. Descriptions are 155 characters or fewer; titles are 70 or fewer including " - GTMLens". Descriptions of dated pieces say when they were written, so they stay true.
 
