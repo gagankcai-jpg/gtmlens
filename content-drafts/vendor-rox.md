@@ -1,4 +1,4 @@
-# Vendor profile: Rox (approved 2026-12-26, option A)
+# Vendor profile: Rox. PUBLISHED 2026-12-26 as vendor #1012 (https://gtmlens.com/vendors/rox/)
 
 Public sources only. No demo, no contact with the company.
 

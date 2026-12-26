@@ -101,5 +101,5 @@ Also carry over from the Q4 customer-agents map: prediction 1 (Sierra ARR) was i
 ### Before drafting
 1. Per-vendor sweep, one search per vendor by name, plus searches by acquirer.
 2. Re-fetch every model price that day.
-3. Rox: decided 2026-12-26. Track it in Category 3 next to Actively AI; profile approved, publishing.
+3. Rox: decided 2026-12-26. Track it in Category 3 next to Actively AI; profile live (#1012).
 4. Re-verify the Series A, B, C and Enterprise stacks if the report links to them.

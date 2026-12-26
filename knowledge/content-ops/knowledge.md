@@ -527,3 +527,6 @@ Hypothesis #7 (roundup research misses rounds): 1 confirmation (Bland, found 202
 - **Cold email limit:** 25–30 a day per mailbox once warmed, about 15 to start, cold plus warm-up under about 50 (smartlead.ai FAQ). Typical reply rate 0.74% of contacts; best 10% about 2.6% (Smartlead, Jan–Jun 2026). Toolkit and campaign guide both use this.
 - **When a Claude model is retired, search the guides' code samples** (112 and 166): `claude-sonnet-4-5` stopped working on Nov 30, 2026. Source: platform.claude.com/docs/en/about-claude/model-deprecations.md
 - HubSpot v1–v3 endpoints lose support in September 2027; the forecast guide (166) uses a v1 endpoint and says so.
+- **Rox (vendor #1012, live Dec 26, 2026):** AI SDR, verdict Pilot, linked to tracker #777; 61 vendors now, 33 with "Our view". It sits on top of the CRM, so it is not in the CRM category. Not confirmed by the company: TechCrunch's $1.2B late-2025 round and about $8M 2025 revenue.
+- New vendor method: create as draft, read every field back, publish, then set `vendor` on the tracker event in the same script. The profile's `last_round_date` must equal the event date.
+- Open: the note on tracker #777 calls it "the largest AI-SDR-space round since Bland in June", but Bland's round was $50M.
