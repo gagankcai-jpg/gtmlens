@@ -520,3 +520,6 @@ Hypothesis #7 (roundup research misses rounds): 1 confirmation (Bland, found 202
 - **Toolkit page (207) aligned with the stacks (live Dec 26, 2026):** 19 changes (list: content-drafts/toolkit-changes-2026-12-26.md). Check it whenever a stack or a profile verdict changes. Two passages favoring Claude (sections 3 and 8) are on hold for the owner. Its stored text uses `&quot;` for some quotes.
 - When editing article tables, match one cell at a time: line breaks between cells differ between the stored and public HTML.
 - **Search titles (Dec 26, 2026):** 14 shortened to 70 characters or fewer without touching headlines, by posting `rank_math_title` ("New title %sep% %sitename%") to `/wp-json/rankmath/v1/updateMeta`. Three Claude titles are drafted but not approved.
+- **Five articles fixed (live Dec 26, 2026):** 140, 165, 139 (playbooks, corrected in place), 426 (dated analysis, visible correction added) and 654. List: content-drafts/article-fixes-2026-12-26.md. The other articles' text has not been checked against vendor sites; other playbooks may hold old prices too.
+- A filter in n8n or Make runs after RB2B has processed a visit, so never describe it as removing GDPR exposure.
+- When splitting a paragraph, close and reopen any `<em>` around it, and add the block comments (`<!-- /wp:paragraph -->`) if the post uses blocks.
