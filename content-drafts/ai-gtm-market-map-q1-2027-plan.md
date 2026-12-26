@@ -19,15 +19,14 @@ Working notes for the next edition of the map (nine categories in Q4 2026; ten f
 
 ### NEW Category 10 — AI-Native CRM and Systems of Record
 **Decided 2026-11-23 (user).** The map becomes a ten-category map. See decisions/2026-11-23-map-crm-category.md.
-- **Why now:** two rounds in one week put capital into replacing the CRM itself, not adding layers on top of it:
-  - Rox: $100M Series B at $1.3B, Nov 11 2026 (tracker; PR Newswire).
+- **Why now** (revised 2026-12-26, Rox moved out; see decisions/2026-12-26-rox-under-ai-sdr.md): new money is going into replacing the CRM itself, not only into layers on top of it. This rests on one recent round, so do not write "two rounds in one week":
   - Dreamteam: $53M seed + Series A, Nov 16 2026 (tracker #790; TechCrunch + company blog).
   - Every other category on the map writes into a CRM. The question this edition can now ask is who owns the record underneath.
 - **Tracked:**
   - **Dreamteam:** profile /vendors/dreamteam/ (#801). A CRM that fills itself in from email, calendar, meetings and notes, plus four AI teammates. Published pricing $49/seat/mo, with AI credits on top.
-  - **Rox:** tracker event only, no profile yet. It is filed under AI SDR on the tracker. Decide at drafting whether it moves here or sits in both categories. It also needs a profile first.
   - **Attio:** profile #144. $52M Series B (Aug 2025), $116M total. Inconvo acqui-hire.
   - **Aurasell:** profile on site. Re-verify its round and pricing; the profile currently has no pricing signal.
+- **Mentioned, not tracked here:** Rox ($100M Series B at $1.3B, Nov 11 2026). Its CEO talks about replacing Salesforce, but its site says it sits on top of the CRM. It is tracked in Category 3 (AI SDR).
 - **Incumbents (context, not scored as challengers):**
   - Salesforce: Agentforce, plus an acquisition spree in 2026 (Qualified, Fin, Contentful, Braze pending).
   - HubSpot: Breeze/Agent Hub; Warmly deal (close unconfirmed); CEO change Nov 12.
@@ -39,7 +38,7 @@ Working notes for the next edition of the map (nine categories in Q4 2026; ten f
   - evidence of migrations away from an incumbent. Today this is company-stated only: Dreamteam's DMS Health and Plex claims come via TechCrunch founder interviews.
 - **Re-verify at drafting:**
   - Dreamteam: any customer, ARR or pricing changes; headquarters city (San Francisco vs Sacramento conflict).
-  - Rox: current pricing and customer claims.
+  - Rox (now in Category 3): pricing, any published Agent Action costs, and any named customer behind its results.
   - Attio: pricing ($35/$79 annual as of Aug 2026).
   - Any new AI-native CRM rounds in Dec–Feb.
 - **Knock-on edits:**
@@ -102,5 +101,5 @@ Also carry over from the Q4 customer-agents map: prediction 1 (Sierra ARR) was i
 ### Before drafting
 1. Per-vendor sweep, one search per vendor by name, plus searches by acquirer.
 2. Re-fetch every model price that day.
-3. Write a Rox profile, or drop Rox from Tracked in Category 10. It has none today.
+3. Rox: decided 2026-12-26. Track it in Category 3 next to Actively AI; profile approved, publishing.
 4. Re-verify the Series A, B, C and Enterprise stacks if the report links to them.

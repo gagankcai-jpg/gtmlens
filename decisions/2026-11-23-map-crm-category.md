@@ -19,3 +19,6 @@ Every other category on the map writes into a CRM. When venture money goes into 
 
 ## Supersedes
 None. This extends the nine-category structure used since the Q2 2026 edition.
+
+## Update
+2026-12-26: Rox moved to AI SDR. See `2026-12-26-rox-under-ai-sdr.md`. The rest of this decision stands.
