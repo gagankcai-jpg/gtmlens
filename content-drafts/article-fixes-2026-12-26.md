@@ -1,4 +1,4 @@
-# Fixes for five articles (DRAFT, 2026-12-26). Not live.
+# Fixes for five articles (approved 2026-12-26)
 
 Twenty-five changes. The three playbooks are step-by-step guides, so they are corrected in place. The Vista article is a dated analysis, so it gets a visible correction at the top as well.
 
