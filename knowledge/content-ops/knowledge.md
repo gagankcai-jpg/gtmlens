@@ -523,3 +523,7 @@ Hypothesis #7 (roundup research misses rounds): 1 confirmation (Bland, found 202
 - **Five articles fixed (live Dec 26, 2026):** 140, 165, 139 (playbooks, corrected in place), 426 (dated analysis, visible correction added) and 654. List: content-drafts/article-fixes-2026-12-26.md. The other articles' text has not been checked against vendor sites; other playbooks may hold old prices too.
 - A filter in n8n or Make runs after RB2B has processed a visit, so never describe it as removing GDPR exposure.
 - When splitting a paragraph, close and reopen any `<em>` around it, and add the block comments (`<!-- /wp:paragraph -->`) if the post uses blocks.
+- **Remaining guides fixed (live Dec 26, 2026):** 88 changes on 164, 112, 166, 138, 168, 170 and pages 206, 208 (list: content-drafts/guide-fixes-2026-12-26.md). Code was checked against vendor documentation and parses as JSON, but was not run.
+- **Cold email limit:** 25–30 a day per mailbox once warmed, about 15 to start, cold plus warm-up under about 50 (smartlead.ai FAQ). Typical reply rate 0.74% of contacts; best 10% about 2.6% (Smartlead, Jan–Jun 2026). Toolkit and campaign guide both use this.
+- **When a Claude model is retired, search the guides' code samples** (112 and 166): `claude-sonnet-4-5` stopped working on Nov 30, 2026. Source: platform.claude.com/docs/en/about-claude/model-deprecations.md
+- HubSpot v1–v3 endpoints lose support in September 2027; the forecast guide (166) uses a v1 endpoint and says so.
