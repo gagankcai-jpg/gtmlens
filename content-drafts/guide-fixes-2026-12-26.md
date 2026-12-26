@@ -1,4 +1,4 @@
-# Fixes for the remaining guides (DRAFT, 2026-12-26). Not live.
+# Fixes for the remaining guides (approved 2026-12-26)
 
 Eighty-eight changes across six guides and two pages. In code samples, ⏎ marks a line break.
 

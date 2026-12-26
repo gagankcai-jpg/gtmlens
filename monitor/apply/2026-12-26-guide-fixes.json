@@ -1,0 +1,389 @@
+{
+ "kind": {
+  "164": "posts",
+  "112": "posts",
+  "166": "posts",
+  "138": "posts",
+  "168": "posts",
+  "170": "posts",
+  "206": "pages",
+  "208": "pages",
+  "207": "pages"
+ },
+ "edits": {
+  "164": [
+   [
+    "At the end of day 30, you should be sending 450–1,350 emails per day across nine inboxes and seeing a 2–3% positive reply rate on a well-targeted list.",
+    "By day 30 you should be sending about 225–270 emails a day across nine inboxes. That is 25–30 for each inbox, the most Smartlead recommends."
+   ],
+   [
+    "from Google Domains or Namecheap",
+    "from Namecheap or another registrar"
+   ],
+   [
+    "These conservative limits apply only during warmup — you'll increase them after day 14.",
+    "Thirty a day is also the ceiling after warmup, so do not raise it."
+   ],
+   [
+    "($29/month for the basic plan)",
+    "(from $59/month, billed annually)"
+   ],
+   [
+    "This supports 50–100 new contacts entering the sequence per day across nine inboxes.",
+    "At 270 emails a day and four emails a person, that is about 65 new contacts a day."
+   ],
+   [
+    "This is the structure that consistently produces 2–3% positive reply rates without burning the sequence:",
+    "A common structure:"
+   ],
+   [
+    "Day 17: 50 emails/day per inbox (450 total)",
+    "Day 17: 20 emails/day per inbox (180 total)"
+   ],
+   [
+    "Day 15: 30 emails/day per inbox (270 total across 9 inboxes)",
+    "Day 15: 15 emails/day per inbox (135 total across 9 inboxes)"
+   ],
+   [
+    "Day 19: 80 emails/day per inbox (720 total)",
+    "Day 19: 25 emails/day per inbox (225 total)"
+   ],
+   [
+    "Day 21: 100 emails/day per inbox (900 total)",
+    "Day 21: 25 emails/day per inbox (hold for the rest of the week)"
+   ],
+   [
+    "Target: 50-150 emails/day per inbox depending on list size",
+    "Target: 25-30 emails/day per inbox"
+   ],
+   [
+    "Recommended for sustained deliverability: 80 emails/day",
+    "Need more volume? Add inboxes, not emails per inbox"
+   ],
+   [
+    "Maximum safe limit: 150 emails/day (above this, spam rates climb)",
+    "Keep cold and warmup emails together under about 50/day"
+   ],
+   [
+    "Drop sending to 30 emails/day per inbox.",
+    "Drop sending to 10 emails/day per inbox."
+   ],
+   [
+    "At a 2–3% positive reply rate on 900 daily emails, expect 18–27 positive replies per day at full volume. This is a real pipeline number — do not let them sit in Smartlead.",
+    "Replies will be few, so do not let them sit in Smartlead."
+   ],
+   [
+    "At full volume (days 22–30), with 9 inboxes at 80 emails/day each: 720 emails/day, 3,600 emails/week. On a 2.5% positive reply rate: 90 positive replies per week. On a 30% reply-to-meeting conversion: 27 meetings per week. These numbers assume a well-targeted list, clean deliverability, and replies handled within 2 hours. Miss any of those three conditions and the numbers fall significantly.",
+    "At full volume, nine inboxes at 30 emails a day send 1,350 a week, enough for about 335 new contacts. Smartlead's own data says a typical sender gets one reply for every 135 contacts, and the best 10% get one for every 38. That is about two or three replies a week, or about nine if you do very well, and not every reply is a yes. To get more, add inboxes and improve the list."
+   ],
+   [
+    "If positive reply rate drops below 1%, it's a list quality problem, not a copy problem.",
+    "If your reply rate falls well below where it started, suspect the list before the wording."
+   ],
+   [
+    " The <a href=\"/vendors/glockapps/\">Glockapps vendor profile</a> covers inbox placement testing in depth.",
+    ""
+   ]
+  ],
+  "112": [
+   [
+    "\"model\": \"claude-sonnet-4-5\"",
+    "\"model\": \"claude-sonnet-5-6\""
+   ],
+   [
+    "\"model\": \"claude-haiku-4-5\"",
+    "\"model\": \"claude-haiku-5-5\""
+   ],
+   [
+    "(Sonnet 3.7 for personalization, Haiku 3.5 for classification tasks)",
+    "(Sonnet 5.6 for writing, Haiku 5.5 for sorting replies)"
+   ],
+   [
+    "Use Claude Sonnet 3.7 for personalization. Haiku 3.5 costs 5x less but produces noticeably lower-quality personalization on nuanced ICPs — the savings are not worth the quality degradation in the email opening line, which is where personalization matters most.",
+    "Use Sonnet 5.6 for the writing. Haiku 5.5 costs about 20 times less, so try both on 20 of your own contacts and keep the cheaper one if you cannot tell the difference."
+   ],
+   [
+    "Pass it to Claude Haiku 3.5 (fast, cheap, sufficient for classification)",
+    "Pass it to Claude Haiku 5.5"
+   ],
+   [
+    "The plan figures and budget math below reflect Apollo's earlier pricing.",
+    "The guide was updated in December 2026."
+   ],
+   [
+    "model names and pricing below have moved, while the workflow patterns still hold.",
+    "the models and prices below were updated in December 2026."
+   ],
+   [
+    "Most are black boxes running on GPT-4o or Claude with a CRM integration slapped on top and a $2,000/month price tag.",
+    "Most do not say which AI models they use, and few publish prices."
+   ],
+   [
+    "The architecture below is production-grade. It is not a toy demo. Teams running this stack at 500–2,000 outbound contacts per day have validated the core pattern. The total cost at that scale is $180–$420/month in infrastructure — versus $24,000+/year for a junior SDR or $8,000–24,000/year for a commercial AI SDR platform.",
+    "The design below is a starting point, not a finished product. Test it on a small list, with a person checking every email, before you send in volume."
+   ],
+   [
+    "Apollo's Basic plan ($49/month) gives you 1,000 export credits per month. Professional ($99/month) gives 2,000. For higher volumes, Apollo's API pricing is $0.01–$0.04 per enriched contact depending on data type. Budget $100–$200/month for Apollo enrichment at 2,000–5,000 contacts/month.",
+    "Apollo's Basic plan ($49 a seat each month, billed annually) includes 2,500 credits a month, and Professional ($79) includes 4,000. Phone numbers use more credits than emails."
+   ],
+   [
+    "($20/month for 5,000 executions)",
+    "(from €20/month for 2,500 runs)"
+   ],
+   [
+    "// Method: GET\n// URL: https://api.apollo.io/v1/people/match",
+    "// Method: POST\n// URL: https://api.apollo.io/api/v1/people/match"
+   ],
+   [
+    "// Headers: { \"Content-Type\": \"application/json\", \"Cache-Control\": \"no-cache\" }",
+    "// Headers: { \"Content-Type\": \"application/json\", \"x-api-key\": \"{{ $env.APOLLO_API_KEY }}\" }"
+   ],
+   [
+    "\"api_key\": \"{{ $env.APOLLO_API_KEY }}\",\n",
+    ""
+   ],
+   [
+    "/leads\n",
+    "/leads?api_key={{ $env.SMARTLEAD_API_KEY }}\n"
+   ],
+   [
+    "\"api_key\": \"{{ $env.SMARTLEAD_API_KEY }}\",\n",
+    ""
+   ],
+   [
+    "Smartlead's $39/month Basic plan supports unlimited sending accounts",
+    "Smartlead's $39/month Base plan covers 2,000 contacts and 6,000 emails a month, with unlimited sending accounts"
+   ],
+   [
+    "~$40 (1,000 contacts at $0.04 average)",
+    "$49 (Basic plan, billed annually)"
+   ],
+   [
+    "Claude Sonnet 3.7 personalization: ~$15 (estimated 1,500 input tokens + 500 output tokens per contact; $3/M input, $15/M output at Sonnet pricing)",
+    "Claude Sonnet 5.6 writing: about $8 (1,500 input and 500 output tokens per contact, at $2 and $10 per million)"
+   ],
+   [
+    "Claude Haiku 3.5 reply classification: ~$2 (assuming 30% reply rate, 300 replies at minimal tokens)",
+    "Claude Haiku 5.5 reply sorting: under $1"
+   ],
+   [
+    "$39/month (Basic)",
+    "$39/month (Base)"
+   ],
+   [
+    "~$116/month",
+    "about $117/month, plus your own time"
+   ],
+   [
+    "Commercial AI SDR platforms (11x, Artisan) list at $2,000–$5,000/month for comparable contact volumes. The self-built stack runs at roughly 5–10% of list price. Even factoring in the GTM engineer's time to build and maintain (estimate 20 hours initial build, 3–5 hours/month maintenance), the economics are favorable for teams sending more than 500 contacts/month.",
+    "11x and Artisan do not publish prices for outbound; we estimate about $5,000–$6,000 a month. Your own build costs far less in software, but allow about 20 hours to set it up and 3–5 hours a month to keep it running."
+   ]
+  ],
+  "166": [
+   [
+    "You need a HubSpot Operations Hub Professional subscription ($800/month) or above to access the Workflows and custom property features this playbook requires. Alternatively, a HubSpot API key with access to the Deals, Contacts, Engagements, and Timeline endpoints is sufficient for the n8n integration.",
+    "You need a HubSpot access token that can read deals, contacts and activity and write deal properties. You do not need HubSpot's Data Hub (formerly Operations Hub, from $720 a month), because n8n does that work."
+   ],
+   [
+    "(claude-haiku-3 model for cost efficiency). Scores each deal based on engagement context. At $0.25 per million input tokens and $1.25 per million output tokens (Haiku pricing as of April 2026), scoring 1,000 deals weekly costs approximately $40–60/month including the prompt overhead.",
+    "(Haiku 5.5, the cheapest current model). It scores each deal from its activity. At $0.10 per million input tokens and $0.50 per million output tokens, scoring 1,000 deals a week costs less than $1 a month."
+   ],
+   [
+    "\"model\": \"claude-haiku-4-5\"",
+    "\"model\": \"claude-haiku-5-5\""
+   ],
+   [
+    "{{$env.HUBSPOT_API_KEY}}",
+    "{{$env.HUBSPOT_ACCESS_TOKEN}}"
+   ],
+   [
+    "// Query params: limit=50, offset=0",
+    "// Query params: limit=50, offset=0\n// Note: HubSpot says numbered (v1-v3) endpoints lose support in September 2027. Plan to move."
+   ],
+   [
+    "(claude-haiku-4-5 as of April 2026)",
+    "(Haiku 5.5, December 2026)"
+   ],
+   [
+    "(1,000 x $0.25/1M) + (60 x $1.25/1M) = $0.00025 + $0.000075 = $0.000325 per deal.",
+    "(1,000 x $0.10/1M) + (60 x $0.50/1M) = $0.0001 + $0.00003 = $0.00013 per deal."
+   ],
+   [
+    "52,000 scorings/year x $0.000325 = $16.90/year in API costs.",
+    "52,000 scorings/year x $0.00013 = about $7/year in API costs."
+   ],
+   [
+    "approximately $260/year ($22/month) for 1,000 deals scored weekly.",
+    "about $250/year ($21/month) for 1,000 deals scored weekly. Almost all of it is n8n."
+   ],
+   [
+    "The $50/month figure in the headline uses Sonnet rather than Haiku, which gives meaningfully better reasoning on ambiguous deal signals but costs approximately 5x more per token. For most pipelines below 2,000 deals, start with Haiku and upgrade to Sonnet if you find the reasoning explanations are not actionable enough for managers to use in forecast calls.",
+    "Sonnet 5.6 costs about 20 times more per token, or about $11 a month at this volume. Start with Haiku, and try Sonnet if managers find the explanations too thin to use."
+   ]
+  ],
+  "138": [
+   [
+    "The plan names, prices and credit math below reflect Clay's earlier plans and have not been recalculated.",
+    "The guide was updated in December 2026."
+   ],
+   [
+    "At those rates a Professional credit costs about $0.02–0.025, not the $0.006 used below.",
+    "At those rates a Professional credit costs about $0.02–0.025."
+   ],
+   [
+    "Total credit cost per fully enriched row runs $0.08–$0.22 depending on how many layers fire. Compare that to a single ZoomInfo bulk export at $0.15–$0.40 per row with no fallback logic.",
+    "Clay says a fully enriched record usually takes 6–20 data credits, at a few cents each, plus one action for each step that runs. Connecting your own provider accounts removes the data credit cost, but not the action."
+   ],
+   [
+    "Pro plan or above ($149/month, 25,000 credits). The waterfall logic requires conditional columns, which are available on Pro.",
+    "Launch plan ($167/month billed annually, with 2,500 data credits and 15,000 actions a month). You can practice on the free plan, which allows waterfalls but only 100 data credits a month."
+   ],
+   [
+    "Included on Pro plan.",
+    "Included on every plan."
+   ],
+   [
+    "1 credit per person match ($0.006 on Pro plan).",
+    "one action, plus data credits if you use Clay's own Apollo connection."
+   ],
+   [
+    "varies by contract. On Clay's reseller pricing, expect 5–10 credits per ZoomInfo person enrichment ($0.03–$0.06). This is why you condition it: running ZoomInfo on every row regardless of Apollo coverage would cost 5x more per row.",
+    "varies by contract. Clay shows the credit cost before you run the column. Run it only on the rows Apollo missed, so you do not pay twice for the same person."
+   ],
+   [
+    "3–5 credits per enrichment.",
+    "one action, plus data credits unless you use your own account."
+   ],
+   [
+    "// Cost: 10 credits per Claygent run (~$0.10)",
+    "// Cost: 1 action per run, plus data credits that depend on the AI model"
+   ],
+   [
+    "// Cost: 2-3 credits per row (~$0.01-0.02)",
+    "// Cost: 1 action per row, plus data credits that depend on the AI model"
+   ],
+   [
+    "Here is the math for a 1,000-row table on a Pro plan ($0.006/credit):",
+    "Here is how often each layer runs on a 1,000-row table:"
+   ],
+   [
+    "1,000 rows x 1 credit = 1,000 credits ($6.00). All rows fire.",
+    "runs on all 1,000 rows."
+   ],
+   [
+    "300 Apollo misses x 7 credits = 2,100 credits ($12.60). Fires on ~30% of rows.",
+    "runs on about 300 rows."
+   ],
+   [
+    "150 ZoomInfo misses x 4 credits = 600 credits ($3.60). Fires on ~15% of rows.",
+    "runs on about 150 rows."
+   ],
+   [
+    "100 PDL misses x 10 credits = 1,000 credits ($6.00). Fires on ~10% of rows.",
+    "runs on about 100 rows."
+   ],
+   [
+    "1,000 rows x 2.5 credits = 2,500 credits ($15.00). Fires on all rows.",
+    "runs on all 1,000 rows."
+   ],
+   [
+    "7,200 credits ($43.20) for 1,000 rows = $0.043/row average.",
+    "about 2,550 actions. At 6–20 data credits a record, 1,000 rows would also need 6,000–20,000 data credits. Launch includes 2,500 a month, so use your own provider accounts, a larger plan or a top-up."
+   ],
+   [
+    "Clay's LinkedIn URL finder costs 3 credits but improves downstream match rates by 15–25 percentage points.",
+    "it usually improves the match rate of every later layer."
+   ],
+   [
+    "(Apollo or Clearbit)",
+    "(Apollo, for example)"
+   ],
+   [
+    " The <a href=\"/vendors/people-data-labs/\">People Data Labs vendor profile</a> covers PDL's data model and when it outperforms Apollo.",
+    ""
+   ]
+  ],
+  "168": [
+   [
+    "up to 1,000 contacts, 1 pipeline, basic deal tracking. The upgrade path to Starter ($18/month/seat) and then Pro ($800/month) is predictable and each tier adds meaningful functionality rather than just unlocking existing features behind a paywall.",
+    "up to 1,000 contacts, two users and basic deal tracking. Starter is $20 a seat each month, or less with annual billing. Sales Hub Professional is $90 a seat, billed annually, plus a $1,500 setup fee."
+   ],
+   [
+    "Attio's pricing starts at $34/seat/month. It does not have a free tier as of April 2026.",
+    "Attio has a free plan for up to three seats. Plus is $40 a month with one seat, then $35 for each extra seat. Custom objects need Pro, at $100 a month and $79 a seat (all billed annually)."
+   ],
+   [
+    "The minimum viable Salesforce setup costs $150–300/seat/month plus implementation time.",
+    "Salesforce starts at $25 a user, but the main sales plans run from $195 to $550 a user each month (billed annually), plus setup time."
+   ],
+   [
+    "The problem is the roadmap: Pipedrive's AI features are significantly behind HubSpot and Attio, and their integration ecosystem is narrower. More practically, Pipedrive's switching cost is real — their data export format requires significant manipulation to import cleanly into HubSpot or Salesforce. Teams that start on Pipedrive and need to move at Series A or B consistently report the migration as more painful than expected. Given that HubSpot Free offers comparable functionality at no cost, there is no strong reason to choose Pipedrive for a new deployment in 2026.",
+    "Lite is $14 a seat, and AI call notes come with every plan. But email sequences and automations start on Growth, now $39 a seat, and the company announced a restructuring in October 2026. HubSpot's free plan covers the basics for two people, so start there unless a simple pipeline is all you need."
+   ]
+  ],
+  "170": [
+   [
+    "AI SDR vendors raised over $200 million in 2025. Their pitch is consistent:",
+    "The pitch from AI SDR vendors is consistent:"
+   ],
+   [
+    "The reality, based on operator-reported outcomes across GTM communities through Q1 2026, is more complicated: most AI SDR deployments produce worse results than a well-run human SDR motion, and several patterns of failure appear again and again regardless of which vendor you use.",
+    "The reality is more complicated. We have found little independent evidence that these tools beat a well-run human team, and the same problems come up with most of them."
+   ],
+   [
+    "The AI SDR on the bad list sends 10x more emails to get fewer useful conversations.",
+    "The bad list needs ten times the emails to get fewer than twice the replies."
+   ],
+   [
+    "The human's emails convert at 4–6%; the AI's at 0.5–1.5%. The math might still favor AI on volume, but the quality signal",
+    "For comparison, Smartlead's data puts the typical cold email reply rate at 0.74% of contacts. More volume can make up for a low rate, but the quality signal"
+   ],
+   [
+    "This approach produces conversion rates in the 5–10% positive reply range on the named account list because the personalization is genuine and the targeting is tight.",
+    "This approach should get more replies per person because the personalization is genuine and the targeting is tight."
+   ],
+   [
+    "But it is a realistic 3–4x productivity multiplier for a human SDR. An SDR using this workflow can write 60–80 personalized emails per day instead of 20–25. At a 3–5% positive reply rate, that is 2–4 additional positive replies per day versus the baseline.",
+    "But it can save a rep a lot of research and drafting time. Measure it: count emails sent and replies for two weeks with it and two weeks without."
+   ],
+   [
+    "Artisan's model (as of Q1 2026) is the closest to the \"AI SDR\" promise while avoiding most of the failure modes. The architecture: an AI agent handles prospecting, research, and draft generation. A human SDR reviews every draft before it sends and handles every reply.",
+    "Artisan can work this way: its AI finds prospects, researches them and drafts messages. For this pattern to work, have a person approve every draft and handle every reply. Artisan can also run without that step, so check how it is set up."
+   ],
+   [
+    "This hybrid model costs more than fully automated AI SDR ($6,000–8,000/month for Artisan depending on volume, versus $2,000–4,000 for fully automated alternatives). But the outcome quality is materially better because the human-in-the-loop catches bad drafts, handles nuanced replies, and maintains brand voice consistency.",
+    "Artisan does not publish prices; we estimate about $6,000 a month, plus the reviewer's time. In return, a person catches bad drafts and handles difficult replies."
+   ]
+  ],
+  "206": [
+   [
+    "Claude's Claygent, AI SDR vendors",
+    "Clay's Claygent, AI SDR vendors"
+   ],
+   [
+    "(Apollo, Clearbit, LinkedIn, Prospeo, Hunter)",
+    "(Apollo, LinkedIn, Prospeo, Hunter)"
+   ],
+   [
+    "HubSpot (seed through Series B)",
+    "HubSpot (seed through Series C)"
+   ]
+  ],
+  "208": [
+   [
+    "The path below is what we have observed practitioners take in 2024–2026 — assembled from interviews with 30+ people doing the work.",
+    "The path below is the one we suggest."
+   ],
+   [
+    "that costs under $300/month and outperforms most off-the-shelf AI SDRs at the cold-start phase.",
+    "that costs under $300/month in software."
+   ]
+  ],
+  "207": [
+   [
+    "cap volume per mailbox at 30–40/day",
+    "cap volume per mailbox at 25–30/day"
+   ]
+  ]
+ }
+}
