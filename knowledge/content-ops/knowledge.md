@@ -529,4 +529,4 @@ Hypothesis #7 (roundup research misses rounds): 1 confirmation (Bland, found 202
 - HubSpot v1–v3 endpoints lose support in September 2027; the forecast guide (166) uses a v1 endpoint and says so.
 - **Rox (vendor #1012, live Dec 26, 2026):** AI SDR, verdict Pilot, linked to tracker #777; 61 vendors now, 33 with "Our view". It sits on top of the CRM, so it is not in the CRM category. Not confirmed by the company: TechCrunch's $1.2B late-2025 round and about $8M 2025 revenue.
 - New vendor method: create as draft, read every field back, publish, then set `vendor` on the tracker event in the same script. The profile's `last_round_date` must equal the event date.
-- Tracker #777 note corrected Dec 26: "Larger than Bland's $50M round in June."
+- Tracker #777 (Rox) note corrected Dec 26: now says its agents work on top of a company's CRM, and that the round was larger than Bland's $50M in June.
