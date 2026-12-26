@@ -1,0 +1,41 @@
+{
+ "title": "Rox",
+ "slug": "rox",
+ "excerpt": "Rox gives large sales teams AI agents that research accounts and draft outreach on top of the CRM they have. What it costs, and what is still unproven.",
+ "vendor_category": [
+  83
+ ],
+ "acf": {
+  "view_text": "Rox gives salespeople AI agents that research accounts, draft outreach and update deals, using data from the CRM you already have. The features that set it apart, such as reading your data warehouse and running deals and renewals, need the Enterprise plan, which has no published price. Its results are striking but come from the company, so agree on one number to improve before you start.",
+  "view_verdict": "Pilot",
+  "view_verdict_note": "For large sales teams with a data warehouse and someone to run the setup. <strong>Skip</strong> if you have a small team and only need contact data and email.",
+  "view_reviewed": "20261226",
+  "vendor_url": "https://www.rox.com",
+  "hq": "San Francisco, CA",
+  "founded": "2024",
+  "founders": "Ishan Mukherjee (CEO), Shriram Sridharan, Diogo Ribeiro, Christopher Ré",
+  "funding_stage": "Series B",
+  "last_round_size": "$100M",
+  "total_raised": "$150M disclosed",
+  "last_valuation": "$1.3B",
+  "last_round_size_usd_m": 100,
+  "total_raised_usd_m": 150,
+  "last_valuation_usd_m": 1300,
+  "last_round_date": "20261111",
+  "last_round_source_url": "https://www.prnewswire.com/news-releases/rox-raises-100-million-series-b-at-1-3-billion-valuation-to-grow-revenue-for-the-global-2000--302936434.html",
+  "pricing_tier": "$$$",
+  "entry_price": "$100/mo (Individual); Teams from $255/mo for the whole team; Enterprise by quote. Agent work is metered; you can start free",
+  "pricing_page_url": "https://www.rox.com/pricing",
+  "target_segment": "Large companies with field or account-based sales teams that keep customer data in a warehouse such as Snowflake, Databricks or BigQuery",
+  "best_fit": "<ul>\n\t<li>Large companies with field sales or named-account teams</li>\n\t<li>Teams that keep customer data in Snowflake, Databricks or BigQuery and look after it</li>\n\t<li>Salesforce customers that want AI agents without changing CRM</li>\n\t<li>Sales leaders who can name one measure to test, such as meetings booked per rep</li>\n</ul>",
+  "worst_fit": "<ul>\n\t<li>Small teams that mainly need contact data and email sequences; Apollo does that for less</li>\n\t<li>HubSpot users on a budget, because the pricing table lists HubSpot under Enterprise only</li>\n\t<li>Companies without a data warehouse, or with poor records in it</li>\n\t<li>Buyers who need a fixed bill before they start</li>\n</ul>",
+  "swot_strengths": "Reads warehouse data in place, by its own description, instead of relying only on the CRM\nWorks on top of an existing CRM, so a trial does not mean moving records\nLow published entry prices and a free start\n$100M raised in November 2026 at a $1.3B valuation",
+  "swot_weaknesses": "The features that set it apart are on the Enterprise plan, with no published price\nAgent Actions are not priced per task on the pricing page, so bills are hard to predict\nResults are company-stated, and most customers in them are unnamed\nISO 27001 is listed as \"coming soon\"; SOC 2 is listed as done",
+  "swot_opportunities": "Large companies that already hold customer data in a warehouse\nIndustries outside software: the company names IT services, energy, medical technology and manufacturing\nReplacing several smaller tools for outreach, call notes and account research",
+  "swot_threats": "Agents built into Salesforce, HubSpot and Microsoft products\nActively AI and other agent companies selling to the same sales leaders\nA valuation that depends on very fast growth continuing",
+  "analyst_take": "Rox sells AI agents for account executives, not only for cold outreach. The agents gather what a company knows about each account from the CRM, email, calls and the data warehouse, then suggest the next step, draft the message or update the record. The usual headline is that Rox is taking on Salesforce, and its CEO told Fortune he does not think Salesforce is the right partner for this change. The product today is less radical: Rox's own site says it sits on top of your existing CRM. For a buyer that is good news, because you can test it without moving your records.\n\nWhat sets it apart is the data warehouse. Large companies often keep billing, product usage and support history there, and little of it reaches the CRM. Rox says its agents read that data where it is, without making a second copy. If your warehouse is well kept, that is a real advantage over tools that see only what reps typed. If it is not, the agent will repeat its mistakes with confidence.\n\nLook closely at the plans. You can start free. Individual starts at $100 a month and Teams at $255 a month for the whole team. But the comparison table keeps warehouse connections, single sign-on, audit logs, HubSpot, Slack, deal and renewal agents, and the tools that let AI assistants connect for Enterprise, which is by quote. Work is metered in \"Agent Actions\". The pricing page does not say how many come with each plan or what each task costs, and unused actions expire every month. The Teams plan is also described as having \"unlimited seats\", while the table on the same page says 50 users. Get both points in writing.\n\nThe results are large and unverified. Rox says recurring revenue grew more than tenfold in its first year on the market, that enterprise customers' spending grew to more than 700% of where it started, and that one IT services firm found $330M of qualified pipeline in eight weeks. All of that comes from its own announcement, and most of the customers in it are not named. TechCrunch reported in March that Rox expected to end 2025 with about $8M in recurring revenue, citing unnamed sources. Named customers include MongoDB, Ramp and New Relic. Gartner and IDC both included Rox in 2026 reports, which shows it is being taken seriously, not that it works for you.\n\nThe main risk is squeeze from both sides. Salesforce, HubSpot and Microsoft are putting agents inside products companies already own, and Actively AI makes a similar promise to the same buyers. Rox has $150M in disclosed funding to stay ahead. Its fine print also says that features called \"autopilot\" need setup and ongoing oversight, so plan for a person to own it.",
+  "last_updated": "20261226",
+  "reviewer": "Gagan Chawla"
+ },
+ "tracker": 777
+}

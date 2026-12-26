@@ -1,4 +1,4 @@
-# Vendor profile: Rox (DRAFT, 2026-12-26). Not live.
+# Vendor profile: Rox (approved 2026-12-26, option A)
 
 Public sources only. No demo, no contact with the company.
 
