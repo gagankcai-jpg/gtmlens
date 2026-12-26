@@ -1,4 +1,4 @@
-# Toolkit page changes (approved 2026-12-26)
+# Toolkit page changes (LIVE 2026-12-26, checked on the public page)
 
 Page: /gtm-engineering/toolkit/ (#207). Nineteen text changes and a shorter search description. Checked against our six stack pages and current vendor profiles, not against vendors' sites again. The rule: this page should never recommend a tool at a size where its profile says wait or skip (decisions/2026-12-23-stacks-follow-profiles.md).
 
